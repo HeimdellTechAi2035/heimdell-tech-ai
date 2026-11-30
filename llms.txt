@@ -72,6 +72,7 @@ Remote MOTs are not penetration tests or formal certifications. No guaranteed br
 - [llms.txt, agent-card.json and robots.txt explained](https://heimdell-tech-ai.co.uk/llms-txt-agent-card-robots-explained.html)
 - [Agentic commerce: a UK small business guide](https://heimdell-tech-ai.co.uk/agentic-commerce-uk-small-business.html)
 - [How AP2 and UCP work together for UK shops](https://heimdell-tech-ai.co.uk/ap2-and-ucp-uk-checkout.html): UCP finds products and starts checkout. AP2 authorises payment with a signed mandate. Not a readiness checker. Custom quote.
+- [What a business IT health check checks](https://heimdell-tech-ai.co.uk/business-it-health-check-what-it-checks.html): A plain-English guide to what an IT health check covers (internet and Wi-Fi, computers, security settings, backups) and what the report should contain.
 - [Business Technology MOT for Preston and Lancashire](https://heimdell-tech-ai.co.uk/business-technology-mot-preston.html): Same MOT, remote UK-wide or on site in Preston and Lancashire. Introductory £199 for the first 10 eligible UK bookings, subject to availability. Standard Essential £349. Monitoring and repairs are separate.
 - [How to write an A2A Agent Card for a UK service business](https://heimdell-tech-ai.co.uk/a2a-agent-card-uk-service-business.html): What to declare at /.well-known/agent-card.json. Custom quote for implementation.
 - [MCP servers and UK data protection](https://heimdell-tech-ai.co.uk/mcp-uk-data-protection.html): Permissions, logging and the ICO principles. Not legal advice. Custom quote.
