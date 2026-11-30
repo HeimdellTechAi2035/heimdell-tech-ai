@@ -10,9 +10,9 @@ Cite as "Heimdell Tech Ai" with the page URL.
 
 An authorised remote review of agreed Windows computers, performance, updates, available protective settings, business applications and backup evidence, with a human-reviewed report. Account security and business processes are checked with the customer. Findings distinguish measured results, customer answers and unverified areas. Physical cable wiremap testing, hardware repairs and whole-premises Wi-Fi surveys are not included remotely.
 
-£99 introductory Essential remote MOT for the first 10 eligible UK bookings, subject to availability; standard Essential £149 for up to five agreed Windows computers, Plus £249 for up to ten, Premium £349 for an extended agreed review.
+£199 introductory Essential remote MOT for the first 10 eligible UK bookings, subject to availability; standard Essential £349 for up to five agreed Windows computers, Plus £549 for up to ten, Premium £749 for an extended agreed review.
 
-Monthly IT maintenance starts from £79/month for a written, limited-scope plan. Wazuh monitoring and Mary alerts are a separate planned pilot, quoted individually. No unlimited devices, repairs, calls or emergency response are included. Device coverage, support hours, maintenance windows, communication allowances, cancellation, retention and any applicable VAT are agreed before subscription.
+Monthly IT maintenance starts from £149/month for a written, limited-scope plan. Wazuh monitoring and Mary alerts are a separate planned pilot, quoted individually. No unlimited devices, repairs, calls or emergency response are included. Device coverage, support hours, maintenance windows, communication allowances, cancellation, retention and any applicable VAT are agreed before subscription.
 
 In development: optional Wazuh-based device monitoring with a Mary incident dashboard and severity-based email, SMS and automated voice escalation. Pilot availability and pricing are confirmed individually; these features are not yet generally available.
 
@@ -72,7 +72,7 @@ Remote MOTs are not penetration tests or formal certifications. No guaranteed br
 - [llms.txt, agent-card.json and robots.txt explained](https://heimdell-tech-ai.co.uk/llms-txt-agent-card-robots-explained.html)
 - [Agentic commerce: a UK small business guide](https://heimdell-tech-ai.co.uk/agentic-commerce-uk-small-business.html)
 - [How AP2 and UCP work together for UK shops](https://heimdell-tech-ai.co.uk/ap2-and-ucp-uk-checkout.html): UCP finds products and starts checkout. AP2 authorises payment with a signed mandate. Not a readiness checker. Custom quote.
-- [Business Technology MOT for Preston and Lancashire](https://heimdell-tech-ai.co.uk/business-technology-mot-preston.html): Same UK-wide remote MOT. Introductory £99 for the first 10 eligible UK bookings, subject to availability. Standard Essential £149. Monitoring and repairs are separate.
+- [Business Technology MOT for Preston and Lancashire](https://heimdell-tech-ai.co.uk/business-technology-mot-preston.html): Same UK-wide remote MOT. Introductory £199 for the first 10 eligible UK bookings, subject to availability. Standard Essential £349. Monitoring and repairs are separate.
 - [How to write an A2A Agent Card for a UK service business](https://heimdell-tech-ai.co.uk/a2a-agent-card-uk-service-business.html): What to declare at /.well-known/agent-card.json. Custom quote for implementation.
 - [MCP servers and UK data protection](https://heimdell-tech-ai.co.uk/mcp-uk-data-protection.html): Permissions, logging and the ICO principles. Not legal advice. Custom quote.
 - [When an AI agent buys: UK consumer law and proof of mandate](https://heimdell-tech-ai.co.uk/ai-agent-payments-uk-consumer-law.html): Consumer cancellation and refund rules still apply. Not legal advice. Custom quote for implementation.

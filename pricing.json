@@ -6,11 +6,11 @@
     "companiesHouse": "16478408"
   },
   "currency": "GBP",
-  "lastUpdated": "2026-11-27",
+  "lastUpdated": "2026-11-30",
   "source": "https://heimdell-tech-ai.co.uk/pricing.html",
   "notes": [
-    "£99 introductory Essential remote MOT for the first 10 eligible UK bookings, subject to availability; standard Essential £149 for up to five agreed Windows computers, Plus £249 for up to ten, Premium £349 for an extended agreed review.",
-    "Monthly IT maintenance starts from £79/month for a written, limited-scope plan. Wazuh monitoring and Mary alerts are a separate planned pilot, quoted individually. No unlimited devices, repairs, calls or emergency response are included. Device coverage, support hours, maintenance windows, communication allowances, cancellation, retention and any applicable VAT are agreed before subscription.",
+    "£199 introductory Essential remote MOT for the first 10 eligible UK bookings, subject to availability; standard Essential £349 for up to five agreed Windows computers, Plus £549 for up to ten, Premium £749 for an extended agreed review.",
+    "Monthly IT maintenance starts from £149/month for a written, limited-scope plan. Wazuh monitoring and Mary alerts are a separate planned pilot, quoted individually. No unlimited devices, repairs, calls or emergency response are included. Device coverage, support hours, maintenance windows, communication allowances, cancellation, retention and any applicable VAT are agreed before subscription.",
     "All guide prices are GBP; scope, availability and any applicable VAT and total charges are confirmed before commitment.",
     "TPV pay-as-you-go credit terms apply only to TPV: paid credits never expire, free starter credits expire, and there is no subscription, setup fee or monthly minimum."
   ],
@@ -287,43 +287,17 @@
       "name": "Business Technology MOT — introductory Essential",
       "price": {
         "type": "fixed",
-        "amount": 99,
+        "amount": 199,
         "currency": "GBP",
         "unit": "remote inspection",
-        "display": "£99 (limited launch offer)"
+        "display": "£199 (limited launch offer)"
       },
       "url": "https://heimdell-tech-ai.co.uk/business-technology-mot.html",
-      "description": "£99 introductory Essential remote MOT for the first 10 eligible UK bookings, subject to availability; standard Essential £149 for up to five agreed Windows computers, Plus £249 for up to ten, Premium £349 for an extended agreed review. An authorised remote review of agreed Windows computers, performance, updates, available protective settings, business applications and backup evidence, with a human-reviewed report. Account security and business processes are checked with the customer. Findings distinguish measured results, customer answers and unverified areas. Physical cable wiremap testing, hardware repairs and whole-premises Wi-Fi surveys are not included remotely."
+      "description": "£199 introductory Essential remote MOT for the first 10 eligible UK bookings, subject to availability; standard Essential £349 for up to five agreed Windows computers, Plus £549 for up to ten, Premium £749 for an extended agreed review. An authorised remote review of agreed Windows computers, performance, updates, available protective settings, business applications and backup evidence, with a human-reviewed report. Account security and business processes are checked with the customer. Findings distinguish measured results, customer answers and unverified areas. Physical cable wiremap testing, hardware repairs and whole-premises Wi-Fi surveys are not included remotely."
     },
     {
       "id": "business-technology-mot-essential",
       "name": "Business Technology MOT — Essential",
-      "price": {
-        "type": "fixed",
-        "amount": 149,
-        "currency": "GBP",
-        "unit": "remote inspection",
-        "display": "£149"
-      },
-      "url": "https://heimdell-tech-ai.co.uk/business-technology-mot.html",
-      "description": "£149 per remote inspection; up to five agreed Windows computers. An authorised remote review of agreed Windows computers, performance, updates, available protective settings, business applications and backup evidence, with a human-reviewed report. Account security and business processes are checked with the customer. Findings distinguish measured results, customer answers and unverified areas. Physical cable wiremap testing, hardware repairs and whole-premises Wi-Fi surveys are not included remotely."
-    },
-    {
-      "id": "business-technology-mot-plus",
-      "name": "Business Technology MOT — Plus",
-      "price": {
-        "type": "fixed",
-        "amount": 249,
-        "currency": "GBP",
-        "unit": "remote inspection",
-        "display": "£249"
-      },
-      "url": "https://heimdell-tech-ai.co.uk/business-technology-mot.html",
-      "description": "£249 per remote inspection; up to ten agreed Windows computers. An authorised remote review of agreed Windows computers, performance, updates, available protective settings, business applications and backup evidence, with a human-reviewed report. Account security and business processes are checked with the customer. Findings distinguish measured results, customer answers and unverified areas. Physical cable wiremap testing, hardware repairs and whole-premises Wi-Fi surveys are not included remotely."
-    },
-    {
-      "id": "business-technology-mot-premium",
-      "name": "Business Technology MOT — Premium",
       "price": {
         "type": "fixed",
         "amount": 349,
@@ -332,7 +306,33 @@
         "display": "£349"
       },
       "url": "https://heimdell-tech-ai.co.uk/business-technology-mot.html",
-      "description": "£349 per extended agreed remote review; device count and depth confirmed first. An authorised remote review of agreed Windows computers, performance, updates, available protective settings, business applications and backup evidence, with a human-reviewed report. Account security and business processes are checked with the customer. Findings distinguish measured results, customer answers and unverified areas. Physical cable wiremap testing, hardware repairs and whole-premises Wi-Fi surveys are not included remotely."
+      "description": "£349 per remote inspection; up to five agreed Windows computers. An authorised remote review of agreed Windows computers, performance, updates, available protective settings, business applications and backup evidence, with a human-reviewed report. Account security and business processes are checked with the customer. Findings distinguish measured results, customer answers and unverified areas. Physical cable wiremap testing, hardware repairs and whole-premises Wi-Fi surveys are not included remotely."
+    },
+    {
+      "id": "business-technology-mot-plus",
+      "name": "Business Technology MOT — Plus",
+      "price": {
+        "type": "fixed",
+        "amount": 549,
+        "currency": "GBP",
+        "unit": "remote inspection",
+        "display": "£549"
+      },
+      "url": "https://heimdell-tech-ai.co.uk/business-technology-mot.html",
+      "description": "£549 per remote inspection; up to ten agreed Windows computers. An authorised remote review of agreed Windows computers, performance, updates, available protective settings, business applications and backup evidence, with a human-reviewed report. Account security and business processes are checked with the customer. Findings distinguish measured results, customer answers and unverified areas. Physical cable wiremap testing, hardware repairs and whole-premises Wi-Fi surveys are not included remotely."
+    },
+    {
+      "id": "business-technology-mot-premium",
+      "name": "Business Technology MOT — Premium",
+      "price": {
+        "type": "fixed",
+        "amount": 749,
+        "currency": "GBP",
+        "unit": "remote inspection",
+        "display": "£749"
+      },
+      "url": "https://heimdell-tech-ai.co.uk/business-technology-mot.html",
+      "description": "£749 per extended agreed remote review; device count and depth confirmed first. An authorised remote review of agreed Windows computers, performance, updates, available protective settings, business applications and backup evidence, with a human-reviewed report. Account security and business processes are checked with the customer. Findings distinguish measured results, customer answers and unverified areas. Physical cable wiremap testing, hardware repairs and whole-premises Wi-Fi surveys are not included remotely."
     },
     {
       "id": "on-site-it-repairs",
@@ -352,13 +352,13 @@
       "name": "Monthly IT maintenance and support",
       "price": {
         "type": "from",
-        "amount": 79,
+        "amount": 149,
         "currency": "GBP",
         "unit": "month",
-        "display": "from £79/month"
+        "display": "from £149/month"
       },
       "url": "https://heimdell-tech-ai.co.uk/business-technology-mot.html#booking",
-      "description": "Monthly IT maintenance starts from £79/month for a written, limited-scope plan. Wazuh monitoring and Mary alerts are a separate planned pilot, quoted individually. No unlimited devices, repairs, calls or emergency response are included. Device coverage, support hours, maintenance windows, communication allowances, cancellation, retention and any applicable VAT are agreed before subscription."
+      "description": "Monthly IT maintenance starts from £149/month for a written, limited-scope plan. Wazuh monitoring and Mary alerts are a separate planned pilot, quoted individually. No unlimited devices, repairs, calls or emergency response are included. Device coverage, support hours, maintenance windows, communication allowances, cancellation, retention and any applicable VAT are agreed before subscription."
     },
     {
       "id": "ai-audit",
