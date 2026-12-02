@@ -34,7 +34,7 @@ Remote MOTs are not penetration tests or formal certifications. No guaranteed br
 - [TPV pricing](https://telecomcompliance.uk/pricing)
 - [Pricing as JSON for software](https://heimdell-tech-ai.co.uk/pricing.json)
 - [Free 15-minute commission clawback audit](https://telecomcompliance.uk/commission-clawback-audit)
-- [Telecom compliance audits and protocol setup (from £500 / £1,500)](https://telecomcompliance.uk/)
+- [Telecom compliance audits and protocol setup (from £850 / £2,500)](https://telecomcompliance.uk/)
 - [AI agent readiness (Custom quote; the scan is free)](https://heimdell-tech-ai.co.uk/ai-agent-readiness.html)
 - [A2A (Agent2Agent) protocol implementation (Custom quote)](https://heimdell-tech-ai.co.uk/a2a-protocol-implementation.html)
 - [AP2 (Agent Payments Protocol) implementation (Custom quote)](https://heimdell-tech-ai.co.uk/ap2-agent-payments.html)
@@ -43,7 +43,7 @@ Remote MOTs are not penetration tests or formal certifications. No guaranteed br
 - [Knowledge Catalog and business data readiness](https://heimdell-tech-ai.co.uk/knowledge-catalog-readiness.html): Custom quote. for UK businesses, on Google Cloud or not. Knowledge Catalog (formerly Dataplex Universal Catalog, renamed April 2026) organises data so AI agents can trust it. Heimdell Tech Ai helps describe and govern that data.
 - [Free AI agent-readiness scanner](https://heimdell-tech-ai.co.uk/ai-agent-readiness.html#agentready-scan)
 - [Website upgrades for SEO, AI search and AI agents (from £1,500)](https://heimdell-tech-ai.co.uk/website-upgrades.html)
-- [Regulatory risk assessment (from £500)](https://heimdell-tech-ai.co.uk/regulatory-risk-assessment.html)
+- [Regulatory risk assessment (from £850)](https://heimdell-tech-ai.co.uk/regulatory-risk-assessment.html)
 - [Systems architecture and fractional ops (Custom quote)](https://heimdell-tech-ai.co.uk/systems-architecture.html)
 - [High-volume partner programme (From 80p per phone verification (£320 for 2,000 credits); larger volumes by custom quote)](https://heimdell-tech-ai.co.uk/high-volume-partners.html)
 - [TPV system capabilities (From 80p per phone verification; 1 credit per link)](https://heimdell-tech-ai.co.uk/system-capabilities.html)

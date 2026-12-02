@@ -204,28 +204,28 @@
       "id": "regulatory-risk-assessment",
       "name": "Regulatory Risk Assessment",
       "summary": "A structured review of business processes against PECR 2003, DUAA 2025 and UK GDPR to identify compliance gaps before they become ICO fines or enforcement action.",
-      "pricingModel": "From £500.",
+      "pricingModel": "From £850.",
       "url": "https://heimdell-tech-ai.co.uk/regulatory-risk-assessment.html"
     },
     {
       "id": "gdpr-ico-compliance-audit",
       "name": "GDPR & ICO Compliance Audit",
       "summary": "An ICO-aligned assessment of data protection practices covering UK GDPR, PECR 2003, DUAA 2025 readiness and SAR (Subject Access Request) response preparation.",
-      "pricingModel": "From £750.",
+      "pricingModel": "From £1,750.",
       "url": "https://telecomcompliance.uk/ico-gdpr-compliance-audit"
     },
     {
       "id": "compliance-protocol-setup",
       "name": "Compliance Protocol Setup",
       "summary": "Initial deployment of The Telecom Verification Protocol: voice-log infrastructure, identity verification, CRM audit locks and automated provider-ready compliance certificates, typically 2–3 weeks.",
-      "pricingModel": "From £1,500 one-off project fee.",
+      "pricingModel": "From £2,500 one-off project fee.",
       "url": "https://telecomcompliance.uk/compliance-protocol-setup"
     },
     {
       "id": "compliance-protocol-implementation",
       "name": "Compliance Protocol Implementation",
       "summary": "A larger, end-to-end rollout of the compliance protocol: PECR 2003 compliance, DUAA 2025 readiness, ICO audit preparation, CRM integration, automated evidence generation and operational handover.",
-      "pricingModel": "From £3,000 one-off project fee.",
+      "pricingModel": "From £4,500 one-off project fee.",
       "url": "https://telecomcompliance.uk/compliance-protocol-implementation"
     },
     {
@@ -239,7 +239,7 @@
       "id": "provider-audit-preparation",
       "name": "Provider Audit Preparation",
       "summary": "Getting audit-ready for Virgin Media, O2, Sky and other provider reviews: compliance documentation, verification records and sales evidence preparation.",
-      "pricingModel": "From £500.",
+      "pricingModel": "From £850.",
       "url": "https://telecomcompliance.uk/services/telecom-provider-audit-preparation"
     },
     {
@@ -1456,7 +1456,7 @@
     {
       "id": "compliance-protocol-setup-how-much-does-compliance-setup-cost-for-a-small-bu",
       "question": "How much does compliance setup cost for a small business?",
-      "answer": "Compliance Protocol Setup starts from £1,500 as a one-off fee, not an ongoing subscription. Search data on UK small business compliance spend shows wide variation (from a few thousand pounds up to tens of thousands depending on scope), so a fixed one-off fee for a defined deliverable is notably more predictable than open-ended consultancy retainers or DPO-style monthly fees.",
+      "answer": "Compliance Protocol Setup starts from £2,500 as a one-off fee, not an ongoing subscription. Search data on UK small business compliance spend shows wide variation (from a few thousand pounds up to tens of thousands depending on scope), so a fixed one-off fee for a defined deliverable is notably more predictable than open-ended consultancy retainers or DPO-style monthly fees.",
       "tags": [
         "compliance-protocol-setup"
       ],
@@ -1474,7 +1474,7 @@
     {
       "id": "compliance-protocol-setup-what-s-the-difference-between-compliance-protocol-",
       "question": "What's the difference between Compliance Protocol Setup and Compliance Protocol Implementation?",
-      "answer": "Setup (from £1,500) is the initial deployment of the core Telecom Verification Protocol — voice-log infrastructure, identity verification, CRM audit locks and provider-ready certificates — typically delivered in 2-3 weeks. Implementation (from £3,000) is the larger end-to-end rollout that adds PECR 2003 and DUAA 2025 compliance, full ICO audit preparation, deeper CRM integration, automated evidence generation and operational handover — it builds on top of what Setup establishes rather than replacing it.",
+      "answer": "Setup (from £2,500) is the initial deployment of the core Telecom Verification Protocol — voice-log infrastructure, identity verification, CRM audit locks and provider-ready certificates — typically delivered in 2-3 weeks. Implementation (from £4,500) is the larger end-to-end rollout that adds PECR 2003 and DUAA 2025 compliance, full ICO audit preparation, deeper CRM integration, automated evidence generation and operational handover — it builds on top of what Setup establishes rather than replacing it.",
       "tags": [
         "compliance-protocol-setup"
       ],
@@ -1564,7 +1564,7 @@
     {
       "id": "compliance-protocol-implementation-what-s-the-difference-between-compliance-protocol-",
       "question": "What's the difference between Compliance Protocol Setup and Implementation, and which one do I need?",
-      "answer": "Setup (from £1,500) deploys the core verification infrastructure in 2-3 weeks; Implementation (from £3,000) is the fuller end-to-end rollout covering PECR 2003, DUAA 2025 readiness, ICO audit prep, CRM integration, automated evidence generation and operational handover. If you're already running Setup's core infrastructure but need broader regulatory coverage and a complete operational handover, Implementation is the step up — most resellers scaling past a handful of sign-ups per month need the fuller scope.",
+      "answer": "Setup (from £2,500) deploys the core verification infrastructure in 2-3 weeks; Implementation (from £4,500) is the fuller end-to-end rollout covering PECR 2003, DUAA 2025 readiness, ICO audit prep, CRM integration, automated evidence generation and operational handover. If you're already running Setup's core infrastructure but need broader regulatory coverage and a complete operational handover, Implementation is the step up — most resellers scaling past a handful of sign-ups per month need the fuller scope.",
       "tags": [
         "compliance-protocol-implementation"
       ],
@@ -1600,7 +1600,7 @@
     {
       "id": "compliance-protocol-implementation-why-do-compliance-implementation-projects-sometime",
       "question": "Why do compliance implementation projects sometimes take longer than quoted?",
-      "answer": "The most common causes are unclear requirements at the outset and underestimating integration complexity — the same reasons cited broadly for software project overruns. A fixed-scope, fixed-fee engagement (Compliance Protocol Implementation starts from £3,000 as a one-off) reduces this risk by defining the deliverables — PECR, DUAA, ICO prep, CRM integration, evidence automation and handover — up front rather than billing open-ended hours.",
+      "answer": "The most common causes are unclear requirements at the outset and underestimating integration complexity — the same reasons cited broadly for software project overruns. A fixed-scope, fixed-fee engagement (Compliance Protocol Implementation starts from £4,500 as a one-off) reduces this risk by defining the deliverables — PECR, DUAA, ICO prep, CRM integration, evidence automation and handover — up front rather than billing open-ended hours.",
       "tags": [
         "compliance-protocol-implementation"
       ],
@@ -1618,7 +1618,7 @@
     {
       "id": "compliance-protocol-implementation-how-much-does-full-regulatory-compliance-cost-a-sm",
       "question": "How much does full regulatory compliance cost a small UK business?",
-      "answer": "General UK compliance cost data shows small businesses spending anywhere from roughly £3,000-£18,000 in year one depending on scope, with GDPR-specific compliance alone often falling in that range. Compliance Protocol Implementation is priced from £3,000 as a one-off fee covering PECR, DUAA and ICO-specific work tailored to telecom resellers, which sits at the lower end of that broader benchmark while being scoped specifically to reseller compliance needs rather than generic GDPR consultancy.",
+      "answer": "General UK compliance cost data shows small businesses spending anywhere from roughly £3,000-£18,000 in year one depending on scope, with GDPR-specific compliance alone often falling in that range. Compliance Protocol Implementation is priced from £4,500 as a one-off fee covering PECR, DUAA and ICO-specific work tailored to telecom resellers, which sits at the lower end of that broader benchmark while being scoped specifically to reseller compliance needs rather than generic GDPR consultancy.",
       "tags": [
         "compliance-protocol-implementation"
       ],

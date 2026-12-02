@@ -144,10 +144,10 @@
       "description": "Preparing evidence and processes for a telecom provider audit.",
       "price": {
         "type": "from",
-        "amount": 500,
+        "amount": 850,
         "currency": "GBP",
         "unit": "project",
-        "display": "from £500"
+        "display": "from £850"
       }
     },
     {
@@ -158,10 +158,10 @@
       "description": "Identify PECR and DUAA compliance gaps before the regulator does.",
       "price": {
         "type": "from",
-        "amount": 500,
+        "amount": 850,
         "currency": "GBP",
         "unit": "project",
-        "display": "from £500"
+        "display": "from £850"
       }
     },
     {
@@ -172,10 +172,10 @@
       "description": "ICO-aligned UK GDPR and PECR assessment for telecom sales teams.",
       "price": {
         "type": "from",
-        "amount": 750,
+        "amount": 1750,
         "currency": "GBP",
         "unit": "project",
-        "display": "from £750"
+        "display": "from £1,750"
       }
     },
     {
@@ -186,10 +186,10 @@
       "description": "Initial deployment of the core verification protocol.",
       "price": {
         "type": "from",
-        "amount": 1500,
+        "amount": 2500,
         "currency": "GBP",
         "unit": "project",
-        "display": "from £1,500"
+        "display": "from £2,500"
       }
     },
     {
@@ -200,10 +200,10 @@
       "description": "End-to-end rollout with CRM integration and automated evidence trails.",
       "price": {
         "type": "from",
-        "amount": 3000,
+        "amount": 4500,
         "currency": "GBP",
         "unit": "project",
-        "display": "from £3,000"
+        "display": "from £4,500"
       }
     },
     {
