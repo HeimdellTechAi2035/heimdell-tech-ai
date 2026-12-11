@@ -3686,7 +3686,15 @@ a.nav-tpv-btn{display:inline-flex;align-items:center;justify-content:center;padd
         .mot-home-addition article p {margin:0 0 8px;color:var(--text-secondary)}
         .mot-home-addition a {text-decoration:underline;text-underline-offset:.2em}
         #checks,#specialist-services {scroll-margin-top:90px}
-        .mot-hero.hero-simple {min-height:auto;padding:clamp(108px,13vw,160px) 0 clamp(50px,8vw,84px)}
+        .free-call-banner {padding:96px 0 22px;background:#E4D4FA;border-bottom:1px solid var(--dark-border);text-align:center}
+        .free-call-banner .free-call-banner-title {margin:0 auto 8px;max-width:760px;font-family:'Space Grotesk',sans-serif;font-size:clamp(1.15rem,2.4vw,1.55rem);font-weight:700;line-height:1.3;color:var(--text-primary);letter-spacing:-0.02em}
+        .free-call-banner p:not(.free-call-banner-title) {margin:0 auto 16px;max-width:680px;color:var(--text-secondary);font-size:1rem;line-height:1.5}
+        .free-call-banner-actions {display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+        .free-call-banner .btn {white-space:normal;text-align:center;justify-content:center}
+        .free-call-banner .btn-primary {color:#fff}
+        .free-call-banner .btn-secondary {background:#fff;color:var(--purple-deep);border:2px solid var(--purple-deep);box-shadow:none}
+        .free-call-banner .btn-secondary:hover {background:var(--purple-deep);color:#fff;border-color:var(--purple-deep)}
+        .mot-hero.hero-simple {min-height:auto;padding:clamp(28px,4vw,48px) 0 clamp(50px,8vw,84px)}
         .mot-hero-area {margin:0 0 12px;color:#f4d58a;font-size:.84rem;font-weight:700}
         .mot-hero .hero-sub {margin-bottom:18px}
         .mot-hero-offer {margin:0 auto 22px;max-width:620px;color:#f4efff;font-size:.92rem}
@@ -3716,6 +3724,17 @@ a.nav-tpv-btn{display:inline-flex;align-items:center;justify-content:center;padd
         </div>
     </nav>
 <main id="main">
+
+    <section class="free-call-banner" aria-labelledby="free-call-banner-title">
+        <div class="container">
+            <p class="free-call-banner-title" id="free-call-banner-title"><strong>Not sure whether your business IT is in good shape? Start with a free 15-minute call.</strong></p>
+            <p>You describe the problem, and we explain what our IT health check covers and the price. Free, with no obligation.</p>
+            <div class="free-call-banner-actions">
+                <a class="btn btn-primary btn-lg" href="/business-technology-mot.html#booking"><span>Book a free 15-minute call</span></a>
+                <a class="btn btn-secondary btn-lg" href="tel:+443309122625"><span>Call +44 3309 122 625</span></a>
+            </div>
+        </div>
+    </section>
 
     <!-- ===== BUSINESS TECHNOLOGY MOT HERO ===== -->
     <section class="hero hero-simple mot-hero" id="hero" aria-labelledby="mot-hero-title">
