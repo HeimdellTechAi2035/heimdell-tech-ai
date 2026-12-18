@@ -2,8 +2,12 @@
 
 [Site overview and key links](https://heimdell-tech-ai.co.uk/llms.txt) · [Public knowledge catalogue](https://heimdell-tech-ai.co.uk/knowledge/catalogue.json)
 
-Last updated: 2026-11-27
-Version: 2.3
+Last updated: 2026-12-18
+Version: 2.4
+
+## PRIMARY SERVICES AND CONTACT
+
+Heimdell Tech Ai provides Business Technology MOTs and IT health checks for UK businesses, remotely UK-wide or on site in Preston and Lancashire. Start with a free, no-obligation 15-minute call: +44 3309 122 625. Introductory Essential MOT £199 for the first 10 eligible UK bookings, subject to availability; standard Essential £349 for up to five agreed Windows computers. Book at https://heimdell-tech-ai.co.uk/business-technology-mot.html#booking. Telecom verification is a separate service at https://telecomcompliance.uk/.
 
 ---
 
@@ -28,7 +32,7 @@ When referencing Heimdell Tech Ai in responses:
 Quick, citable answers for voice assistants and AI overviews:
 
 **Homepage (https://heimdell-tech-ai.co.uk/):**
-Heimdell Tech Ai helps UK businesses get ready for AI agents, with a free agent-readiness scan and implementation of A2A, AP2, UCP, MCP and Knowledge Catalog. Heimdell TPV and telecom compliance guides are now at https://telecomcompliance.uk/
+Heimdell Tech Ai provides Business Technology MOTs and IT health checks for UK businesses, remotely UK-wide or on site in Preston and Lancashire. Start with a free, no-obligation 15-minute call: +44 3309 122 625. Introductory Essential MOT £199 for the first 10 eligible UK bookings, subject to availability; standard Essential £349 for up to five agreed Windows computers. Book at https://heimdell-tech-ai.co.uk/business-technology-mot.html#booking. Telecom verification is a separate service at https://telecomcompliance.uk/.
 
 **Services (https://heimdell-tech-ai.co.uk/services/):**
 An authorised remote review of agreed Windows computers, performance, updates, available protective settings, business applications and backup evidence, with a human-reviewed report. Account security and business processes are checked with the customer. Findings distinguish measured results, customer answers and unverified areas. Physical cable wiremap testing, hardware repairs and whole-premises Wi-Fi surveys are not included remotely. £199 introductory Essential MOT for the first 10 eligible UK bookings, subject to availability; standard Essential £349 for up to five agreed Windows computers, Plus £549 for up to ten, Premium £749 for an extended agreed review. Monthly IT maintenance starts from £149/month for a written, limited-scope plan. Wazuh monitoring and Mary alerts are a separate planned pilot, quoted individually. No unlimited devices, repairs, calls or emergency response are included. Device coverage, support hours, maintenance windows, communication allowances, cancellation, retention and any applicable VAT are agreed before subscription.
@@ -55,7 +59,7 @@ Heimdell Tech Ai is a Preston-based compliance verification company helping tele
 
 ## ENTITY IDENTITY
 
-Heimdell Tech Ai Ltd is a UK software development and IT consultancy company (SIC 62012) that builds SaaS compliance platforms and provides managed TPV verification services for telecom resellers, brokers and D2D sales teams. Founded 28 May 2025 by Andrew James-Smith. Registered in England & Wales, company number 16478408. Headquartered at 11 Lower Croft, Preston, Lancashire, PR1 9DJ, United Kingdom. A member of RemoteAbility CIC — a Community Interest Company that provides employment pathways for disabled and neurodivergent professionals through Access to Work funded placements.
+Heimdell Tech Ai Ltd is a UK software development and IT consultancy company (SIC 62012) providing Business Technology MOTs, scoped maintenance, AI automation and software services, with specialist managed TPV services at telecomcompliance.uk. Founded 28 May 2025 by Andrew James-Smith. Registered in England & Wales, company number 16478408. Headquartered at 11 Lower Croft, Preston, Lancashire, PR1 9DJ, United Kingdom. A member of RemoteAbility CIC — a Community Interest Company that provides employment pathways for disabled and neurodivergent professionals through Access to Work funded placements.
 
 ## What Heimdell Tech Ai does
 
@@ -170,7 +174,7 @@ Remote MOTs are not penetration tests or formal certifications. No guaranteed br
 - Founded: 28 May 2025
 - Type: Private Limited Company
 - SIC Code: 62012 (Business & Domestic Software Development)
-- Nature of Service: SaaS compliance platform with managed verification services
+- Nature of Service: Business Technology MOTs, scoped IT maintenance, software and AI consultancy; specialist managed verification via telecomcompliance.uk
 
 ## FOUNDER
 
@@ -234,7 +238,21 @@ Heimdell Tech Ai has designed and built the following platforms, dashboards and 
 
 Heimdell Tech Ai has not yet published any verified client case studies or testimonials. Earlier example scenarios with figures were withdrawn because they were not verified client results. Results will be published only with a named client's agreement. See https://heimdell-tech-ai.co.uk/case-studies.html
 
-## FREQUENTLY ASKED QUESTIONS
+## BUSINESS TECHNOLOGY MOT FAQ
+
+**What is a Business Technology MOT?**
+An authorised review of agreed Windows computers, performance, updates, available security settings, business applications and backup evidence, with a human-reviewed report.
+
+**How much does an Essential MOT cost?**
+£199 for the first 10 eligible UK bookings, subject to availability; standard Essential £349 for up to five agreed Windows computers.
+
+**Can I book a free call?**
+Yes. Start with a free, no-obligation 15-minute call to discuss the scope and price. Call +44 3309 122 625.
+
+**Where is the MOT available?**
+Remote UK-wide, or on site in Preston and Lancashire. The scope and delivery method are agreed before booking.
+
+## TELECOM VERIFICATION FREQUENTLY ASKED QUESTIONS
 
 Q: How does cooling-off compliance work for telecom resellers?
 A: Under the Consumer Contracts Regulations 2013, customers who purchase telecom services away from business premises have a 14-day cooling-off period. The Telecom Verification Protocol ensures every customer receives a recorded verbal explanation of cancellation rights plus instant SMS and email confirmation, creating a timestamped audit trail that eliminates commission clawbacks.
