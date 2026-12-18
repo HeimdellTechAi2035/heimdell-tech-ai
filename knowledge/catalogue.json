@@ -1,5 +1,5 @@
 {
-  "version": "2026-11-27",
+  "version": "2026-12-18",
   "organisation": {
     "legalName": "Heimdell Tech Ai Ltd",
     "tradingName": "Heimdell Tech Ai",
@@ -31,7 +31,9 @@
       "name": "RemoteAbility CIC",
       "url": "https://remoteability.org.uk",
       "description": "Community Interest Company providing employment pathways for disabled and neurodivergent professionals through Access to Work funded placements."
-    }
+    },
+    "telephone": "+44 3309 122 625",
+    "freeFirstCall": "Free, no-obligation 15-minute call; book via the MOT page form or by phone."
   },
   "serviceAreas": [
     {
@@ -2519,6 +2521,77 @@
         "UCP scanner",
         "free UCP check"
       ]
+    },
+    {
+      "id": "contact-phone",
+      "question": "What is your phone number?",
+      "answer": "You can call us on +44 3309 122 625 (Monday to Friday 08:30 to 17:30, Saturday 09:30 to 15:00). You can also email contact@heimdell-tech-ai.co.uk or use the contact page: https://heimdell-tech-ai.co.uk/contact.html.",
+      "tags": [
+        "phone"
+      ],
+      "aliases": [
+        "phone number",
+        "telephone number",
+        "contact number",
+        "can I call you",
+        "ring you",
+        "what number do I call",
+        "speak to someone by phone"
+      ],
+      "source": "https://heimdell-tech-ai.co.uk/contact.html"
+    },
+    {
+      "id": "free-first-call",
+      "question": "Can I book the free 15-minute call?",
+      "answer": "Yes. We offer a free, no-obligation 15-minute first call about your IT. You describe the problem and we explain what the IT health check (Business Technology MOT) covers and what it costs. Book it with the form at https://heimdell-tech-ai.co.uk/business-technology-mot.html#booking or by phoning +44 3309 122 625. It is a request until we confirm a time.",
+      "tags": [
+        "first-call"
+      ],
+      "aliases": [
+        "free 15 minute call",
+        "book a free call",
+        "is the first call free",
+        "free first call",
+        "free IT call",
+        "book the free 15-minute call"
+      ],
+      "source": "https://heimdell-tech-ai.co.uk/business-technology-mot.html"
+    },
+    {
+      "id": "mot-pay-online",
+      "question": "Can I pay for the MOT online?",
+      "answer": "Not yet. There is no online checkout and the enquiry form takes no payment. Send an enquiry or book the free 15-minute call first; we then confirm scope, price (and any applicable VAT) and payment before any work starts. Payment links or AI-agent payments may be added later.",
+      "tags": [
+        "mot-payment"
+      ],
+      "aliases": [
+        "pay online",
+        "how do I pay",
+        "can I pay by card",
+        "card payments",
+        "payment methods",
+        "pay for the MOT",
+        "buy the MOT online",
+        "how do I pay for an MOT"
+      ],
+      "source": "https://heimdell-tech-ai.co.uk/business-technology-mot.html"
+    },
+    {
+      "id": "agent-can-book-or-pay",
+      "question": "Can an AI agent book or pay for an MOT?",
+      "answer": "An AI agent can read our prices and send a booking enquiry through the form at https://heimdell-tech-ai.co.uk/business-technology-mot.html#booking. It cannot complete a confirmed booking or a payment automatically yet: a person confirms the appointment, scope, price and payment after the enquiry. We implement AP2 agent payments for clients but have not switched on online payment for our own MOT.",
+      "tags": [
+        "agent-booking"
+      ],
+      "aliases": [
+        "can an AI agent book you",
+        "can an AI agent pay you",
+        "can an AI agent book or pay for you",
+        "can ChatGPT book an MOT",
+        "can an agent buy an MOT",
+        "can my AI assistant book an MOT"
+      ],
+      "source": "https://heimdell-tech-ai.co.uk/business-technology-mot.html"
     }
   ]
 }

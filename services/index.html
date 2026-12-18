@@ -12,7 +12,7 @@
 </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Business IT Support, Technology MOTs &amp; Software | Heimdell Tech Ai</title>
+    <title>IT Support, Technology MOTs &amp; Software | Heimdell Tech Ai</title>
     <meta name="description" content="UK-wide Business Technology MOT enquiries from £199, scoped maintenance from £149/month, AI automation audits and builds and a planned Wazuh monitoring pilot.">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://heimdell-tech-ai.co.uk/services/">
@@ -24,7 +24,7 @@
     <meta name="geo.placename" content="Preston">
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Business IT Support, Technology MOTs &amp; Software | Heimdell Tech Ai">
+    <meta property="og:title" content="IT Support, Technology MOTs &amp; Software | Heimdell Tech Ai">
     <meta property="og:description" content="UK-wide Business Technology MOT enquiries from £199, scoped maintenance from £149/month, AI automation audits and builds and a planned Wazuh monitoring pilot.">
     <meta property="og:site_name" content="Heimdell Tech Ai">
     <meta property="og:type" content="website">
@@ -34,7 +34,7 @@
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Business IT Support, Technology MOTs &amp; Software | Heimdell Tech Ai">
+    <meta name="twitter:title" content="IT Support, Technology MOTs &amp; Software | Heimdell Tech Ai">
     <meta name="twitter:description" content="UK-wide Business Technology MOT enquiries from £199, scoped maintenance from £149/month, AI automation audits and builds and a planned Wazuh monitoring pilot.">
     <meta name="twitter:image" content="https://heimdell-tech-ai.co.uk/images/silver-protocol-four-pillar-audit-automation-framework.png">
 
@@ -230,7 +230,8 @@
             "url": "https://heimdell-tech-ai.co.uk/business-technology-mot.html#booking",
             "seller": {
               "@id": "https://heimdell-tech-ai.co.uk/#organization"
-            }
+            },
+            "availability": "https://schema.org/LimitedAvailability"
           },
           {
             "@type": "Offer",
@@ -241,9 +242,22 @@
             "url": "https://heimdell-tech-ai.co.uk/business-technology-mot.html#booking",
             "seller": {
               "@id": "https://heimdell-tech-ai.co.uk/#organization"
-            }
+            },
+            "availability": "https://schema.org/InStock"
           }
-        ]
+        ],
+        "potentialAction": {
+          "@type": "ReserveAction",
+          "name": "Request this MOT (an enquiry, not a confirmed appointment)",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://heimdell-tech-ai.co.uk/business-technology-mot.html#booking",
+            "actionPlatform": [
+              "http://schema.org/DesktopWebPlatform",
+              "http://schema.org/MobileWebPlatform"
+            ]
+          }
+        }
       }
     },
     {
@@ -272,6 +286,19 @@
           "url": "https://heimdell-tech-ai.co.uk/business-technology-mot.html#booking",
           "seller": {
             "@id": "https://heimdell-tech-ai.co.uk/#organization"
+          },
+          "availability": "https://schema.org/InStock"
+        },
+        "potentialAction": {
+          "@type": "ReserveAction",
+          "name": "Request this MOT (an enquiry, not a confirmed appointment)",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://heimdell-tech-ai.co.uk/business-technology-mot.html#booking",
+            "actionPlatform": [
+              "http://schema.org/DesktopWebPlatform",
+              "http://schema.org/MobileWebPlatform"
+            ]
           }
         }
       }
@@ -302,6 +329,19 @@
           "url": "https://heimdell-tech-ai.co.uk/business-technology-mot.html#booking",
           "seller": {
             "@id": "https://heimdell-tech-ai.co.uk/#organization"
+          },
+          "availability": "https://schema.org/InStock"
+        },
+        "potentialAction": {
+          "@type": "ReserveAction",
+          "name": "Request this MOT (an enquiry, not a confirmed appointment)",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://heimdell-tech-ai.co.uk/business-technology-mot.html#booking",
+            "actionPlatform": [
+              "http://schema.org/DesktopWebPlatform",
+              "http://schema.org/MobileWebPlatform"
+            ]
           }
         }
       }
@@ -343,7 +383,8 @@
           "url": "https://heimdell-tech-ai.co.uk/business-technology-mot.html#booking",
           "seller": {
             "@id": "https://heimdell-tech-ai.co.uk/#organization"
-          }
+          },
+          "availability": "https://schema.org/InStock"
         }
       }
     },
@@ -378,7 +419,8 @@
           "url": "https://heimdell-tech-ai.co.uk/business-technology-mot.html#booking",
           "seller": {
             "@id": "https://heimdell-tech-ai.co.uk/#organization"
-          }
+          },
+          "availability": "https://schema.org/InStock"
         }
       }
     }
