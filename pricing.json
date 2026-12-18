@@ -6,7 +6,7 @@
     "companiesHouse": "16478408"
   },
   "currency": "GBP",
-  "lastUpdated": "2026-11-30",
+  "lastUpdated": "2026-12-18",
   "source": "https://heimdell-tech-ai.co.uk/pricing.html",
   "notes": [
     "Every Business Technology MOT can be done remotely anywhere in the UK, or on site in Preston and Lancashire, at the same price.",
@@ -442,5 +442,12 @@
         "pricePerPhoneVerification": 0.8
       }
     ]
+  },
+  "contact": {
+    "telephone": "+44 3309 122 625",
+    "email": "contact@heimdell-tech-ai.co.uk",
+    "hours": "Mon–Fri 08:30–17:30, Sat 09:30–15:00",
+    "freeFirstCall": "Free, no-obligation 15-minute call. Book at https://heimdell-tech-ai.co.uk/business-technology-mot.html#booking or by phone.",
+    "payment": "No online checkout. Scope, price, any applicable VAT and payment are confirmed after the quote, before work starts."
   }
 }
