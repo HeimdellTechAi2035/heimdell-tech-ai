@@ -1,7 +1,7 @@
 {
   "name": "Heimdell Tech Ai Assistant",
-  "description": "Answers questions about Heimdell Tech Ai Ltd, a UK software development and IT consultancy (Preston, Lancashire) that helps businesses get ready for AI agents (A2A, AP2, UCP, MCP and Knowledge Catalog), covering services, pricing, service areas, expertise and policies. The AI agent readiness review, UCP, Knowledge Catalog, A2A, AP2, MCP and systems architecture are a custom quote. The agent-readiness scan is free. Heimdell TPV (third-party verification) and telecom compliance guides now live at https://telecomcompliance.uk/. Provides on-site Business Technology MOTs in Preston/Lancashire (introductory £199; standard Essential £349, Plus £549, Premium £749), authorised IT repairs from £65/hour plus parts and monthly IT maintenance from £149/month with agreed exclusions. Booking enquiries: https://heimdell-tech-ai.co.uk/business-technology-mot.html#booking. Also covers separate AI systems audits, cyber security assessments and staff cyber security training. Contact: phone +44 3309 122 625 or contact@heimdell-tech-ai.co.uk. A free, no-obligation 15-minute first call can be booked via the MOT page form or by phone. There is no online checkout yet: booking is an enquiry and payment is confirmed after the quote. A public MCP endpoint (Streamable HTTP, no authentication) is at https://agent.heimdell-tech-ai.co.uk/mcp.",
-  "version": "1.2.0",
+  "description": "Answers questions about Heimdell Tech Ai Ltd, a UK software development and IT consultancy (Preston, Lancashire) that helps businesses get ready for AI agents (A2A, AP2, UCP, MCP and Knowledge Catalog), covering services, pricing, service areas, expertise and policies. The AI agent readiness review, UCP, Knowledge Catalog, A2A, AP2, MCP and systems architecture are a custom quote. The agent-readiness scan is free. Heimdell TPV (third-party verification) and telecom compliance guides now live at https://telecomcompliance.uk/. Provides on-site Business Technology MOTs in Preston/Lancashire (introductory £199; standard Essential £349, Plus £549, Premium £749), authorised IT repairs from £65/hour plus parts and monthly IT maintenance from £149/month with agreed exclusions. Booking enquiries: https://heimdell-tech-ai.co.uk/business-technology-mot.html#booking. Also covers separate AI systems audits, cyber security assessments and staff cyber security training. Contact: phone +44 3309 122 625 or contact@heimdell-tech-ai.co.uk. A free, no-obligation 15-minute first call can be booked via the MOT page form or by phone. Business Technology MOTs are booked by picking a date in our calendar and then paying online by card (Stripe payment links on the MOT page); you first pick a date in our calendar, then pay, and you get an onboarding call with a member of our team after payment. A public MCP endpoint (Streamable HTTP, no authentication) is at https://agent.heimdell-tech-ai.co.uk/mcp.",
+  "version": "1.1.7",
   "documentationUrl": "https://heimdell-tech-ai.co.uk/llms-full.txt",
   "iconUrl": "https://heimdell-tech-ai.co.uk/heimdell-tech-ai-silver-protocol-logo.png",
   "provider": {
@@ -85,14 +85,13 @@
     },
     {
       "id": "mot-enquiry",
-      "name": "Business Technology MOT enquiry guidance",
-      "description": "Explains how to request a Business Technology MOT or the free 15-minute first call: prices, what is covered, the enquiry form URL and the phone number. It cannot book an appointment, take payment or activate a subscription; a person confirms scope, price and payment after the enquiry. The separate MCP endpoint can forward a complete enquiry to the existing form; this skill does not submit one.",
+      "name": "Business Technology MOT booking guidance",
+      "description": "Explains how to pick a date and pay for a Business Technology MOT: prices, what is covered, the secure Stripe payment links (£199 introductory, £349, £549, £749), the phone number and the enquiry form. The customer completes the payment themselves. An onboarding call with our team follows payment. This skill cannot take payment or confirm a date itself.",
       "tags": [
         "business-technology-mot",
         "booking",
-        "enquiry",
-        "free-call",
         "payment",
+        "free-call",
         "contact"
       ],
       "examples": [
