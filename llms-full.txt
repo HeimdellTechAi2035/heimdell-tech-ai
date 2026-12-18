@@ -184,6 +184,10 @@ Andrew James-Smith — Founder & Director. Built The Telecom Verification Protoc
 - AI Agent Readiness: https://heimdell-tech-ai.co.uk/ai-agent-readiness.html — Hub page for the agent standards and the scanner
 - A2A Protocol Implementation: https://heimdell-tech-ai.co.uk/a2a-protocol-implementation.html
 - AP2 Agent Payments: https://heimdell-tech-ai.co.uk/ap2-agent-payments.html
+- What is AP2: https://heimdell-tech-ai.co.uk/what-is-ap2-agent-payments-protocol.html — definition only
+- AP2 cart mandates and intent mandates: https://heimdell-tech-ai.co.uk/ap2-cart-and-intent-mandates.html
+- Free AI agent readiness scan: https://heimdell-tech-ai.co.uk/free-ai-agent-readiness-scan.html
+- AI agent readiness for Preston and Lancashire: https://heimdell-tech-ai.co.uk/ai-agent-readiness-preston-lancashire.html
 - UCP Readiness: https://heimdell-tech-ai.co.uk/ucp-universal-commerce-protocol.html — Universal Commerce Protocol for UK online shops. Heimdell Tech Ai checks the profile, product data and policies so AI agents can find products and check out. Custom quote.
 - MCP Servers: https://heimdell-tech-ai.co.uk/mcp-model-context-protocol.html
 - Knowledge Catalog Readiness: https://heimdell-tech-ai.co.uk/knowledge-catalog-readiness.html — Google Cloud Knowledge Catalog and agent-ready business data for UK firms, on Google Cloud or not. Heimdell Tech Ai helps describe and govern that data. Custom quote.

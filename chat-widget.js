@@ -210,7 +210,7 @@
     (c.services || []).forEach(function (s) {
       add('service-' + s.id, 'What is ' + s.name + '?', s.name + ': ' + s.summary + (s.pricingModel ? ' Pricing: ' + s.pricingModel : '') + (s.url ? ' More: ' + s.url : ''), [s.name], s.url);
     });
-    if (org.email) add('org-contact', 'How do I contact Heimdell Tech Ai?', 'You can reach Heimdell Tech Ai by email at ' + org.email + ' or through the contact page: ' + site + 'contact.html.' + (org.openingHours ? ' Opening hours: ' + org.openingHours + '.' : ''),
+    if (org.email) add('org-contact', 'How do I contact Heimdell Tech Ai?', 'You can reach Heimdell Tech Ai by email at ' + org.email + '.' + (org.telephone ? ' Phone: ' + org.telephone + '.' : '') + ' The contact page is ' + site + 'contact.html.' + (org.openingHours ? ' Opening hours: ' + org.openingHours + '.' : '') + (org.freeFirstCall ? ' ' + org.freeFirstCall : ''),
       ['contact details', 'email address', 'how can I get in touch', 'phone number', 'telephone number', 'can I call you', 'speak to someone', 'contact'], site + 'contact.html');
     var a = org.address || {};
     if (a.streetAddress) add('org-address', 'Where is Heimdell Tech Ai based?', (org.tradingName || 'Heimdell Tech Ai') + ' is based at ' + j([a.streetAddress, a.addressLocality, a.addressRegion, a.postalCode]) + ', United Kingdom, and works with businesses across the whole UK.',
