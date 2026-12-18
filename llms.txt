@@ -99,7 +99,9 @@ Remote MOTs are not penetration tests or formal certifications. No guaranteed br
 - [Full knowledge guide](https://heimdell-tech-ai.co.uk/llms-full.txt): Detailed service, pricing, policy and FAQ information.
 - [Public knowledge catalogue](https://heimdell-tech-ai.co.uk/knowledge/catalogue.json): Structured company facts, services and FAQs used by Heimdell's assistant.
 - [A2A Agent Card](https://heimdell-tech-ai.co.uk/.well-known/agent-card.json): The public assistant's capabilities and interface.
-- [AI discovery catalogue](https://heimdell-tech-ai.co.uk/.well-known/ai-catalog.json): Discovery entry for Heimdell's assistant.
+- [MCP server](https://agent.heimdell-tech-ai.co.uk/mcp): Public Streamable HTTP endpoint, no sign-in. Same assistant: catalogue answers, contact and booking details, and a complete Business Technology MOT enquiry forwarded to the existing form. No online checkout.
+- [MCP server card](https://agent.heimdell-tech-ai.co.uk/mcp/server-card): Connection details for that MCP server.
+- [AI discovery catalogue](https://heimdell-tech-ai.co.uk/.well-known/ai-catalog.json): Discovery entries for Heimdell's A2A assistant and MCP server.
 - [XML sitemap](https://heimdell-tech-ai.co.uk/sitemap.xml): Index of public canonical pages.
 
 ## Optional

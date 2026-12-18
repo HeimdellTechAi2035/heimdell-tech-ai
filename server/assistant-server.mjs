@@ -1,13 +1,19 @@
 // Self-hosted runner for the A2A assistant (replaces netlify/functions/a2a.mjs, which GitHub Pages cannot run).
-// Uses the same JSON-RPC handler and knowledge catalogue as before: no dependencies, Node 18+.
+// Uses the same JSON-RPC handler and knowledge catalogue as before. Node.js 20 or newer
+// (the MCP SDK does not run on Node 18).
 //
 //   HOST=127.0.0.1 PORT=8095 TRUSTED_PROXY=1 URL=https://heimdell-tech-ai.co.uk node server/assistant-server.mjs
 //
 // POST /a2a/v1   (also /api/a2a/v1)   JSON-RPC 2.0 request  -> JSON-RPC response
+// POST /mcp                          Streamable HTTP MCP (also GET, DELETE, OPTIONS)
+// GET  /mcp/server-card              MCP server card
 // GET  /healthz                      -> {"ok":true}
 // The catalogue is read from ${URL}/knowledge/catalogue.json (cached 5 minutes), so publishing the site updates the assistant.
 import http from 'node:http';
+import { pathToFileURL } from 'node:url';
+import { resolve } from 'node:path';
 import { handleRpc } from '../netlify/functions/_lib/rpc.mjs';
+import { handleMcp } from './mcp.mjs';
 
 const HOST = process.env.HOST || '127.0.0.1';
 const PORT = Number(process.env.PORT || 8095);
@@ -66,8 +72,24 @@ function readBody(req) {
   });
 }
 
+function routePath(url) {
+  const path = new URL(url || '/', 'http://localhost').pathname;
+  return path.length > 1 && path.endsWith('/') ? path.slice(0, -1) : path;
+}
+
 const server = http.createServer(async (req, res) => {
-  const path = new URL(req.url, 'http://localhost').pathname;
+  const path = routePath(req.url);
+  if (path === '/mcp' || path === '/mcp/server-card') {
+    try { return await handleMcp(req, res, path); }
+    catch (error) {
+      console.error('mcp unhandled', error && error.message);
+      if (!res.headersSent) {
+        res.writeHead(500, { 'Content-Type': 'application/json; charset=utf-8' });
+        res.end(JSON.stringify({ jsonrpc: '2.0', id: null, error: { code: -32603, message: 'Internal error' } }));
+      }
+    }
+    return;
+  }
   try {
     if (path === '/healthz') return send(res, 200, { ok: true });
     if (!PATHS.has(path)) return send(res, 404, { error: 'Not found' });
@@ -95,5 +117,32 @@ const server = http.createServer(async (req, res) => {
   }
 });
 server.headersTimeout = 10_000;
-server.requestTimeout = 15_000;
-server.listen(PORT, HOST, () => console.log(`assistant listening on http://${HOST}:${PORT}  catalogue from ${process.env.URL || 'https://heimdell-tech-ai.co.uk'}`));
+server.requestTimeout = 25_000;
+
+export function startAssistant(port = PORT, host = HOST) {
+  return new Promise((resolveListen, reject) => {
+    const onError = (error) => reject(error);
+    server.once('error', onError);
+    server.listen(port, host, () => {
+      server.removeListener('error', onError);
+      resolveListen(server.address());
+    });
+  });
+}
+
+export function stopAssistant() {
+  return new Promise((resolveClose) => {
+    if (!server.listening) return resolveClose();
+    server.close(() => resolveClose());
+  });
+}
+
+const invoked = process.argv[1] && pathToFileURL(resolve(process.argv[1])).href === import.meta.url;
+if (invoked) {
+  startAssistant().then((address) => {
+    console.log(`assistant listening on http://${HOST}:${address.port}  catalogue from ${process.env.URL || 'https://heimdell-tech-ai.co.uk'}  mcp on /mcp`);
+  }).catch((error) => {
+    console.error(error);
+    process.exit(1);
+  });
+}

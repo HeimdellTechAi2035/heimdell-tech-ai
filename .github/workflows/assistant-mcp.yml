@@ -1,0 +1,37 @@
+name: Assistant MCP
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+    paths:
+      - 'server/**'
+      - 'netlify/functions/_lib/**'
+      - '.github/workflows/assistant-mcp.yml'
+      - '.well-known/agent.json'
+      - '.well-known/agent-card.json'
+      - '.well-known/ai-catalog.json'
+      - 'llms.txt'
+      - 'llms-full.txt'
+      - 'robots.txt'
+      - 'knowledge/catalogue.json'
+      - 'business-technology-mot.html'
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: server/package-lock.json
+      - run: npm ci
+        working-directory: server
+      - run: npm test
+        working-directory: server
