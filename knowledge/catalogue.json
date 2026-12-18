@@ -116,28 +116,32 @@
       "name": "Business Technology MOT Premium",
       "summary": "An authorised remote review of agreed Windows computers, performance, updates, available protective settings, business applications and backup evidence, with a human-reviewed report. Account security and business processes are checked with the customer. Findings distinguish measured results, customer answers and unverified areas. Physical cable wiremap testing, hardware repairs and whole-premises Wi-Fi surveys are not included remotely.",
       "pricingModel": "£749 per extended agreed remote review; device count and depth confirmed first.",
-      "url": "https://heimdell-tech-ai.co.uk/business-technology-mot.html"
+      "url": "https://heimdell-tech-ai.co.uk/business-technology-mot.html",
+      "bookingUrl": "https://buy.stripe.com/14A5kw3lXaBq4GmdAacZa03"
     },
     {
       "id": "business-technology-mot-plus",
       "name": "Business Technology MOT Plus",
       "summary": "An authorised remote review of agreed Windows computers, performance, updates, available protective settings, business applications and backup evidence, with a human-reviewed report. Account security and business processes are checked with the customer. Findings distinguish measured results, customer answers and unverified areas. Physical cable wiremap testing, hardware repairs and whole-premises Wi-Fi surveys are not included remotely.",
       "pricingModel": "£549 per remote inspection; up to ten agreed Windows computers.",
-      "url": "https://heimdell-tech-ai.co.uk/business-technology-mot.html"
+      "url": "https://heimdell-tech-ai.co.uk/business-technology-mot.html",
+      "bookingUrl": "https://buy.stripe.com/cNi6oA09LcJy2yebs2cZa02"
     },
     {
       "id": "business-technology-mot-essential",
       "name": "Essential Business Technology MOT",
       "summary": "An authorised remote review of agreed Windows computers, performance, updates, available protective settings, business applications and backup evidence, with a human-reviewed report. Account security and business processes are checked with the customer. Findings distinguish measured results, customer answers and unverified areas. Physical cable wiremap testing, hardware repairs and whole-premises Wi-Fi surveys are not included remotely.",
       "pricingModel": "£349 per remote inspection; up to five agreed Windows computers.",
-      "url": "https://heimdell-tech-ai.co.uk/business-technology-mot.html"
+      "url": "https://heimdell-tech-ai.co.uk/business-technology-mot.html",
+      "bookingUrl": "https://buy.stripe.com/00w9AMcWxcJy8WC2VwcZa01"
     },
     {
       "id": "business-technology-mot-intro",
       "name": "Introductory Essential Business Technology MOT",
       "summary": "An authorised remote review of agreed Windows computers, performance, updates, available protective settings, business applications and backup evidence, with a human-reviewed report. Account security and business processes are checked with the customer. Findings distinguish measured results, customer answers and unverified areas. Physical cable wiremap testing, hardware repairs and whole-premises Wi-Fi surveys are not included remotely.",
       "pricingModel": "£199 introductory Essential remote MOT for the first 10 eligible UK bookings, subject to availability; standard Essential £349 for up to five agreed Windows computers, Plus £549 for up to ten, Premium £749 for an extended agreed review.",
-      "url": "https://heimdell-tech-ai.co.uk/business-technology-mot.html"
+      "url": "https://heimdell-tech-ai.co.uk/business-technology-mot.html",
+      "bookingUrl": "https://buy.stripe.com/eVq8wIaOpeRG6OufIicZa00"
     },
     {
       "id": "ai-agent-readiness",
@@ -2102,7 +2106,7 @@
     {
       "id": "mot-local",
       "question": "Where do you offer remote Business Technology MOTs?",
-      "answer": "Remote MOT enquiries are welcome across England, Scotland, Wales and Northern Ireland. We confirm device compatibility, internet access and authorisation before booking. Physical work is separate and location-dependent; nationwide remote coverage does not mean nationwide on-site visits.",
+      "answer": "Remote MOT enquiries are welcome across England, Scotland, Wales and Northern Ireland. We confirm device compatibility, internet access and authorisation on the onboarding call after payment. Physical work is separate and location-dependent; nationwide remote coverage does not mean nationwide on-site visits.",
       "tags": [
         "business technology mot",
         "mot-local"
@@ -2215,7 +2219,7 @@
     {
       "id": "mot-booking",
       "question": "How can I request a remote Business Technology MOT?",
-      "answer": "Use https://heimdell-tech-ai.co.uk/business-technology-mot.html#booking or email contact@heimdell-tech-ai.co.uk. Include business details, device count and the issue you want checked. This is an enquiry, not a confirmed appointment or monitoring activation. We confirm scope, compatibility, price, payment and availability before work. Never send passwords.",
+      "answer": "Step 1: pick a date in our calendar: https://calendar.app.google/E9pkh4r8XczvniGCA . Step 2: pay online at https://heimdell-tech-ai.co.uk/business-technology-mot.html : £199 introductory Essential https://buy.stripe.com/eVq8wIaOpeRG6OufIicZa00 , £349 Essential https://buy.stripe.com/00w9AMcWxcJy8WC2VwcZa01 , £549 Plus https://buy.stripe.com/cNi6oA09LcJy2yebs2cZa02 , £749 Premium https://buy.stripe.com/14A5kw3lXaBq4GmdAacZa03 . After payment you get an onboarding call with a member of our team. Questions first? Use the enquiry form at https://heimdell-tech-ai.co.uk/business-technology-mot.html#booking , email contact@heimdell-tech-ai.co.uk or call +44 3309 122 625. Never send passwords.",
       "tags": [
         "business technology mot",
         "mot-booking"
@@ -2543,7 +2547,7 @@
     {
       "id": "free-first-call",
       "question": "Can I book the free 15-minute call?",
-      "answer": "Yes. We offer a free, no-obligation 15-minute first call about your IT. You describe the problem and we explain what the IT health check (Business Technology MOT) covers and what it costs. Book it with the form at https://heimdell-tech-ai.co.uk/business-technology-mot.html#booking or by phoning +44 3309 122 625. It is a request until we confirm a time.",
+      "answer": "Yes. We offer a free, no-obligation 15-minute first call about your IT. You describe the problem and we explain what the IT health check (Business Technology MOT) covers and what it costs. Request it with the form at https://heimdell-tech-ai.co.uk/business-technology-mot.html#booking or by phoning +44 3309 122 625. If you book an MOT, you get an onboarding call with a member of our team after payment.",
       "tags": [
         "first-call"
       ],
@@ -2560,7 +2564,7 @@
     {
       "id": "mot-pay-online",
       "question": "Can I pay for the MOT online?",
-      "answer": "Not yet. There is no online checkout and the enquiry form takes no payment. Send an enquiry or book the free 15-minute call first; we then confirm scope, price (and any applicable VAT) and payment before any work starts. Payment links or AI-agent payments may be added later.",
+      "answer": "Yes. To book a Business Technology MOT, first pick a date in our calendar (https://calendar.app.google/E9pkh4r8XczvniGCA), then pay online by card (processed by Stripe). £199 introductory Essential (first 10 bookings): https://buy.stripe.com/eVq8wIaOpeRG6OufIicZa00 . £349 Essential: https://buy.stripe.com/00w9AMcWxcJy8WC2VwcZa01 . £549 Plus: https://buy.stripe.com/cNi6oA09LcJy2yebs2cZa02 . £749 Premium: https://buy.stripe.com/14A5kw3lXaBq4GmdAacZa03 . After payment you get an onboarding call with a member of our team. Maintenance, monitoring, repairs and other services are quoted separately.",
       "tags": [
         "mot-payment"
       ],
@@ -2572,14 +2576,17 @@
         "payment methods",
         "pay for the MOT",
         "buy the MOT online",
-        "how do I pay for an MOT"
+        "how do I pay for an MOT",
+        "book and pay online",
+        "payment link",
+        "pay to book"
       ],
       "source": "https://heimdell-tech-ai.co.uk/business-technology-mot.html"
     },
     {
       "id": "agent-can-book-or-pay",
       "question": "Can an AI agent book or pay for an MOT?",
-      "answer": "An AI agent can read our prices and send a booking enquiry through the form at https://heimdell-tech-ai.co.uk/business-technology-mot.html#booking. It cannot complete a confirmed booking or a payment automatically yet: a person confirms the appointment, scope, price and payment after the enquiry. We implement AP2 agent payments for clients but have not switched on online payment for our own MOT.",
+      "answer": "An AI agent can read our prices and pass its user the calendar link (https://calendar.app.google/E9pkh4r8XczvniGCA) to pick a date, then the secure payment link for the MOT they choose: £199 introductory https://buy.stripe.com/eVq8wIaOpeRG6OufIicZa00 , £349 https://buy.stripe.com/00w9AMcWxcJy8WC2VwcZa01 , £549 https://buy.stripe.com/cNi6oA09LcJy2yebs2cZa02 , £749 https://buy.stripe.com/14A5kw3lXaBq4GmdAacZa03 . The customer completes the card payment themselves on Stripe. The customer picks a date first, then pays; an onboarding call with our team follows payment. We do not yet support automated agent-to-agent payments such as AP2 for our own services.",
       "tags": [
         "agent-booking"
       ],

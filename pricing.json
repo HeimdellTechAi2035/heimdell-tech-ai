@@ -294,7 +294,9 @@
         "display": "£199 (limited launch offer)"
       },
       "url": "https://heimdell-tech-ai.co.uk/business-technology-mot.html",
-      "description": "£199 introductory Essential remote MOT for the first 10 eligible UK bookings, subject to availability; standard Essential £349 for up to five agreed Windows computers, Plus £549 for up to ten, Premium £749 for an extended agreed review. An authorised remote review of agreed Windows computers, performance, updates, available protective settings, business applications and backup evidence, with a human-reviewed report. Account security and business processes are checked with the customer. Findings distinguish measured results, customer answers and unverified areas. Physical cable wiremap testing, hardware repairs and whole-premises Wi-Fi surveys are not included remotely."
+      "description": "£199 introductory Essential remote MOT for the first 10 eligible UK bookings, subject to availability; standard Essential £349 for up to five agreed Windows computers, Plus £549 for up to ten, Premium £749 for an extended agreed review. An authorised remote review of agreed Windows computers, performance, updates, available protective settings, business applications and backup evidence, with a human-reviewed report. Account security and business processes are checked with the customer. Findings distinguish measured results, customer answers and unverified areas. Physical cable wiremap testing, hardware repairs and whole-premises Wi-Fi surveys are not included remotely.",
+      "bookingUrl": "https://buy.stripe.com/eVq8wIaOpeRG6OufIicZa00",
+      "bookingMethod": "Pick a date first (https://calendar.app.google/E9pkh4r8XczvniGCA), then pay online by card (Stripe). Onboarding call with our team after payment."
     },
     {
       "id": "business-technology-mot-essential",
@@ -307,7 +309,9 @@
         "display": "£349"
       },
       "url": "https://heimdell-tech-ai.co.uk/business-technology-mot.html",
-      "description": "£349 per remote inspection; up to five agreed Windows computers. An authorised remote review of agreed Windows computers, performance, updates, available protective settings, business applications and backup evidence, with a human-reviewed report. Account security and business processes are checked with the customer. Findings distinguish measured results, customer answers and unverified areas. Physical cable wiremap testing, hardware repairs and whole-premises Wi-Fi surveys are not included remotely."
+      "description": "£349 per remote inspection; up to five agreed Windows computers. An authorised remote review of agreed Windows computers, performance, updates, available protective settings, business applications and backup evidence, with a human-reviewed report. Account security and business processes are checked with the customer. Findings distinguish measured results, customer answers and unverified areas. Physical cable wiremap testing, hardware repairs and whole-premises Wi-Fi surveys are not included remotely.",
+      "bookingUrl": "https://buy.stripe.com/00w9AMcWxcJy8WC2VwcZa01",
+      "bookingMethod": "Pick a date first (https://calendar.app.google/E9pkh4r8XczvniGCA), then pay online by card (Stripe). Onboarding call with our team after payment."
     },
     {
       "id": "business-technology-mot-plus",
@@ -320,7 +324,9 @@
         "display": "£549"
       },
       "url": "https://heimdell-tech-ai.co.uk/business-technology-mot.html",
-      "description": "£549 per remote inspection; up to ten agreed Windows computers. An authorised remote review of agreed Windows computers, performance, updates, available protective settings, business applications and backup evidence, with a human-reviewed report. Account security and business processes are checked with the customer. Findings distinguish measured results, customer answers and unverified areas. Physical cable wiremap testing, hardware repairs and whole-premises Wi-Fi surveys are not included remotely."
+      "description": "£549 per remote inspection; up to ten agreed Windows computers. An authorised remote review of agreed Windows computers, performance, updates, available protective settings, business applications and backup evidence, with a human-reviewed report. Account security and business processes are checked with the customer. Findings distinguish measured results, customer answers and unverified areas. Physical cable wiremap testing, hardware repairs and whole-premises Wi-Fi surveys are not included remotely.",
+      "bookingUrl": "https://buy.stripe.com/cNi6oA09LcJy2yebs2cZa02",
+      "bookingMethod": "Pick a date first (https://calendar.app.google/E9pkh4r8XczvniGCA), then pay online by card (Stripe). Onboarding call with our team after payment."
     },
     {
       "id": "business-technology-mot-premium",
@@ -333,7 +339,9 @@
         "display": "£749"
       },
       "url": "https://heimdell-tech-ai.co.uk/business-technology-mot.html",
-      "description": "£749 per extended agreed remote review; device count and depth confirmed first. An authorised remote review of agreed Windows computers, performance, updates, available protective settings, business applications and backup evidence, with a human-reviewed report. Account security and business processes are checked with the customer. Findings distinguish measured results, customer answers and unverified areas. Physical cable wiremap testing, hardware repairs and whole-premises Wi-Fi surveys are not included remotely."
+      "description": "£749 per extended agreed remote review; device count and depth confirmed first. An authorised remote review of agreed Windows computers, performance, updates, available protective settings, business applications and backup evidence, with a human-reviewed report. Account security and business processes are checked with the customer. Findings distinguish measured results, customer answers and unverified areas. Physical cable wiremap testing, hardware repairs and whole-premises Wi-Fi surveys are not included remotely.",
+      "bookingUrl": "https://buy.stripe.com/14A5kw3lXaBq4GmdAacZa03",
+      "bookingMethod": "Pick a date first (https://calendar.app.google/E9pkh4r8XczvniGCA), then pay online by card (Stripe). Onboarding call with our team after payment."
     },
     {
       "id": "on-site-it-repairs",
@@ -448,6 +456,6 @@
     "email": "contact@heimdell-tech-ai.co.uk",
     "hours": "Mon–Fri 08:30–17:30, Sat 09:30–15:00",
     "freeFirstCall": "Free, no-obligation 15-minute call. Book at https://heimdell-tech-ai.co.uk/business-technology-mot.html#booking or by phone.",
-    "payment": "No online checkout. Scope, price, any applicable VAT and payment are confirmed after the quote, before work starts."
+    "payment": "To book an MOT: 1) pick a date in our calendar (https://calendar.app.google/E9pkh4r8XczvniGCA), 2) pay online by card (Stripe). After payment you get an onboarding call with a member of our team. Maintenance, monitoring and other services are quoted separately."
   }
 }
