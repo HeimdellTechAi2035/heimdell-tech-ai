@@ -39,7 +39,7 @@
       "type": "application/mcp-server-card+json",
       "url": "https://agent.heimdell-tech-ai.co.uk/mcp/server-card",
       "displayName": "Heimdell Tech Ai Assistant (MCP)",
-      "description": "Public Streamable HTTP MCP server for the same assistant. No authentication. Answers from the knowledge catalogue and can forward a complete Business Technology MOT enquiry. There is no online checkout.",
+      "description": "Public Streamable HTTP MCP server for the same assistant. No authentication. Answers from the knowledge catalogue and can forward a complete Business Technology MOT enquiry. It cannot take payment: customers pick a date, then pay by card using the Stripe links on the MOT page.",
       "version": "1.0.0",
       "publisher": {
         "name": "Heimdell Tech Ai Ltd",

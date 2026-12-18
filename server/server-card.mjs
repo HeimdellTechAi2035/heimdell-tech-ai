@@ -20,7 +20,7 @@ export const SERVER_CARD = {
   name: MCP_SERVER_NAME,
   version: MCP_SERVER_VERSION,
   title: 'Heimdell Tech Ai Assistant',
-  description: 'Public, unauthenticated MCP server for Heimdell Tech Ai Ltd. Answers from the published knowledge catalogue and can forward a complete Business Technology MOT enquiry to the existing website form. There is no online checkout.',
+  description: 'Public, unauthenticated MCP server for Heimdell Tech Ai Ltd. Answers from the published knowledge catalogue and can forward a complete Business Technology MOT enquiry to the existing website form. It cannot take payment: customers pick a date, then pay by card using the links on the MOT page.',
   websiteUrl: 'https://heimdell-tech-ai.co.uk/',
   remotes: [
     {
