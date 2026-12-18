@@ -169,6 +169,10 @@ export async function searchKnowledge(query, limit = 3) {
 // Kept so anything that still imports the old name keeps working.
 export const searchFaqs = searchKnowledge;
 
+export async function getCatalogue() {
+  return loadCatalogue();
+}
+
 export async function getOrganisation() {
   const catalogue = await loadCatalogue();
   return catalogue.organisation;

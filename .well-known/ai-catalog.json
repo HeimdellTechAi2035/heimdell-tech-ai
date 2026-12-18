@@ -7,7 +7,7 @@
       "url": "https://heimdell-tech-ai.co.uk/.well-known/agent-card.json",
       "displayName": "Heimdell Tech Ai Assistant",
       "description": "UK software development and IT consultancy: AI agent readiness (A2A, AP2, UCP, MCP, Knowledge Catalog). The readiness review, UCP, Knowledge Catalog, A2A, AP2, MCP and systems architecture are a custom quote. The agent-readiness scan is free. Heimdell TPV (third-party verification) and telecom compliance guides now live at https://telecomcompliance.uk/. Also answers questions about Business Technology MOTs from £199, on-site IT troubleshooting from £65/hour and scoped monthly maintenance from £149 in Preston/Lancashire. Covers Ethernet wire testing, business system checks, AI systems audits, cyber security assessments and staff cyber security training. Phone +44 3309 122 625; free 15-minute first call; no online checkout yet.",
-      "version": "1.1.5",
+      "version": "1.2.0",
       "tags": [
         "ai-agents",
         "a2a",
@@ -32,7 +32,20 @@
         "name": "Heimdell Tech Ai Ltd",
         "url": "https://heimdell-tech-ai.co.uk/"
       },
-      "updatedAt": "2026-11-27T09:00:00+00:00"
+      "updatedAt": "2026-12-18T12:00:00+00:00"
+    },
+    {
+      "identifier": "urn:air:heimdell-tech-ai.co.uk:mcp:assistant",
+      "type": "application/mcp-server-card+json",
+      "url": "https://agent.heimdell-tech-ai.co.uk/mcp/server-card",
+      "displayName": "Heimdell Tech Ai Assistant (MCP)",
+      "description": "Public Streamable HTTP MCP server for the same assistant. No authentication. Answers from the knowledge catalogue and can forward a complete Business Technology MOT enquiry. There is no online checkout.",
+      "version": "1.0.0",
+      "publisher": {
+        "name": "Heimdell Tech Ai Ltd",
+        "url": "https://heimdell-tech-ai.co.uk/"
+      },
+      "updatedAt": "2026-12-18T12:00:00+00:00"
     }
   ]
 }
