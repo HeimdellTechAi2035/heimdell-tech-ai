@@ -49,7 +49,7 @@ Remote MOTs are not penetration tests or formal certifications. No guaranteed br
 - [UCP (Universal Commerce Protocol) readiness](https://heimdell-tech-ai.co.uk/ucp-universal-commerce-protocol.html): Custom quote. for UK online shops. UCP, announced by Google in January 2026 and co-developed with Shopify, lets AI agents discover products and check out. Heimdell Tech Ai checks the /.well-known/ucp profile, product data and policies.
 - [MCP (Model Context Protocol) servers (Custom quote)](https://heimdell-tech-ai.co.uk/mcp-model-context-protocol.html)
 - [Knowledge Catalog and business data readiness](https://heimdell-tech-ai.co.uk/knowledge-catalog-readiness.html): Custom quote. for UK businesses, on Google Cloud or not. Knowledge Catalog (formerly Dataplex Universal Catalog, renamed April 2026) organises data so AI agents can trust it. Heimdell Tech Ai helps describe and govern that data.
-- [Free AI agent-readiness scanner](https://heimdell-tech-ai.co.uk/ai-agent-readiness.html#agentready-scan)
+- [Free AI agent-readiness scanner](https://heimdell-tech-ai.co.uk/free-ai-agent-readiness-scan.html)
 - [Website upgrades for SEO, AI search and AI agents (from £1,500)](https://heimdell-tech-ai.co.uk/website-upgrades.html)
 - [IT support for small businesses in Preston and Lancashire](https://heimdell-tech-ai.co.uk/it-support-preston.html)
 - [Regulatory risk assessment (from £850)](https://heimdell-tech-ai.co.uk/regulatory-risk-assessment.html)
@@ -76,6 +76,9 @@ Remote MOTs are not penetration tests or formal certifications. No guaranteed br
 
 - [What is the A2A protocol?](https://heimdell-tech-ai.co.uk/what-is-a2a-protocol.html)
 - [What is AP2 (Agent Payments Protocol)?](https://heimdell-tech-ai.co.uk/what-is-ap2-agent-payments-protocol.html)
+- [AP2 cart mandates and intent mandates for UK businesses](https://heimdell-tech-ai.co.uk/ap2-cart-and-intent-mandates.html): how a specific basket approval differs from a set of limits, and how those names relate to checkout and payment mandates. Not the implementation quote.
+- [Free AI agent readiness scan](https://heimdell-tech-ai.co.uk/free-ai-agent-readiness-scan.html): the same free scanner as the homepage, on its own page. Score out of 100. It reads public pages only.
+- [AI agent readiness for Preston and Lancashire](https://heimdell-tech-ai.co.uk/ai-agent-readiness-preston-lancashire.html): for booking and quote businesses (trades, hire, salons, spas, garages). The Business Technology MOT can be done on site in Preston and Lancashire. Free 15-minute call. Phone +44 3309 122 625.
 - [A2A vs MCP vs AP2 vs UCP compared](https://heimdell-tech-ai.co.uk/a2a-vs-mcp-vs-ap2-vs-ucp.html)
 - [AI agent readiness checklist for UK businesses](https://heimdell-tech-ai.co.uk/ai-agent-readiness-checklist-uk.html)
 - [llms.txt, agent-card.json and robots.txt explained](https://heimdell-tech-ai.co.uk/llms-txt-agent-card-robots-explained.html)

@@ -87,8 +87,10 @@ function buildEntries(c) {
       [s.name], ['service', s.id], s.url);
   }
   if (org.email) {
+    const phone = org.telephone ? ` Phone: ${org.telephone}.` : '';
+    const freeCall = org.freeFirstCall ? ` ${org.freeFirstCall}` : '';
     add('org-contact', 'organisation', 'How do I contact Heimdell Tech Ai?',
-      `You can reach Heimdell Tech Ai by email at ${org.email} or through the contact page: ${site}contact.html.${org.openingHours ? ` Opening hours: ${org.openingHours}.` : ''}`,
+      `You can reach Heimdell Tech Ai by email at ${org.email}.${phone} The contact page is ${site}contact.html.${org.openingHours ? ` Opening hours: ${org.openingHours}.` : ''}${freeCall}`,
       ['contact details', 'email address', 'how can I get in touch', 'phone number', 'telephone number', 'can I call you', 'speak to someone', 'contact'],
       ['contact', 'email'], `${site}contact.html`);
   }
