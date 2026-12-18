@@ -50,6 +50,9 @@ Remote MOTs are not penetration tests or formal certifications. No guaranteed br
 - [MCP (Model Context Protocol) servers (Custom quote)](https://heimdell-tech-ai.co.uk/mcp-model-context-protocol.html)
 - [Knowledge Catalog and business data readiness](https://heimdell-tech-ai.co.uk/knowledge-catalog-readiness.html): Custom quote. for UK businesses, on Google Cloud or not. Knowledge Catalog (formerly Dataplex Universal Catalog, renamed April 2026) organises data so AI agents can trust it. Heimdell Tech Ai helps describe and govern that data.
 - [Free AI agent-readiness scanner](https://heimdell-tech-ai.co.uk/ai-agent-readiness.html#agentready-scan)
+- [Free AI agent readiness scan (standalone page)](https://heimdell-tech-ai.co.uk/free-ai-agent-readiness-scan.html)
+- [AI agent readiness for Preston and Lancashire businesses](https://heimdell-tech-ai.co.uk/ai-agent-readiness-preston-lancashire.html)
+- [AP2 Cart and Intent Mandates explained](https://heimdell-tech-ai.co.uk/ap2-cart-and-intent-mandates.html)
 - [Website upgrades for SEO, AI search and AI agents (from £1,500)](https://heimdell-tech-ai.co.uk/website-upgrades.html)
 - [IT support for small businesses in Preston and Lancashire](https://heimdell-tech-ai.co.uk/it-support-preston.html)
 - [Regulatory risk assessment (from £850)](https://heimdell-tech-ai.co.uk/regulatory-risk-assessment.html)
