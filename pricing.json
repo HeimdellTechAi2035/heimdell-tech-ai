@@ -456,6 +456,17 @@
     "email": "contact@heimdell-tech-ai.co.uk",
     "hours": "Mon–Fri 08:30–17:30, Sat 09:30–15:00",
     "freeFirstCall": "Free, no-obligation 15-minute call. Book at https://heimdell-tech-ai.co.uk/business-technology-mot.html#booking or by phone.",
-    "payment": "To book an MOT: 1) pick a date in our calendar (https://calendar.app.google/E9pkh4r8XczvniGCA), 2) pay online by card (Stripe). After payment you get an onboarding call with a member of our team. Maintenance, monitoring and other services are quoted separately."
+    "payment": "To book an MOT: 1) pick a date in our calendar (https://calendar.app.google/E9pkh4r8XczvniGCA), 2) pay online by card (Stripe). Accepted: card, Apple Pay, Link and Klarna. After payment you get an onboarding call with a member of our team. Maintenance, monitoring and other services are quoted separately.",
+    "paymentMethods": [
+      "Debit and credit cards (Visa, Mastercard)",
+      "Apple Pay",
+      "Link",
+      "Klarna (pay later or in instalments, where eligible)"
+    ],
+    "paymentMethodsNotOffered": [
+      "Google Pay",
+      "PayPal",
+      "Bank transfer"
+    ]
   }
 }

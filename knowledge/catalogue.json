@@ -33,7 +33,18 @@
       "description": "Community Interest Company providing employment pathways for disabled and neurodivergent professionals through Access to Work funded placements."
     },
     "telephone": "+44 3309 122 625",
-    "freeFirstCall": "Free, no-obligation 15-minute call; book via the MOT page form or by phone."
+    "freeFirstCall": "Free, no-obligation 15-minute call; book via the MOT page form or by phone.",
+    "paymentMethods": [
+      "Debit and credit cards (Visa, Mastercard)",
+      "Apple Pay",
+      "Link",
+      "Klarna (pay later or in instalments, where eligible)"
+    ],
+    "paymentMethodsNotOffered": [
+      "Google Pay",
+      "PayPal",
+      "Bank transfer"
+    ]
   },
   "serviceAreas": [
     {
@@ -2564,7 +2575,7 @@
     {
       "id": "mot-pay-online",
       "question": "Can I pay for the MOT online?",
-      "answer": "Yes. To book a Business Technology MOT, first pick a date in our calendar (https://calendar.app.google/E9pkh4r8XczvniGCA), then pay online by card (processed by Stripe). £199 introductory Essential (first 10 bookings): https://buy.stripe.com/eVq8wIaOpeRG6OufIicZa00 . £349 Essential: https://buy.stripe.com/00w9AMcWxcJy8WC2VwcZa01 . £549 Plus: https://buy.stripe.com/cNi6oA09LcJy2yebs2cZa02 . £749 Premium: https://buy.stripe.com/14A5kw3lXaBq4GmdAacZa03 . After payment you get an onboarding call with a member of our team. Maintenance, monitoring, repairs and other services are quoted separately.",
+      "answer": "Yes. To book a Business Technology MOT, first pick a date in our calendar (https://calendar.app.google/E9pkh4r8XczvniGCA), then pay online by card (processed by Stripe). You can pay by card, Apple Pay, Link or Klarna. £199 introductory Essential (first 10 bookings): https://buy.stripe.com/eVq8wIaOpeRG6OufIicZa00 . £349 Essential: https://buy.stripe.com/00w9AMcWxcJy8WC2VwcZa01 . £549 Plus: https://buy.stripe.com/cNi6oA09LcJy2yebs2cZa02 . £749 Premium: https://buy.stripe.com/14A5kw3lXaBq4GmdAacZa03 . After payment you get an onboarding call with a member of our team. Maintenance, monitoring, repairs and other services are quoted separately.",
       "tags": [
         "mot-payment"
       ],
@@ -2613,6 +2624,26 @@
         "cancel my MOT booking",
         "reschedule the MOT",
         "is VAT added to the MOT price"
+      ],
+      "source": "https://heimdell-tech-ai.co.uk/business-technology-mot.html"
+    },
+    {
+      "id": "mot-payment-methods",
+      "question": "What payment methods do you accept for the MOT?",
+      "answer": "You can pay for a Business Technology MOT by debit or credit card (including Visa and Mastercard), Apple Pay, Link or Klarna (pay later or in instalments, where eligible). Payments are processed securely by Stripe, and you see only the options available for your device. We do not currently offer Google Pay, PayPal or bank transfer on the payment links. Pick a date in our calendar first, then pay with the Stripe link for your MOT: https://heimdell-tech-ai.co.uk/business-technology-mot.html",
+      "tags": [
+        "mot-payment"
+      ],
+      "aliases": [
+        "accepted payment methods",
+        "do you take Apple Pay",
+        "can I pay with Klarna",
+        "can I pay by bank transfer",
+        "do you accept PayPal",
+        "do you accept Google Pay",
+        "can I pay by card",
+        "can I pay in instalments",
+        "pay later"
       ],
       "source": "https://heimdell-tech-ai.co.uk/business-technology-mot.html"
     }
