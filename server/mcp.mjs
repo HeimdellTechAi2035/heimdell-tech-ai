@@ -80,7 +80,7 @@ function buildServer() {
       'The website form requires both email and phone.',
       `deviceCount must be one of: ${DEVICE_OPTIONS.join(', ')}.`,
       `service must be exactly one of: ${SERVICE_OPTIONS.join(' | ')}.`,
-      'A successful send is an enquiry only. It does not confirm an appointment, start maintenance, or take payment. There is no online checkout: the quote is confirmed and then a payment link is sent.',
+      'A successful send is an enquiry only. It does not confirm an appointment, start maintenance, or take payment. The MCP server cannot take payment. For an MOT the customer picks a date in the calendar (https://calendar.app.google/E9pkh4r8XczvniGCA) and then pays by card with the Stripe link on https://heimdell-tech-ai.co.uk/business-technology-mot.html.',
       'If the enquiry cannot be sent, the result includes the form URL and phone number. Do not put passwords or card numbers in the message.'
     ].join(' '),
     inputSchema: z.object({
