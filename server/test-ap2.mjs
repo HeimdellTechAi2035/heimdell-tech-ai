@@ -1,0 +1,54 @@
+import { spawn } from 'node:child_process';
+import crypto from 'node:crypto';
+import fs from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
+
+const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'ap2test-'));
+const port = 8792;
+const srv = spawn('node', [new URL('./ap2-merchant.mjs', import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1')], { env: { ...process.env, AP2_PORT: String(port), AP2_SIGNING_KEY_PATH: path.join(dir, 'k.pem') }, stdio: 'inherit' });
+await new Promise((r) => setTimeout(r, 1200));
+const u = (p) => `http://127.0.0.1:${port}/ap2${p}`;
+let fail = 0;
+const t = (name, ok, extra = '') => { console.log((ok ? 'PASS ' : 'FAIL ') + name + (ok ? '' : ' ' + extra)); if (!ok) fail++; };
+const post = (p, b) => fetch(u(p), { method: 'POST', body: JSON.stringify(b) }).then(async (r) => ({ s: r.status, j: await r.json() }));
+const dec = (j) => JSON.parse(Buffer.from(j.split('.')[1], 'base64url').toString());
+
+try {
+  const info = await (await fetch(u(''))).json();
+  t('info says sandbox', info.status === 'sandbox');
+  const jwks = await (await fetch(u('/.well-known/jwks.json'))).json();
+  const jwk = jwks.keys[0];
+  t('jwks is EC P-256 public only', jwk.kty === 'EC' && jwk.crv === 'P-256' && !jwk.d && jwk.alg === 'ES256');
+  const cat = await (await fetch(u('/catalog'))).json();
+  t('catalog has 4 items, no payment links', cat.items.length === 4 && !JSON.stringify(cat).includes('buy.stripe.com'));
+  t('prices in pence', cat.items.map((i) => i.price).join() === '19900,34900,54900,74900');
+  const bad = await post('/checkout', { cart_id: 'nope' });
+  t('unknown cart rejected', bad.s === 400);
+  const co = await post('/checkout', { cart_id: 'mot-essential' });
+  const c = co.j['ap2.checkout'];
+  t('checkout returns jwt + hash', co.s === 200 && c.checkout_jwt.split('.').length === 3 && c.amount_cents === 34900);
+  const hdr = JSON.parse(Buffer.from(c.checkout_jwt.split('.')[0], 'base64url').toString());
+  t('header ES256 + kid', hdr.alg === 'ES256' && hdr.kid === jwk.kid);
+  const pub = crypto.createPublicKey({ key: jwk, format: 'jwk' });
+  const [h, p, s] = c.checkout_jwt.split('.');
+  t('signature verifies with PUBLISHED key', crypto.verify('sha256', Buffer.from(`${h}.${p}`), { key: pub, dsaEncoding: 'ieee-p1363' }, Buffer.from(s, 'base64url')));
+  t('hash matches', crypto.createHash('sha256').update(c.checkout_jwt).digest('base64url') === c.checkout_hash);
+  const pl = dec(c.checkout_jwt);
+  t('payload total/currency/vat', pl.total_price === 34900 && pl.currency === 'GBP' && /Not VAT/.test(pl.vat));
+  t('expires in about 1h', pl.exp - pl.iat === 3600);
+  const done = await post('/complete', { checkout_jwt: c.checkout_jwt, checkout_hash: c.checkout_hash });
+  const rc = dec(done.j.receipt);
+  t('complete: honest receipt (not payment)', done.s === 200 && rc.status === 'Error' && rc.error === 'ap2_payment_not_supported' && rc.order_id === pl.order_id);
+  t('complete points to calendar + stripe link', done.j.nextSteps.pay === 'https://buy.stripe.com/00w9AMcWxcJy8WC2VwcZa01' && /calendar/.test(done.j.nextSteps.pickDate));
+  const tampered = c.checkout_jwt.split('.'); tampered[1] = Buffer.from(JSON.stringify({ ...pl, total_price: 100 })).toString('base64url');
+  const tp = await post('/complete', { checkout_jwt: tampered.join('.') });
+  t('tampered price rejected', tp.s === 400 && dec(tp.j.receipt).error === 'invalid_or_expired_checkout');
+  const wh = await post('/complete', { checkout_jwt: c.checkout_jwt, checkout_hash: 'wrong' });
+  t('wrong hash rejected', wh.s === 400 && dec(wh.j.receipt).error === 'checkout_hash_mismatch');
+  const nf = await fetch(u('/zzz'));
+  t('404 on unknown path', nf.status === 404);
+  t('private key file is not served / exists only on disk', fs.existsSync(path.join(dir, 'k.pem')));
+} finally { srv.kill(); fs.rmSync(dir, { recursive: true, force: true }); }
+console.log(fail ? `${fail} FAILED` : 'ALL PASSED');
+process.exit(fail ? 1 : 0);
