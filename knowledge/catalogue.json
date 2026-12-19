@@ -2599,6 +2599,22 @@
         "can my AI assistant book an MOT"
       ],
       "source": "https://heimdell-tech-ai.co.uk/business-technology-mot.html"
+    },
+    {
+      "id": "mot-refunds",
+      "question": "Can I cancel or get a refund on the MOT?",
+      "answer": "Yes. You can cancel before your onboarding call for a full refund. Once the call has taken place and the review has started, the payment is not refundable unless we cannot carry out the review. You can change your date free of charge with 24 hours' notice. We are not VAT registered, so no VAT is added. Full terms: https://heimdell-tech-ai.co.uk/terms-of-service.html#mot-booking-and-payment . To cancel, email contact@heimdell-tech-ai.co.uk or call +44 3309 122 625.",
+      "tags": [
+        "refund",
+        "cancel"
+      ],
+      "aliases": [
+        "MOT refund policy",
+        "cancel my MOT booking",
+        "reschedule the MOT",
+        "is VAT added to the MOT price"
+      ],
+      "source": "https://heimdell-tech-ai.co.uk/business-technology-mot.html"
     }
   ]
 }
