@@ -215,7 +215,7 @@ Heimdell Tech Ai operates in partnership with RemoteAbility CIC, a Community Int
 - Email: contact@heimdell-tech-ai.co.uk
 - Free first call: a free, no-obligation 15-minute call to describe the IT problem and hear what the IT health check covers and costs. Book via https://heimdell-tech-ai.co.uk/business-technology-mot.html#booking or by phone.
 - To book an MOT: first pick a date at https://calendar.app.google/E9pkh4r8XczvniGCA then pay online by card (Stripe): £199 introductory Essential (first 10 bookings) https://buy.stripe.com/eVq8wIaOpeRG6OufIicZa00 ; £349 Essential https://buy.stripe.com/00w9AMcWxcJy8WC2VwcZa01 ; £549 Plus https://buy.stripe.com/cNi6oA09LcJy2yebs2cZa02 ; £749 Premium https://buy.stripe.com/14A5kw3lXaBq4GmdAacZa03
-- Payment methods accepted: debit and credit cards (Visa, Mastercard), Apple Pay, Link and Klarna (pay later or in instalments, where eligible), via Stripe. Not offered on the payment links: Google Pay, PayPal, bank transfer.
+- Payment methods accepted: debit and credit cards (Visa, Mastercard), Apple Pay, Google Pay, Link and Klarna (pay later or in instalments, where eligible), via Stripe. Not offered on the payment links: PayPal, bank transfer.
 - After payment: you get an onboarding call with a member of our team.
 - Other services are quoted separately. The enquiry form takes no payment.
 - Address: 11 Lower Croft, Preston, Lancashire, PR1 9DJ, United Kingdom

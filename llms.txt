@@ -32,7 +32,7 @@ Remote MOTs are not penetration tests or formal certifications. No guaranteed br
 - Address: 11 Lower Croft, Preston, Lancashire, PR1 9DJ
 - Free 15-minute first call, no obligation: you describe the IT problem and we explain what the Business Technology MOT or IT health check covers and what it costs. Book it with the form at https://heimdell-tech-ai.co.uk/business-technology-mot.html#booking or by phone.
 - To book an MOT: first pick a date at https://calendar.app.google/E9pkh4r8XczvniGCA then pay online by card (Stripe): £199 introductory Essential (first 10 bookings) https://buy.stripe.com/eVq8wIaOpeRG6OufIicZa00 ; £349 Essential https://buy.stripe.com/00w9AMcWxcJy8WC2VwcZa01 ; £549 Plus https://buy.stripe.com/cNi6oA09LcJy2yebs2cZa02 ; £749 Premium https://buy.stripe.com/14A5kw3lXaBq4GmdAacZa03
-- Payment methods accepted: debit and credit cards (Visa, Mastercard), Apple Pay, Link and Klarna (pay later or in instalments, where eligible), via Stripe. Not offered on the payment links: Google Pay, PayPal, bank transfer.
+- Payment methods accepted: debit and credit cards (Visa, Mastercard), Apple Pay, Google Pay, Link and Klarna (pay later or in instalments, where eligible), via Stripe. Not offered on the payment links: PayPal, bank transfer.
 - After payment: you get an onboarding call with a member of our team.
 - Other services (maintenance, monitoring, repairs, AI agent readiness) are quoted separately. The enquiry form takes no payment.
 
