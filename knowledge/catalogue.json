@@ -2597,7 +2597,7 @@
     {
       "id": "agent-can-book-or-pay",
       "question": "Can an AI agent book or pay for an MOT?",
-      "answer": "An AI agent can read our prices and pass its user the calendar link (https://calendar.app.google/E9pkh4r8XczvniGCA) to pick a date, then the secure payment link for the MOT they choose: £199 introductory https://buy.stripe.com/eVq8wIaOpeRG6OufIicZa00 , £349 https://buy.stripe.com/00w9AMcWxcJy8WC2VwcZa01 , £549 https://buy.stripe.com/cNi6oA09LcJy2yebs2cZa02 , £749 https://buy.stripe.com/14A5kw3lXaBq4GmdAacZa03 . The customer completes the card payment themselves on Stripe. The customer picks a date first, then pays; an onboarding call with our team follows payment. We do not yet support automated agent-to-agent payments such as AP2 for our own services.",
+      "answer": "An AI agent can read our prices and pass its user the calendar link (https://calendar.app.google/E9pkh4r8XczvniGCA) to pick a date, then the secure payment link for the MOT they choose: £199 introductory https://buy.stripe.com/eVq8wIaOpeRG6OufIicZa00 , £349 https://buy.stripe.com/00w9AMcWxcJy8WC2VwcZa01 , £549 https://buy.stripe.com/cNi6oA09LcJy2yebs2cZa02 , £749 https://buy.stripe.com/14A5kw3lXaBq4GmdAacZa03 . The customer completes the card payment themselves on Stripe. The customer picks a date first, then pays; an onboarding call with our team follows payment. We do not yet support automated agent-to-agent payments such as AP2 for our own services. Step-by-step instructions for agents are at https://heimdell-tech-ai.co.uk/agent-booking.html and as JSON at https://heimdell-tech-ai.co.uk/agent-booking.json.",
       "tags": [
         "agent-booking"
       ],

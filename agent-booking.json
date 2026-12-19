@@ -1,0 +1,66 @@
+{
+  "name": "Heimdell Tech Ai Ltd: Business Technology MOT booking for AI agents",
+  "updated": "2026-12-19",
+  "page": "https://heimdell-tech-ai.co.uk/agent-booking.html",
+  "agentPaymentProtocolStatus": "AP2 not yet supported for these services. The customer pays on Stripe themselves.",
+  "steps": [
+    {
+      "step": 1,
+      "action": "Check price and scope",
+      "url": "https://heimdell-tech-ai.co.uk/pricing.json"
+    },
+    {
+      "step": 2,
+      "action": "Customer picks a date",
+      "url": "https://calendar.app.google/E9pkh4r8XczvniGCA"
+    },
+    {
+      "step": 3,
+      "action": "Customer pays on Stripe",
+      "options": [
+        {
+          "name": "Essential MOT (introductory, first 10 bookings)",
+          "priceGBP": 199,
+          "url": "https://buy.stripe.com/eVq8wIaOpeRG6OufIicZa00"
+        },
+        {
+          "name": "Essential MOT",
+          "priceGBP": 349,
+          "url": "https://buy.stripe.com/00w9AMcWxcJy8WC2VwcZa01"
+        },
+        {
+          "name": "Plus MOT",
+          "priceGBP": 549,
+          "url": "https://buy.stripe.com/cNi6oA09LcJy2yebs2cZa02"
+        },
+        {
+          "name": "Premium MOT",
+          "priceGBP": 749,
+          "url": "https://buy.stripe.com/14A5kw3lXaBq4GmdAacZa03"
+        }
+      ]
+    },
+    {
+      "step": 4,
+      "action": "Onboarding call with a member of the Heimdell team after payment"
+    }
+  ],
+  "paymentMethods": [
+    "Debit and credit cards (Visa, Mastercard)",
+    "Apple Pay",
+    "Google Pay",
+    "Link",
+    "Klarna (where eligible)"
+  ],
+  "paymentMethodsNotOffered": [
+    "PayPal",
+    "Bank transfer"
+  ],
+  "vatNote": "Not VAT registered; no VAT added.",
+  "refunds": "Full refund if cancelled before the onboarding call.",
+  "terms": "https://heimdell-tech-ai.co.uk/terms-of-service.html#mot-booking-and-payment",
+  "contact": {
+    "email": "contact@heimdell-tech-ai.co.uk",
+    "phone": "+44 3309 122 625"
+  }
+}
