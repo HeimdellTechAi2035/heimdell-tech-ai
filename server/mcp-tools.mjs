@@ -103,7 +103,7 @@ async function contactFacts() {
     freeFirstCallDetail: firstCall ? firstCall.answer : null,
     enquiryFormUrl: bookingUrl(catalogue),
     payment: paymentAnswer || null,
-    onlineCheckout: paymentAnswer ? /no online checkout/i.test(paymentAnswer) ? false : null : null
+    onlineCheckout: paymentAnswer ? /no online checkout/i.test(paymentAnswer) ? false : /stripe|payment link|pay by card|pay online/i.test(paymentAnswer) ? true : null : null
   };
 }
 
@@ -320,5 +320,40 @@ export async function submitMotEnquiry(input, ip, deps = {}) {
       ? `The enquiry was accepted by the forms gateway. It is not a confirmed appointment and no payment was taken. ${facts.payment}`
       : 'The enquiry was accepted by the forms gateway. It is not a confirmed appointment and no payment was taken.',
     gatewayStatus: response.status
+  });
+}
+
+// ---- AP2 sandbox helpers (no money moves; the customer pays on Stripe)
+export const AP2_BASE = process.env.AP2_BASE_URL || 'https://agent.heimdell-tech-ai.co.uk/ap2';
+export const MOT_OPTION_IDS = ['mot-essential-intro', 'mot-essential', 'mot-plus', 'mot-premium'];
+
+export async function listMotOptions(deps = {}) {
+  const f = deps.fetch || fetch;
+  const res = await f(`${AP2_BASE}/catalog`, { signal: AbortSignal.timeout(8000) });
+  if (!res.ok) return toolResult({ error: 'The option list is unavailable. See https://heimdell-tech-ai.co.uk/agent-booking.html' }, true);
+  const body = await res.json();
+  return toolResult({
+    currency: 'GBP',
+    options: (body.items || []).map((i) => ({ id: i.id, title: i.title, priceGBP: i.price / 100 })),
+    note: 'Pass an option id to get_mot_checkout_offer. Nothing is booked or charged by this tool.',
+    paymentTaken: false
+  });
+}
+
+export async function getMotCheckoutOffer(optionId, deps = {}) {
+  const id = text(optionId);
+  if (!MOT_OPTION_IDS.includes(id)) return toolResult({ error: `option must be one of: ${MOT_OPTION_IDS.join(', ')}` }, true);
+  const f = deps.fetch || fetch;
+  const res = await f(`${AP2_BASE}/checkout`, { method: 'POST', body: JSON.stringify({ cart_id: id }), signal: AbortSignal.timeout(8000) });
+  if (!res.ok) return toolResult({ error: 'The checkout offer is unavailable. See https://heimdell-tech-ai.co.uk/agent-booking.html' }, true);
+  const body = await res.json();
+  const offer = body['ap2.checkout'] || {};
+  return toolResult({
+    offer: { optionId: offer.cart_id, amountPence: offer.amount_cents, currency: offer.currency, checkoutJwt: offer.checkout_jwt, checkoutHash: offer.checkout_hash, publicKeys: body.jwks },
+    nextSteps: body.nextSteps,
+    forTheCustomer: 'Step 1: pick a date in the calendar link. Step 2: pay on the Stripe link. An onboarding call with our team follows payment. The customer enters their own payment details on Stripe.',
+    status: 'sandbox: signed offer only. AP2 payment is not accepted; this tool books nothing and takes no payment.',
+    appointmentConfirmed: false,
+    paymentTaken: false
   });
 }
