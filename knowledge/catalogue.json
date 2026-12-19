@@ -718,7 +718,7 @@
     {
       "id": "ap2-what-is-ap2",
       "question": "What is AP2 (Agent Payments Protocol)?",
-      "answer": "AP2 is an open protocol, created by Google and donated to the FIDO Alliance in April 2026, that lets an AI agent make a payment on a customer's behalf. It uses signed records of what the customer authorised, so every agent purchase has verifiable proof. Heimdell Tech Ai implements it for UK businesses.",
+      "answer": "AP2 is an open protocol, created by Google and donated to the FIDO Alliance in April 2026, that lets an AI agent make a payment on a customer's behalf. It uses signed records of what the customer authorised, so every agent purchase has verifiable proof. AP2 agent payments are not yet available in the UK. Heimdell Tech Ai has a v0.2 sandbox built and ready for when AP2 launches in the UK. Customers pay via Stripe for now.",
       "tags": [
         "ap2",
         "agent-payments",
@@ -737,7 +737,29 @@
         "what is AP2",
         "what does AP2 mean",
         "explain AP2",
-        "AP2 meaning"
+        "AP2 meaning",
+        "Is AP2 available in the UK?",
+        "AP2 UK availability",
+        "can UK businesses use AP2 yet"
+      ]
+    },
+    {
+      "id": "ap2-uk-availability",
+      "question": "Is AP2 available in the UK?",
+      "answer": "No. AP2 agent payments are not yet available in the UK. Heimdell Tech Ai has a v0.2 sandbox built and ready for when AP2 launches in the UK. Customers pay via Stripe for now.",
+      "tags": [
+        "ap2",
+        "agent-payments",
+        "uk",
+        "availability"
+      ],
+      "source": "https://heimdell-tech-ai.co.uk/ap2-agent-payments.html",
+      "aliases": [
+        "Is AP2 available in the UK?",
+        "can UK shops use AP2 yet",
+        "AP2 UK",
+        "is AP2 live in the UK",
+        "when does AP2 launch in the UK"
       ]
     },
     {
@@ -2121,6 +2143,26 @@
         "mot prices",
         "how much is a Business Technology MOT",
         "£199 mot"
+      ]
+    },
+    {
+      "id": "mot-no-99",
+      "question": "Can I pay £99 for the MOT?",
+      "answer": "No. There is no £99 Business Technology MOT. The introductory Essential MOT is £199 for the first 10 eligible UK bookings, subject to availability. The standard Essential MOT is £349 for up to five agreed Windows computers. Plus is £549 for up to ten, and Premium is £749 for an extended agreed review.",
+      "tags": [
+        "business technology mot",
+        "mot-no-99"
+      ],
+      "source": "https://heimdell-tech-ai.co.uk/business-technology-mot.html",
+      "aliases": [
+        "£99 MOT",
+        "is the MOT £99",
+        "pay £99 for the MOT",
+        "MOT for £99",
+        "can I get the MOT for £99",
+        "99 pound MOT",
+        "is there a £99 MOT",
+        "£99 Business Technology MOT"
       ]
     },
     {

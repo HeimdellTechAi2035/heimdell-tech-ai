@@ -26,7 +26,7 @@ const PATHS = new Set(['/a2a/v1', '/api/a2a/v1']);
 const CORS = {
   'Access-Control-Allow-Origin': '*',
   'Access-Control-Allow-Methods': 'POST, OPTIONS',
-  'Access-Control-Allow-Headers': 'Content-Type, A2A-Extensions',
+  'Access-Control-Allow-Headers': 'Content-Type, A2A-Extensions, A2A-Version',
   'Access-Control-Max-Age': '86400'
 };
 
