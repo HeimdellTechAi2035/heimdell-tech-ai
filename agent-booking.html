@@ -156,6 +156,14 @@ a.nav-tpv-btn{display:inline-flex;align-items:center;justify-content:center;padd
             <p>The &pound;199 introductory price is for the first 10 bookings only. Prices include no VAT because we are not VAT registered. The same information is available as <a href="/agent-booking.json">agent-booking.json</a>.</p>
         </div>
 
+        <div class="contact-card" id="mcp">
+            <h2>MCP and AP2 tools</h2>
+            <ul>
+                <li><strong>MCP server:</strong> <a href="https://agent.heimdell-tech-ai.co.uk/mcp">https://agent.heimdell-tech-ai.co.uk/mcp</a> (no sign-in). Payment-step tools: <code>list_mot_options</code> and <code>get_mot_checkout_offer</code>. They return options, a signed checkout offer, the calendar link and the Stripe link. They book nothing and take no payment.</li>
+                <li><strong>AP2 sandbox:</strong> <a href="https://agent.heimdell-tech-ai.co.uk/ap2">https://agent.heimdell-tech-ai.co.uk/ap2</a> returns a merchant-signed checkout offer and receipt (AP2 v0.2). AP2 payment is not accepted yet; the customer pays on Stripe.</li>
+            </ul>
+        </div>
+
         <div class="contact-card">
             <h2>Frequently asked questions</h2>
             <div class="faq-item"><h3>Can an AI agent pay for the MOT on the customer&#x27;s behalf?</h3><p>The agent can prepare everything and pass its user the links. The customer enters their own payment details on Stripe. We do not yet accept an AP2 mandate, so an agent cannot complete payment alone.</p></div><div class="faq-item"><h3>Is AP2 supported for this booking?</h3><p>Not yet. An AP2 merchant endpoint is in development. Until it is live, the Stripe payment link is the only way to pay.</p></div><div class="faq-item"><h3>What happens after payment?</h3><p>The customer gets an onboarding call with a member of our team. A full refund is available if they cancel before that call. Terms are in section 2A of the terms of service.</p></div>

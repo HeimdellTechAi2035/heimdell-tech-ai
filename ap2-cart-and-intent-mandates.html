@@ -238,6 +238,7 @@ a.nav-tpv-btn{display:inline-flex;align-items:center;justify-content:center;padd
             <p>Definition: <a href="/what-is-ap2-agent-payments-protocol.html">what AP2 is</a>. Build: <a href="/ap2-agent-payments.html">AP2 implementation</a>. Each page keeps its own canonical URL.</p>
         </div>
         <div class="contact-card">
+            <p><strong>Update, AP2 v0.2:</strong> the specification now names these a <em>Checkout mandate</em> (what used to be called the cart mandate) and a <em>Payment mandate</em>, each with an open and a closed form. The ideas below still apply. Our own <a href="/ap2-agent-payments.html#supports-today">sandbox endpoint</a> follows v0.2.</p>
             <h2>Why a UK business should care which mandate it is</h2>
             <p>A mandate is a digitally signed record of what was allowed and who signed for it. It sits beside the payment. It is not the payment. Google announced AP2 in September 2025 as an open protocol. In April 2026 the FIDO Alliance said it would develop agent-commerce standards using Google&rsquo;s AP2 contribution. That announcement does not mean every UK acquirer or payment provider can take an agent payment today. If your provider cannot, a mandate on a slide is not a live checkout. Check the current specification and the provider before anyone writes integration code.</p>
             <h2>Cart mandate: the customer is looking at the basket</h2>
