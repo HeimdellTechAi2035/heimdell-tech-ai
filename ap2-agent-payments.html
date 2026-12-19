@@ -289,7 +289,7 @@ a.nav-tpv-btn{display:inline-flex;align-items:center;justify-content:center;padd
             <p>We are open about this because we sell AP2 help to other businesses. Our own Business Technology MOT can be found and booked by an AI agent, but it does <strong>not</strong> yet accept an AP2 payment from one.</p>
             <ul>
                 <li><strong>Works today:</strong> an agent can read our prices and payment methods, then hand its user the calendar link to pick a date and the secure Stripe payment link. The customer pays on Stripe themselves. Steps for agents are on the <a href="/agent-booking.html">agent booking page</a>.</li>
-                <li><strong>Not live yet:</strong> an AP2 merchant endpoint that receives an agent&rsquo;s intent mandate and returns a signed cart mandate for the MOT. This is in development and we will say so here when it is live.</li>
+                <li><strong>Sandbox, not payments:</strong> a test AP2 merchant endpoint at <a href="https://agent.heimdell-tech-ai.co.uk/ap2">agent.heimdell-tech-ai.co.uk/ap2</a> returns a signed checkout offer for the MOT (ES256, public key published) and a signed receipt. It does <strong>not</strong> take payment: the receipt says AP2 payment is not supported and points to the Stripe link. It follows AP2 v0.2 and may change as the specification does.</li>
             </ul>
         </div>
 

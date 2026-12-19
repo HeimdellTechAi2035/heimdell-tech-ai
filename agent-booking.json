@@ -62,5 +62,12 @@
   "contact": {
     "email": "contact@heimdell-tech-ai.co.uk",
     "phone": "+44 3309 122 625"
+  },
+  "ap2Sandbox": {
+    "status": "sandbox",
+    "note": "Signed checkout offer and receipt only. AP2 payment is not accepted; pay on Stripe.",
+    "endpoint": "https://agent.heimdell-tech-ai.co.uk/ap2",
+    "publicKeys": "https://agent.heimdell-tech-ai.co.uk/ap2/.well-known/jwks.json",
+    "specVersion": "AP2 v0.2"
   }
 }
