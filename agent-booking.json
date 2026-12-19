@@ -68,6 +68,14 @@
     "note": "Signed checkout offer and receipt only. AP2 payment is not accepted; pay on Stripe.",
     "endpoint": "https://agent.heimdell-tech-ai.co.uk/ap2",
     "publicKeys": "https://agent.heimdell-tech-ai.co.uk/ap2/.well-known/jwks.json",
-    "specVersion": "AP2 v0.2"
+    "specVersion": "AP2 v0.2",
+    "a2aEndpoint": "https://agent.heimdell-tech-ai.co.uk/ap2/a2a",
+    "agentCard": "https://agent.heimdell-tech-ai.co.uk/ap2/.well-known/agent-card.json",
+    "a2aMethod": "message/send",
+    "dataParts": {
+      "catalogue": "text part, or data {\"catalog_search\": \"...\"}",
+      "createCheckout": "data {\"cart_id\": \"mot-essential\"}",
+      "receipt": "data {\"checkout_jwt\": \"...\", \"checkout_hash\": \"...\"}"
+    }
   }
 }

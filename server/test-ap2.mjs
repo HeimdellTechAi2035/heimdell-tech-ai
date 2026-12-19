@@ -12,6 +12,7 @@ const u = (p) => `http://127.0.0.1:${port}/ap2${p}`;
 let fail = 0;
 const t = (name, ok, extra = '') => { console.log((ok ? 'PASS ' : 'FAIL ') + name + (ok ? '' : ' ' + extra)); if (!ok) fail++; };
 const post = (p, b) => fetch(u(p), { method: 'POST', body: JSON.stringify(b) }).then(async (r) => ({ s: r.status, j: await r.json() }));
+const verifyLocal = (j) => { const [h, p, s] = j.split('.'); return crypto.verify('sha256', Buffer.from(`${h}.${p}`), { key: globalThis.__pub, dsaEncoding: 'ieee-p1363' }, Buffer.from(s, 'base64url')); };
 const dec = (j) => JSON.parse(Buffer.from(j.split('.')[1], 'base64url').toString());
 
 try {
@@ -31,6 +32,7 @@ try {
   const hdr = JSON.parse(Buffer.from(c.checkout_jwt.split('.')[0], 'base64url').toString());
   t('header ES256 + kid', hdr.alg === 'ES256' && hdr.kid === jwk.kid);
   const pub = crypto.createPublicKey({ key: jwk, format: 'jwk' });
+  globalThis.__pub = pub;
   const [h, p, s] = c.checkout_jwt.split('.');
   t('signature verifies with PUBLISHED key', crypto.verify('sha256', Buffer.from(`${h}.${p}`), { key: pub, dsaEncoding: 'ieee-p1363' }, Buffer.from(s, 'base64url')));
   t('hash matches', crypto.createHash('sha256').update(c.checkout_jwt).digest('base64url') === c.checkout_hash);
@@ -46,6 +48,26 @@ try {
   t('tampered price rejected', tp.s === 400 && dec(tp.j.receipt).error === 'invalid_or_expired_checkout');
   const wh = await post('/complete', { checkout_jwt: c.checkout_jwt, checkout_hash: 'wrong' });
   t('wrong hash rejected', wh.s === 400 && dec(wh.j.receipt).error === 'checkout_hash_mismatch');
+  // ---- A2A
+  const card = await (await fetch(u('/.well-known/agent-card.json'))).json();
+  t('agent card declares AP2 extension + JSONRPC', card.preferredTransport === 'JSONRPC' && card.capabilities.extensions[0].uri === 'https://github.com/google-agentic-commerce/ap2/v1' && /\/a2a$/.test(card.url));
+  const rpc = (parts, id = 1) => fetch(u('/a2a'), { method: 'POST', body: JSON.stringify({ jsonrpc: '2.0', id, method: 'message/send', params: { message: { kind: 'message', role: 'user', messageId: 'm' + id, parts } } }) }).then((r) => r.json());
+  const a1 = await rpc([{ kind: 'text', text: 'what MOTs do you offer?' }]);
+  t('a2a catalogue', a1.result.status.state === 'completed' && a1.result.artifacts[0].parts[0].data.items.length === 4 && !JSON.stringify(a1).includes('buy.stripe.com'));
+  const a2 = await rpc([{ kind: 'data', data: { cart_id: 'mot-plus' } }], 2);
+  const ck = a2.result.artifacts[0].parts[0].data['ap2.checkout'];
+  t('a2a checkout signed', a2.id === 2 && ck.amount_cents === 54900 && !!verifyLocal(ck.checkout_jwt));
+  const a3 = await rpc([{ kind: 'data', data: { checkout_jwt: ck.checkout_jwt, checkout_hash: ck.checkout_hash } }], 3);
+  const rcp = dec(a3.result.artifacts[0].parts[0].data['ap2.Receipt']);
+  t('a2a receipt honest', rcp.status === 'Error' && rcp.error === 'ap2_payment_not_supported' && a3.result.artifacts[0].parts[0].data.nextSteps.pay === 'https://buy.stripe.com/cNi6oA09LcJy2yebs2cZa02');
+  const a4 = await rpc([{ kind: 'data', data: { checkout_jwt: ck.checkout_jwt.slice(0, -4) + 'AAAA' } }], 4);
+  t('a2a tampered rejected', dec(a4.result.artifacts[0].parts[0].data['ap2.Receipt']).error === 'invalid_or_expired_checkout');
+  const a5 = await rpc([{ kind: 'data', data: { cart_id: 'zzz' } }], 5);
+  t('a2a unknown cart -> failed task', a5.result.status.state === 'failed');
+  const a6 = await fetch(u('/a2a'), { method: 'POST', body: JSON.stringify({ jsonrpc: '2.0', id: 6, method: 'tasks/get', params: {} }) }).then((r) => r.json());
+  t('a2a unsupported method -> -32601', a6.error && a6.error.code === -32601);
+  const a7 = await fetch(u('/a2a'), { method: 'POST', body: 'not json' }).then((r) => r.json());
+  t('a2a bad json -> -32700', a7.error && a7.error.code === -32700);
   const nf = await fetch(u('/zzz'));
   t('404 on unknown path', nf.status === 404);
   t('private key file is not served / exists only on disk', fs.existsSync(path.join(dir, 'k.pem')));
