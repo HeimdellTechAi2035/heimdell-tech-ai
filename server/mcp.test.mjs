@@ -171,8 +171,8 @@ describe('Heimdell MCP server', { concurrency: false }, () => {
     assert.match(blob, /£349/);
     assert.match(blob, /£149/);
     assert.doesNotMatch(blob, /£99(?!\d)/);
-    assert.equal(result.data.onlineCheckout, false);
-    assert.match(result.data.payment, /payment link/i);
+    assert.equal(result.data.onlineCheckout, true);
+    assert.match(result.data.payment, /Stripe/i);
     assert.equal(result.data.enquiryFormUrl, 'https://heimdell-tech-ai.co.uk/business-technology-mot.html#booking');
   });
 
@@ -194,7 +194,7 @@ describe('Heimdell MCP server', { concurrency: false }, () => {
     assert.match(result.data.freeFirstCall, /15-minute/);
     assert.equal(result.data.appointmentConfirmed, false);
     assert.equal(result.data.paymentTaken, false);
-    assert.equal(result.data.onlineCheckout, false);
+    assert.equal(result.data.onlineCheckout, true);
   });
 
   test('an incomplete enquiry is not forwarded', async () => {
@@ -328,14 +328,14 @@ describe('Heimdell MCP server', { concurrency: false }, () => {
 
     const listed = await mcpCall('tools/list', {});
     const names = listed.tools.map((tool) => tool.name).sort();
-    assert.deepEqual(names, ['answer_question', 'get_contact_and_booking', 'get_services_and_prices', 'submit_mot_enquiry']);
+    assert.deepEqual(names, ['answer_question', 'get_contact_and_booking', 'get_mot_checkout_offer', 'get_services_and_prices', 'list_mot_options', 'submit_mot_enquiry']);
 
     const prices = toolData(await mcpCall('tools/call', { name: 'get_services_and_prices', arguments: {} }));
     assert.equal(prices.services.length, catalogueJson.services.length);
     assert.doesNotMatch(JSON.stringify(prices), /£99(?!\d)/);
 
     const modern = await mcpCall('tools/list', {}, '2026-07-28');
-    assert.equal(modern.tools.length, 4);
+    assert.equal(modern.tools.length, 6);
     const serverInfo = modern._meta && modern._meta['io.modelcontextprotocol/serverInfo'];
     if (serverInfo) {
       assert.equal(serverInfo.name, serverCard.name);
@@ -343,7 +343,7 @@ describe('Heimdell MCP server', { concurrency: false }, () => {
     }
     const contact = toolData(await mcpCall('tools/call', { name: 'get_contact_and_booking', arguments: {} }, '2026-07-28'));
     assert.equal(contact.phone, '+44 3309 122 625');
-    assert.equal(contact.onlineCheckout, false);
+    assert.equal(contact.onlineCheckout, true);
   });
 
   test('the HTTP enquiry tool reaches the forms gateway', async () => {
@@ -438,11 +438,37 @@ describe('Heimdell MCP server', { concurrency: false }, () => {
     assert.match(full, /https:\/\/agent\.heimdell-tech-ai\.co\.uk\/mcp\/server-card/);
     const robots = readFileSync(new URL('robots.txt', root), 'utf8');
     for (const bot of ['OAI-SearchBot', 'ChatGPT-User', 'GPTBot', 'ClaudeBot', 'Claude-User', 'Claude-SearchBot', 'PerplexityBot', 'Perplexity-User', 'Google-Extended', 'Googlebot', 'Bingbot', 'Applebot', 'Applebot-Extended', 'Amazonbot', 'CCBot']) {
-      assert.match(robots, new RegExp(`User-agent: ${bot}\\nAllow: /`));
+      assert.match(robots, new RegExp(`User-agent: ${bot}\\r?\\nAllow: /`));
     }
     assert.match(robots, /Disallow: \/404\.html/);
     assert.match(robots, /Sitemap: https:\/\/heimdell-tech-ai\.co\.uk\/sitemap\.xml/);
     const sources = ['mcp.mjs', 'mcp-tools.mjs', 'server-card.mjs'].map((name) => readFileSync(new URL(name, import.meta.url), 'utf8')).join('\n');
     assert.doesNotMatch(sources, /£99(?!\d)/);
   });
+});
+
+import { getMotCheckoutOffer, listMotOptions } from './mcp-tools.mjs';
+
+test('list_mot_options returns prices in pounds and takes no payment', async () => {
+  const fake = async () => ({ ok: true, json: async () => ({ items: [{ id: 'mot-essential', title: 'Essential', price: 34900 }] }) });
+  const out = await listMotOptions({ fetch: fake });
+  assert.equal(out.data.options[0].priceGBP, 349);
+  assert.equal(out.data.paymentTaken, false);
+});
+
+test('get_mot_checkout_offer returns a signed offer, links and books nothing', async () => {
+  const fake = async (url, init) => ({ ok: true, json: async () => ({ 'ap2.checkout': { cart_id: JSON.parse(init.body).cart_id, checkout_jwt: 'a.b.c', checkout_hash: 'h', amount_cents: 54900, currency: 'GBP' }, jwks: 'https://x/jwks', nextSteps: { pickDate: 'https://calendar.app.google/E9pkh4r8XczvniGCA', pay: 'https://buy.stripe.com/cNi6oA09LcJy2yebs2cZa02' } }) });
+  const out = await getMotCheckoutOffer('mot-plus', { fetch: fake });
+  assert.equal(out.isError, false);
+  assert.equal(out.data.offer.amountPence, 54900);
+  assert.match(out.data.nextSteps.pay, /^https:\/\/buy\.stripe\.com\//);
+  assert.equal(out.data.paymentTaken, false);
+  assert.equal(out.data.appointmentConfirmed, false);
+});
+
+test('get_mot_checkout_offer rejects unknown options and survives an outage', async () => {
+  const bad = await getMotCheckoutOffer('free-money', { fetch: async () => { throw new Error('should not call'); } });
+  assert.equal(bad.isError, true);
+  const down = await getMotCheckoutOffer('mot-plus', { fetch: async () => ({ ok: false }) });
+  assert.equal(down.isError, true);
 });

@@ -11,7 +11,10 @@ import {
   answerQuestion,
   DEVICE_OPTIONS,
   getContactAndBooking,
+  getMotCheckoutOffer,
   getServicesAndPrices,
+  listMotOptions,
+  MOT_OPTION_IDS,
   SERVICE_OPTIONS,
   submitMotEnquiry
 } from './mcp-tools.mjs';
@@ -71,6 +74,19 @@ function buildServer() {
     description: 'Return the published phone number, email, opening hours, free first-call wording, Business Technology MOT enquiry form URL, and how payment works. This does not book an appointment or take payment.',
     annotations: READ
   }, async () => run(() => getContactAndBooking()));
+
+  server.registerTool('list_mot_options', {
+    title: 'List Business Technology MOT options',
+    description: 'List the four Business Technology MOT options with ids and prices in GBP (introductory GBP 199 for the first 10 bookings, then 349, 549, 749). Read-only. Books and charges nothing.',
+    annotations: READ
+  }, async () => run(() => listMotOptions()));
+
+  server.registerTool('get_mot_checkout_offer', {
+    title: 'Get a signed MOT checkout offer and payment steps',
+    description: 'Return a merchant-signed checkout offer (AP2 v0.2 sandbox, ES256) for one MOT option, plus the calendar link (customer picks a date first) and the Stripe payment link (customer pays second). It books nothing and takes no payment: AP2 payment is not accepted yet and the customer pays on Stripe themselves.',
+    inputSchema: z.object({ optionId: z.enum(MOT_OPTION_IDS) }),
+    annotations: READ
+  }, async ({ optionId }) => run(() => getMotCheckoutOffer(optionId)));
 
   server.registerTool('submit_mot_enquiry', {
     title: 'Submit a Business Technology MOT enquiry',

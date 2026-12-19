@@ -12,7 +12,9 @@ GitHub Pages cannot run the code in `netlify/functions/`, so both protocols run 
 
 ## MCP tools
 
-`get_services_and_prices`, `answer_question` and `get_contact_and_booking` read the catalogue. Phone, free-first-call wording and the "no online checkout / payment link after the quote" wording come from that file.
+`get_services_and_prices`, `answer_question` and `get_contact_and_booking` read the catalogue. Phone, free-first-call wording and the payment wording (pick a date, then pay on Stripe) come from that file.
+
+`list_mot_options` and `get_mot_checkout_offer` call the AP2 sandbox endpoint (`/ap2`, see `ap2-merchant.mjs`). The offer tool returns a merchant-signed checkout JWT plus the calendar and Stripe links. Neither tool books anything or takes payment.
 
 `submit_mot_enquiry` forwards to the existing forms gateway, `https://forms.heimdell-tech-ai.co.uk/heimdell/technology-mot`, which is the `action` of the MOT form and the target of `.github/workflows/verify-business-technology-mot.yml`. It sends only when it has the same required fields as that form: name, business, email, phone, message, postcode, device count and service. Email alone is not enough, because the form requires both email and phone. Anything missing, invalid, or rejected by the gateway is not described as sent: the tool returns the form URL `https://heimdell-tech-ai.co.uk/business-technology-mot.html#booking` and the catalogue phone number. A 303 back to `business-technology-mot.html?sent=1` is the only success signal (the same one the smoke test checks). Success is an enquiry. It does not confirm an appointment or take payment.
 
@@ -134,3 +136,7 @@ Confirmed from [Connecting custom MCP servers in ChatGPT](https://help.openai.co
 7. Review the tools it lists.
 
 OpenAI's [App Security Whitepaper](https://cdn.openai.com/business-guides-and-resources/app-security-whitepaper.pdf) still says workspace owners or admins add an MCP custom app in Developer Mode on Enterprise/Business. If the workspace shows that control instead of the Plugins flow above, an admin uses Developer Mode and adds the same URL. The whitepaper does not list a different URL or auth step.
+
+## AP2 sandbox endpoint and second service
+
+`server/ap2-merchant.mjs` is a separate service (`ap2-merchant.service`, port 8791, route `/ap2`). The MCP server runs as its own `heimdell-mcp.service` (port 8096, route `/mcp`) from `/opt/assistant-mcp`, beside the original assistant, which is unchanged. Tests: `node --test` in `server/` and `node server/test-ap2.mjs`.

@@ -120,7 +120,7 @@ function handleRpc(rpc) {
     const item = CATALOG.find((i) => i.id === data.cart_id);
     if (!item) return failedTask(id, 'unknown cart_id. Valid: ' + CATALOG.map((i) => i.id).join(', '));
     const checkout_jwt = signJwt(checkoutFor(item));
-    return taskResult(id, [{ 'ap2.checkout': { cart_id: item.id, checkout_jwt, checkout_hash: sha256b64u(checkout_jwt), amount_cents: item.price, currency: 'GBP' }, jwks: `${PUBLIC}/.well-known/jwks.json` }], 'checkout');
+    return taskResult(id, [{ 'ap2.checkout': { cart_id: item.id, checkout_jwt, checkout_hash: sha256b64u(checkout_jwt), amount_cents: item.price, currency: 'GBP' }, jwks: `${PUBLIC}/.well-known/jwks.json`, nextSteps: { pickDate: CAL, pay: item.link, instructions: 'https://heimdell-tech-ai.co.uk/agent-booking.html' } }], 'checkout');
   }
   if (data.catalog_search !== undefined || text || !Object.keys(data).length) {
     return taskResult(id, [{ merchant: MERCHANT, currency: 'GBP', priceUnit: 'pence', items: CATALOG.map(({ link, ...i }) => i), next: 'Send a data part {"cart_id": "<id>"} to get a signed checkout offer.' }], 'catalog');
@@ -147,7 +147,7 @@ export const server = http.createServer(async (req, res) => {
       const item = CATALOG.find((i) => i.id === body.cart_id);
       if (!item) return send(res, 400, { error: 'unknown_cart_id', valid: CATALOG.map((i) => i.id) });
       const checkout_jwt = signJwt(checkoutFor(item));
-      return send(res, 200, { 'ap2.checkout': { cart_id: item.id, checkout_jwt, checkout_hash: sha256b64u(checkout_jwt), amount_cents: item.price, currency: 'GBP' }, jwks: `${BASE}/.well-known/jwks.json` });
+      return send(res, 200, { 'ap2.checkout': { cart_id: item.id, checkout_jwt, checkout_hash: sha256b64u(checkout_jwt), amount_cents: item.price, currency: 'GBP' }, jwks: `${BASE}/.well-known/jwks.json`, nextSteps: { pickDate: CAL, pay: item.link, instructions: 'https://heimdell-tech-ai.co.uk/agent-booking.html' } });
     }
     if (path === `${BASE}/complete` && req.method === 'POST') {
       const body = JSON.parse((await readBody(req)) || '{}');
