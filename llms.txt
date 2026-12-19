@@ -48,6 +48,7 @@ Remote MOTs are not penetration tests or formal certifications. No guaranteed br
 - [Telecom compliance audits and protocol setup (from £850 / £2,500)](https://telecomcompliance.uk/)
 - [AI agent readiness (Custom quote; the scan is free)](https://heimdell-tech-ai.co.uk/ai-agent-readiness.html)
 - [A2A (Agent2Agent) protocol implementation (Custom quote)](https://heimdell-tech-ai.co.uk/a2a-protocol-implementation.html)
+- [Book an MOT through an AI agent (steps, links)](https://heimdell-tech-ai.co.uk/agent-booking.html)
 - [AP2 (Agent Payments Protocol) implementation (Custom quote)](https://heimdell-tech-ai.co.uk/ap2-agent-payments.html)
 - [UCP (Universal Commerce Protocol) readiness](https://heimdell-tech-ai.co.uk/ucp-universal-commerce-protocol.html): Custom quote. for UK online shops. UCP, announced by Google in January 2026 and co-developed with Shopify, lets AI agents discover products and check out. Heimdell Tech Ai checks the /.well-known/ucp profile, product data and policies.
 - [MCP (Model Context Protocol) servers (Custom quote)](https://heimdell-tech-ai.co.uk/mcp-model-context-protocol.html)
