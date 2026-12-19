@@ -103,8 +103,10 @@ Remote MOTs are not penetration tests or formal certifications. No guaranteed br
 - [Full knowledge guide](https://heimdell-tech-ai.co.uk/llms-full.txt): Detailed service, pricing, policy and FAQ information.
 - [Public knowledge catalogue](https://heimdell-tech-ai.co.uk/knowledge/catalogue.json): Structured company facts, services and FAQs used by Heimdell's assistant.
 - [A2A Agent Card](https://heimdell-tech-ai.co.uk/.well-known/agent-card.json): The public assistant's capabilities and interface.
-- [MCP server](https://agent.heimdell-tech-ai.co.uk/mcp): Public Streamable HTTP endpoint, no sign-in. Same assistant: catalogue answers, contact and booking details, and a complete Business Technology MOT enquiry forwarded to the existing form. It cannot take payment: customers pick a date, then pay by card using the links on the MOT page.
+- [MCP server](https://agent.heimdell-tech-ai.co.uk/mcp): Public Streamable HTTP endpoint, no sign-in. Same assistant: catalogue answers, contact and booking details, a complete Business Technology MOT enquiry forwarded to the existing form, and two payment-step tools: list_mot_options and get_mot_checkout_offer (signed offer plus calendar and Stripe links). It cannot take payment: customers pick a date, then pay on Stripe.
 - [MCP server card](https://agent.heimdell-tech-ai.co.uk/mcp/server-card): Connection details for that MCP server.
+- [AP2 sandbox merchant endpoint](https://agent.heimdell-tech-ai.co.uk/ap2): AP2 v0.2 sandbox. Returns a merchant-signed checkout offer and receipt for the MOT; AP2 payment is not accepted yet (pay on Stripe). Keys: https://agent.heimdell-tech-ai.co.uk/ap2/.well-known/jwks.json
+- [AP2 merchant A2A agent card](https://agent.heimdell-tech-ai.co.uk/ap2/.well-known/agent-card.json): A2A message/send for catalogue, checkout offer and receipt.
 - [AI discovery catalogue](https://heimdell-tech-ai.co.uk/.well-known/ai-catalog.json): Discovery entries for Heimdell's A2A assistant and MCP server.
 - [XML sitemap](https://heimdell-tech-ai.co.uk/sitemap.xml): Index of public canonical pages.
 

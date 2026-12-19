@@ -46,6 +46,39 @@
         "url": "https://heimdell-tech-ai.co.uk/"
       },
       "updatedAt": "2026-12-18T12:00:00+00:00"
+    },
+    {
+      "identifier": "urn:air:heimdell-tech-ai.co.uk:agent:assistant",
+      "type": "application/a2a-agent-card+json",
+      "url": "https://agent.heimdell-tech-ai.co.uk/ap2/.well-known/agent-card.json",
+      "displayName": "Heimdell Tech Ai Assistant",
+      "description": "AP2 v0.2 sandbox merchant agent: signed checkout offer and receipt for the Business Technology MOT. No AP2 payment yet; pay on Stripe.",
+      "version": "1.2.0",
+      "tags": [
+        "ai-agents",
+        "a2a",
+        "ap2",
+        "ucp",
+        "mcp",
+        "knowledge-catalog",
+        "uk",
+        "software-development",
+        "telecom",
+        "tpv",
+        "business-technology-mot",
+        "on-site-it-repairs",
+        "monthly-it-support",
+        "preston",
+        "lancashire",
+        "ai-systems-audits",
+        "cyber-security-assessments",
+        "staff-cyber-security-training"
+      ],
+      "publisher": {
+        "name": "Heimdell Tech Ai Ltd",
+        "url": "https://heimdell-tech-ai.co.uk/"
+      },
+      "updatedAt": "2026-12-18T12:00:00+00:00"
     }
   ]
 }

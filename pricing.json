@@ -467,6 +467,25 @@
     "paymentMethodsNotOffered": [
       "PayPal",
       "Bank transfer"
-    ]
+    ],
+    "agentBooking": {
+      "page": "https://heimdell-tech-ai.co.uk/agent-booking.html",
+      "json": "https://heimdell-tech-ai.co.uk/agent-booking.json",
+      "mcp": {
+        "endpoint": "https://agent.heimdell-tech-ai.co.uk/mcp",
+        "paymentStepTools": [
+          "list_mot_options",
+          "get_mot_checkout_offer"
+        ],
+        "note": "No booking or payment is made through MCP; the customer pays on Stripe."
+      },
+      "ap2": {
+        "status": "sandbox",
+        "endpoint": "https://agent.heimdell-tech-ai.co.uk/ap2",
+        "agentCard": "https://agent.heimdell-tech-ai.co.uk/ap2/.well-known/agent-card.json",
+        "specVersion": "AP2 v0.2",
+        "note": "Signed offer and receipt only. AP2 payment not accepted yet."
+      }
+    }
   }
 }

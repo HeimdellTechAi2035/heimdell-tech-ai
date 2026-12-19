@@ -1,7 +1,7 @@
 {
   "name": "Heimdell Tech Ai Assistant",
   "description": "Answers questions about Heimdell Tech Ai Ltd, a UK software development and IT consultancy (Preston, Lancashire) that helps businesses get ready for AI agents (A2A, AP2, UCP, MCP and Knowledge Catalog), covering services, pricing, service areas, expertise and policies. The AI agent readiness review, UCP, Knowledge Catalog, A2A, AP2, MCP and systems architecture are a custom quote. The agent-readiness scan is free. Heimdell TPV (third-party verification) and telecom compliance guides now live at https://telecomcompliance.uk/. Provides on-site Business Technology MOTs in Preston/Lancashire (introductory £199; standard Essential £349, Plus £549, Premium £749), authorised IT repairs from £65/hour plus parts and monthly IT maintenance from £149/month with agreed exclusions. Booking enquiries: https://heimdell-tech-ai.co.uk/business-technology-mot.html#booking. Also covers separate AI systems audits, cyber security assessments and staff cyber security training. Contact: phone +44 3309 122 625 or contact@heimdell-tech-ai.co.uk. A free, no-obligation 15-minute first call can be booked via the MOT page form or by phone. Business Technology MOTs are booked by picking a date in our calendar and then paying online by card (Stripe payment links on the MOT page); you first pick a date in our calendar, then pay, and you get an onboarding call with a member of our team after payment. A public MCP endpoint (Streamable HTTP, no authentication) is at https://agent.heimdell-tech-ai.co.uk/mcp. MOT payment methods: card, Apple Pay, Google Pay, Link, Klarna (via Stripe).",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "documentationUrl": "https://heimdell-tech-ai.co.uk/llms-full.txt",
   "iconUrl": "https://heimdell-tech-ai.co.uk/heimdell-tech-ai-silver-protocol-logo.png",
   "provider": {
@@ -86,7 +86,7 @@
     {
       "id": "mot-enquiry",
       "name": "Business Technology MOT booking guidance",
-      "description": "Explains how to pick a date and pay for a Business Technology MOT: prices, what is covered, the secure Stripe payment links (£199 introductory, £349, £549, £749), the phone number and the enquiry form. The customer completes the payment themselves. An onboarding call with our team follows payment. This skill cannot take payment or confirm a date itself. Payment methods: debit/credit card, Apple Pay, Google Pay, Link and Klarna via Stripe; PayPal and bank transfer are not offered.",
+      "description": "Explains how to pick a date and pay for a Business Technology MOT: prices, what is covered, the secure Stripe payment links (£199 introductory, £349, £549, £749), the phone number and the enquiry form. The customer completes the payment themselves. An onboarding call with our team follows payment. This skill cannot take payment or confirm a date itself. Payment methods: debit/credit card, Apple Pay, Google Pay, Link and Klarna via Stripe; PayPal and bank transfer are not offered. AI assistants can also use the MCP tools list_mot_options and get_mot_checkout_offer (https://agent.heimdell-tech-ai.co.uk/mcp), and an AP2 v0.2 sandbox merchant endpoint (https://agent.heimdell-tech-ai.co.uk/ap2) returns a signed checkout offer and receipt; payment is made on Stripe, not through AP2.",
       "tags": [
         "apple-pay",
         "booking",

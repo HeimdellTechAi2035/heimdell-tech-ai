@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-18",
+  "version": "2026-12-19",
   "organisation": {
     "legalName": "Heimdell Tech Ai Ltd",
     "tradingName": "Heimdell Tech Ai",
@@ -434,7 +434,10 @@
       "aliases": [
         "cost of AP2",
         "AP2 price",
-        "agent payments pricing"
+        "agent payments pricing",
+        "what does AP2 cost",
+        "how much is AP2",
+        "AP2 cost"
       ]
     },
     {
@@ -730,7 +733,11 @@
         "how do AI agents pay for things",
         "can AI agents pay for things",
         "how AI agents pay",
-        "agents paying"
+        "agents paying",
+        "what is AP2",
+        "what does AP2 mean",
+        "explain AP2",
+        "AP2 meaning"
       ]
     },
     {
@@ -813,7 +820,9 @@
       "aliases": [
         "model context protocol",
         "MCP server",
-        "connect AI to my systems"
+        "connect AI to my systems",
+        "what is MCP",
+        "explain MCP"
       ]
     },
     {
@@ -2597,7 +2606,7 @@
     {
       "id": "agent-can-book-or-pay",
       "question": "Can an AI agent book or pay for an MOT?",
-      "answer": "An AI agent can read our prices and pass its user the calendar link (https://calendar.app.google/E9pkh4r8XczvniGCA) to pick a date, then the secure payment link for the MOT they choose: £199 introductory https://buy.stripe.com/eVq8wIaOpeRG6OufIicZa00 , £349 https://buy.stripe.com/00w9AMcWxcJy8WC2VwcZa01 , £549 https://buy.stripe.com/cNi6oA09LcJy2yebs2cZa02 , £749 https://buy.stripe.com/14A5kw3lXaBq4GmdAacZa03 . The customer completes the card payment themselves on Stripe. The customer picks a date first, then pays; an onboarding call with our team follows payment. We do not yet support automated agent-to-agent payments such as AP2 for our own services. Step-by-step instructions for agents are at https://heimdell-tech-ai.co.uk/agent-booking.html and as JSON at https://heimdell-tech-ai.co.uk/agent-booking.json.",
+      "answer": "An AI agent can read our prices and pass its user the calendar link (https://calendar.app.google/E9pkh4r8XczvniGCA) to pick a date, then the secure payment link for the MOT they choose: £199 introductory https://buy.stripe.com/eVq8wIaOpeRG6OufIicZa00 , £349 https://buy.stripe.com/00w9AMcWxcJy8WC2VwcZa01 , £549 https://buy.stripe.com/cNi6oA09LcJy2yebs2cZa02 , £749 https://buy.stripe.com/14A5kw3lXaBq4GmdAacZa03 . The customer completes the card payment themselves on Stripe. The customer picks a date first, then pays; an onboarding call with our team follows payment. We do not yet accept AP2 payments for our own services. Steps for agents, our MCP tools and our AP2 sandbox are on https://heimdell-tech-ai.co.uk/agent-booking.html. Step-by-step instructions for agents are at https://heimdell-tech-ai.co.uk/agent-booking.html and as JSON at https://heimdell-tech-ai.co.uk/agent-booking.json.",
       "tags": [
         "agent-booking"
       ],
@@ -2648,6 +2657,46 @@
         "Android pay"
       ],
       "source": "https://heimdell-tech-ai.co.uk/business-technology-mot.html"
+    },
+    {
+      "id": "mot-mcp-tools",
+      "question": "Can an AI assistant get an MOT quote and payment steps from your server?",
+      "answer": "Yes. Our public MCP server (https://agent.heimdell-tech-ai.co.uk/mcp, no sign-in) has two tools for the MOT: list_mot_options returns the four options and their prices, and get_mot_checkout_offer returns a signed checkout offer for the option chosen, with the calendar link (pick a date first) and the Stripe payment link (pay second). Neither tool books anything or takes payment. The customer pays on Stripe themselves, then has an onboarding call with our team.",
+      "tags": [
+        "agent-booking",
+        "payment"
+      ],
+      "aliases": [
+        "MCP tools for booking an MOT",
+        "payment steps for an AI assistant",
+        "quote tool for AI assistants",
+        "checkout offer tool",
+        "list_mot_options",
+        "get_mot_checkout_offer",
+        "can ChatGPT get an MOT quote",
+        "what tools does your MCP server have"
+      ],
+      "source": "https://heimdell-tech-ai.co.uk/agent-booking.html"
+    },
+    {
+      "id": "ap2-sandbox-endpoint",
+      "question": "Do you take agent payments for your own MOT bookings?",
+      "answer": "Not through AP2 yet. We run an AP2 v0.2 sandbox merchant endpoint (https://agent.heimdell-tech-ai.co.uk/ap2) that returns a merchant-signed checkout offer and a signed receipt, over REST or A2A message/send. The receipt says AP2 payment is not accepted yet and points to the Stripe payment link, because no payment processor we can use supports AP2 payments yet. Customers pick a date in our calendar, then pay on Stripe. Details: https://heimdell-tech-ai.co.uk/agent-booking.html",
+      "tags": [
+        "agent-booking",
+        "payment"
+      ],
+      "aliases": [
+        "do you accept AP2 payments for your own MOT",
+        "does Heimdell accept AP2 payments for the MOT",
+        "can I pay for the MOT with AP2",
+        "is Heimdell AP2 ready",
+        "are you ready for agent payments",
+        "can an AI agent pay you directly",
+        "merchant sandbox for agents",
+        "do you have an agent checkout endpoint"
+      ],
+      "source": "https://heimdell-tech-ai.co.uk/ap2-agent-payments.html"
     }
   ]
 }
