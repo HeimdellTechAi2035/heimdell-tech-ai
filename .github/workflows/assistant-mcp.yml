@@ -11,6 +11,7 @@ on:
       - '.well-known/agent.json'
       - '.well-known/agent-card.json'
       - '.well-known/ai-catalog.json'
+      - '.well-known/mcp-registry-auth'
       - 'llms.txt'
       - 'llms-full.txt'
       - 'robots.txt'

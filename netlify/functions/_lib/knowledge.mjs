@@ -62,6 +62,7 @@ function score(queryTokens, fields) {
 }
 
 const PRICE_INTENT = /\b(cost|costs|price|prices|pricing|priced|how much|charge|charges|fee|fees|quote|quotes|afford|expensive|cheap|budget)\b/i;
+const NINETY_NINE_INTENT = /£\s*99\b/;
 const COMPARE_INTENT = /\b(vs|versus|difference|differences|different|compare|compared|comparison|between|better)\b/i;
 // Some answers only make sense for a certain kind of question: a price answer should lead for "how much...", a comparison for "what's the difference...".
 // Otherwise they are ranked down, so "what is MCP" gets the definition rather than the cost or a comparison.
@@ -149,7 +150,15 @@ export async function searchKnowledge(query, limit = 3) {
   const qTokens = tokenize(query);
   if (qTokens.length === 0) return { matches: [], catalogueVersion: catalogue.version };
 
-  const scored = entries.map((e) => ({ e, s: score(qTokens, e) * e.weight * intentFactor(e, query) }));
+  const askedNinetyNine = NINETY_NINE_INTENT.test(query);
+  const scored = entries.map((e) => {
+    let s = score(qTokens, e) * e.weight * intentFactor(e, query);
+    // A £99 question must not land on the general "can I pay online?" FAQ, which starts with Yes.
+    const ninetyNineEntry = NINETY_NINE_INTENT.test(`${e.question || ''} ${(e.aliases || []).join(' ')}`);
+    if (askedNinetyNine && ninetyNineEntry) s *= 4;
+    if (!askedNinetyNine && ninetyNineEntry) s *= 0.25;
+    return { e, s };
+  });
   scored.sort((a, b) => b.s - a.s);
   const matches = scored
     .filter((x) => x.s > 0)
