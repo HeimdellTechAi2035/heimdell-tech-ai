@@ -2681,7 +2681,7 @@
     {
       "id": "ap2-sandbox-endpoint",
       "question": "Do you take agent payments for your own MOT bookings?",
-      "answer": "Not through AP2 yet. We run an AP2 v0.2 sandbox merchant endpoint (https://agent.heimdell-tech-ai.co.uk/ap2) that returns a merchant-signed checkout offer and a signed receipt, over REST or A2A message/send. The receipt says AP2 payment is not accepted yet and points to the Stripe payment link, because no payment processor we can use supports AP2 payments yet. Customers pick a date in our calendar, then pay on Stripe. Details: https://heimdell-tech-ai.co.uk/agent-booking.html",
+      "answer": "Not through AP2 yet. We run an AP2 v0.2 sandbox merchant endpoint (https://agent.heimdell-tech-ai.co.uk/ap2) that returns a merchant-signed checkout offer and a signed receipt, over REST or A2A message/send. The receipt says AP2 payment is not accepted yet and points to the Stripe payment link, because we have not connected an AP2-capable payment provider yet. Several providers have announced AP2 support and we are checking which are available to UK businesses. Customers pick a date in our calendar, then pay on Stripe. Details: https://heimdell-tech-ai.co.uk/agent-booking.html",
       "tags": [
         "agent-booking",
         "payment"
