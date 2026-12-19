@@ -556,6 +556,9 @@ describe('Heimdell MCP server', { concurrency: false }, () => {
     assert.match(preston, /pick a date in the calendar, then pay on Stripe/);
     const pricing = JSON.parse(readFileSync(new URL('pricing.json', root), 'utf8'));
     assert.equal(pricing.lastUpdated, '2026-12-19');
+    const registryAuth = readFileSync(new URL('.well-known/mcp-registry-auth', root), 'utf8');
+    assert.equal(registryAuth.trim(), 'v=MCPv1; k=ed25519; p=0jIetSCzvchecMsu4ivnY4ii1/Ky6R+E21lZxCGM3M0=');
+    assert.equal(registryAuth.trim().split('\n').length, 1);
     const robots = readFileSync(new URL('robots.txt', root), 'utf8');
     for (const bot of ['OAI-SearchBot', 'ChatGPT-User', 'GPTBot', 'ClaudeBot', 'Claude-User', 'Claude-SearchBot', 'PerplexityBot', 'Perplexity-User', 'Google-Extended', 'Googlebot', 'Bingbot', 'Applebot', 'Applebot-Extended', 'Amazonbot', 'CCBot']) {
       assert.match(robots, new RegExp(`User-agent: ${bot}\\r?\\nAllow: /`));

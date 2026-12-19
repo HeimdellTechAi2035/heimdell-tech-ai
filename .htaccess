@@ -20,6 +20,11 @@ Redirect 301 /case-study-scaling-compliance.html /case-studies.html
     Header set Referrer-Policy "strict-origin-when-cross-origin"
 </IfModule>
 
+# Official MCP Registry HTTP domain verification
+<Files "mcp-registry-auth">
+    ForceType text/plain
+</Files>
+
 # Cache control for static assets
 <IfModule mod_expires.c>
     ExpiresActive On
