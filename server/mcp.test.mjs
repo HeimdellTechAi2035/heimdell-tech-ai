@@ -426,7 +426,7 @@ describe('Heimdell MCP server', { concurrency: false }, () => {
     const card = readFileSync(new URL('.well-known/agent-card.json', root), 'utf8');
     assert.equal(agent, card);
     const parsed = JSON.parse(agent);
-    assert.equal(parsed.version, '1.2.1');
+    assert.equal(parsed.version, '1.2.2');
     assert.equal(parsed.extensions[0].params.url, 'https://agent.heimdell-tech-ai.co.uk/mcp');
     const catalog = JSON.parse(readFileSync(new URL('.well-known/ai-catalog.json', root), 'utf8'));
     const mcpEntry = catalog.entries.find((entry) => entry.type === 'application/mcp-server-card+json');
