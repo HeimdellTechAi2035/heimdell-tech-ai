@@ -1,7 +1,7 @@
 {
   "name": "Heimdell Tech Ai Assistant",
   "description": "Answers questions about Heimdell Tech Ai Ltd, a UK software development and IT consultancy (Preston, Lancashire) that helps businesses get ready for AI agents (A2A, AP2, UCP, MCP and Knowledge Catalog), covering services, pricing, service areas, expertise and policies. The AI agent readiness review, UCP, Knowledge Catalog, A2A, AP2, MCP and systems architecture are a custom quote. The agent-readiness scan is free. Heimdell TPV (third-party verification) and telecom compliance guides now live at https://telecomcompliance.uk/. Provides on-site Business Technology MOTs in Preston/Lancashire (introductory £199; standard Essential £349, Plus £549, Premium £749), authorised IT repairs from £65/hour plus parts and monthly IT maintenance from £149/month with agreed exclusions. Booking enquiries: https://heimdell-tech-ai.co.uk/business-technology-mot.html#booking. Also covers separate AI systems audits, cyber security assessments and staff cyber security training. Contact: phone +44 3309 122 625 or contact@heimdell-tech-ai.co.uk. A free, no-obligation 15-minute first call can be booked via the MOT page form or by phone. Business Technology MOTs are booked by picking a date in our calendar and then paying online by card (Stripe payment links on the MOT page); you first pick a date in our calendar, then pay, and you get an onboarding call with a member of our team after payment. A public MCP endpoint (Streamable HTTP, no authentication) is at https://agent.heimdell-tech-ai.co.uk/mcp. MOT payment methods: card, Apple Pay, Google Pay, Link, Klarna (via Stripe).",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "documentationUrl": "https://heimdell-tech-ai.co.uk/llms-full.txt",
   "iconUrl": "https://heimdell-tech-ai.co.uk/heimdell-tech-ai-silver-protocol-logo.png",
   "provider": {
@@ -123,7 +123,30 @@
       "params": {
         "url": "https://agent.heimdell-tech-ai.co.uk/mcp",
         "transport": "streamable-http",
-        "serverCard": "https://agent.heimdell-tech-ai.co.uk/mcp/server-card"
+        "serverCard": "https://agent.heimdell-tech-ai.co.uk/mcp/server-card",
+        "tools": [
+          "get_services_and_prices",
+          "answer_question",
+          "get_contact_and_booking",
+          "list_mot_options",
+          "get_mot_checkout_offer",
+          "submit_mot_enquiry"
+        ],
+        "bookingTools": "list_mot_options and get_mot_checkout_offer return the MOT options and a signed checkout offer with the calendar and Stripe links. They book nothing and take no payment."
+      }
+    },
+    {
+      "uri": "https://heimdell-tech-ai.co.uk/ap2-sandbox",
+      "description": "AP2 v0.2 sandbox merchant agent for the Business Technology MOT. Returns a merchant-signed checkout offer and a signed receipt. AP2 payment is not accepted yet; the customer pays on Stripe. This assistant does not itself speak AP2: use the merchant agent card below.",
+      "required": false,
+      "params": {
+        "status": "sandbox",
+        "agentCard": "https://agent.heimdell-tech-ai.co.uk/ap2/.well-known/agent-card.json",
+        "endpoint": "https://agent.heimdell-tech-ai.co.uk/ap2/a2a",
+        "rest": "https://agent.heimdell-tech-ai.co.uk/ap2",
+        "publicKeys": "https://agent.heimdell-tech-ai.co.uk/ap2/.well-known/jwks.json",
+        "specVersion": "AP2 v0.2",
+        "bookingSteps": "https://heimdell-tech-ai.co.uk/agent-booking.html"
       }
     }
   ],
