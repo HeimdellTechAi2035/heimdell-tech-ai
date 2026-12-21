@@ -1,8 +1,14 @@
 {
   "name": "Heimdell Tech Ai Ltd: Business Technology MOT booking for AI agents",
-  "updated": "2026-12-19",
+  "updated": "2026-12-21",
   "page": "https://heimdell-tech-ai.co.uk/agent-booking.html",
   "agentPaymentProtocolStatus": "AP2 not yet supported for these services. The customer pays on Stripe themselves.",
+  "homeDigitalSafetyCheck": {
+    "note": "The Home Digital Safety Check (for households and families) is a separate consumer service, booked by enquiry — not through this online-payment flow and not the business Business Technology MOT.",
+    "page": "https://heimdell-tech-ai.co.uk/home-digital-safety-check.html",
+    "prices": "Remote £45; In-home £89 (Preston and Lancashire); In-home Plus £129; Protect Your Parents visit £89; Family Safety Plan £99/year",
+    "booking": "Free 15-minute call, phone +44 3309 122 625, email contact@heimdell-tech-ai.co.uk, or the contact form at https://heimdell-tech-ai.co.uk/contact.html"
+  },
   "steps": [
     {
       "step": 1,

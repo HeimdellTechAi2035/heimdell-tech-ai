@@ -21,7 +21,7 @@
   var MOT_FOCUS = cfg('focus', '') === 'mot';
   var SUGGESTIONS = MOT_FOCUS
     ? ['How much is a Business Technology MOT?', 'What is included in the MOT?', 'Do you offer Wazuh monitoring through Mary?']
-    : ['How much is a Business Technology MOT?', 'Do you offer monthly IT support?', 'Will Mary text or call me about security issues?', 'Do you audit business processes for AI and automation opportunities?', 'Is the first 15-minute call free?', 'Where are you based?'];
+    : ['How much is a Business Technology MOT?', 'Do you offer monthly IT support?', 'Do you check home computers and phones for scams?', 'Can you make sure my elderly parents are safe online?', 'Do you audit business processes for AI and automation opportunities?', 'Is the first 15-minute call free?', 'Where are you based?'];
 
   var seq = 0, busy = false, lastSend = 0;
   var ctx = (window.crypto && crypto.randomUUID) ? crypto.randomUUID() : 'ctx-' + Math.random().toString(36).slice(2);
@@ -310,7 +310,7 @@
     if (greeted) return; greeted = true;
     addBot(MOT_FOCUS
       ? 'Hi, I\'m Heimdell\'s assistant. Ask about the £199 introductory Business Technology MOT, remote checks across the UK, maintenance from £149/month or the planned Wazuh monitoring and Mary alerts pilot.'
-      : 'Hi, I\'m Heimdell\'s assistant. Ask about our Business Technology MOTs from £199, UK-wide remote checks, scoped maintenance from £149/month, AI automation audits or our planned monitoring and Mary alerts pilot. What would you like to know?');
+      : 'Hi, I\'m Heimdell\'s assistant. Ask about our Business Technology MOTs from £199, UK-wide remote checks, scoped maintenance from £149/month, AI automation audits, our Home Digital Safety Check for families and parents, or our planned monitoring and Mary alerts pilot. What would you like to know?');
     addChips(SUGGESTIONS.map(function (t) { return { label: t }; }), function (it) { ask(it.label); });
     loadCatalogue().catch(function () {});   // warm the local copy so the fallback and Topics are instant
   }

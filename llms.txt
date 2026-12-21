@@ -1,6 +1,6 @@
 # Heimdell Tech Ai
 
-> Heimdell Tech Ai Ltd (Companies House 16478408, ICO ZC079121) is a UK software development and IT consultancy (SIC 62012) based in Preston, Lancashire, founded on 28 May 2025. It accepts UK-wide Business Technology MOT enquiries and offers scoped monthly maintenance and AI automation audits and builds, alongside software, websites, AI and AI agent readiness (A2A, AP2, UCP, MCP and Knowledge Catalog). Heimdell TPV and telecom compliance guides are at https://telecomcompliance.uk/
+> Heimdell Tech Ai Ltd (Companies House 16478408, ICO ZC079121) is a UK software development and IT consultancy (SIC 62012) based in Preston, Lancashire, founded on 28 May 2025. It accepts UK-wide Business Technology MOT enquiries and offers scoped monthly maintenance and AI automation audits and builds, alongside software, websites, AI and AI agent readiness (A2A, AP2, UCP, MCP and Knowledge Catalog). For households and families it also offers a Home Digital Safety Check (scams, online safety, backups, Wi-Fi and device health) from £45 remote or £89 in-home in Preston and Lancashire. Heimdell TPV and telecom compliance guides are at https://telecomcompliance.uk/
 
 Use "Heimdell Tech Ai". Do not use another brand name for the TPV service. Heimdell TPV and telecom compliance guides are now at https://telecomcompliance.uk/ — that site is part of Heimdell Tech Ai, not a separate company, and it does not forward back to heimdell-tech-ai.co.uk.
 
@@ -24,6 +24,18 @@ Remote MOTs are not penetration tests or formal certifications. No guaranteed br
 - Monitoring pilot: https://heimdell-tech-ai.co.uk/business-technology-mot.html#monitoring
 - Business efficiency audit: https://heimdell-tech-ai.co.uk/business-technology-mot.html#business-efficiency
 - Prices: https://heimdell-tech-ai.co.uk/pricing.html
+
+## Home Digital Safety Check (households and families)
+
+A separate consumer service, not the business MOT: an honest, independent check that a household is safe online — scams and online safety, antivirus, updates and device health, backups, Wi-Fi security, email and account protection, and child and family controls — with a plain-English written report. The customer pays for the check, so the advice is independent; fixing anything is their choice.
+
+Remote across the UK using Quick Assist (Microsoft's own Windows tool; nothing is installed and the customer watches throughout), about 45–60 minutes plus the report. In-home visits cover Preston and Lancashire.
+
+Prices: Remote £45; In-home £89 (up to around five devices plus Wi-Fi); In-home Plus £129 (the check plus up to 45 minutes of agreed fixes); Protect Your Parents in-home visit £89 (an older relative checked for scams and secured, with a report for the family); Family Safety Plan £99/year (yearly re-check plus priority remote help).
+
+Booked by enquiry only — a free 15-minute call, phone +44 3309 122 625, email contact@heimdell-tech-ai.co.uk, or the contact form. There is no online payment link; this is not the business MOT Stripe flow.
+
+- Home Digital Safety Check: https://heimdell-tech-ai.co.uk/home-digital-safety-check.html
 
 ## Contact and free first call
 
@@ -56,6 +68,7 @@ Remote MOTs are not penetration tests or formal certifications. No guaranteed br
 - [Free AI agent-readiness scanner](https://heimdell-tech-ai.co.uk/free-ai-agent-readiness-scan.html)
 - [Website upgrades for SEO, AI search and AI agents (from £1,500)](https://heimdell-tech-ai.co.uk/website-upgrades.html)
 - [IT support for small businesses in Preston and Lancashire](https://heimdell-tech-ai.co.uk/it-support-preston.html)
+- [Home Digital Safety Check for households and families (Remote £45; In-home £89 in Preston and Lancashire; Protect Your Parents visit £89)](https://heimdell-tech-ai.co.uk/home-digital-safety-check.html): scams, online safety, backups, Wi-Fi and device health, with a plain-English report. Booked by enquiry.
 - [Regulatory risk assessment (from £850)](https://heimdell-tech-ai.co.uk/regulatory-risk-assessment.html)
 - [Systems architecture and fractional ops (Custom quote)](https://heimdell-tech-ai.co.uk/systems-architecture.html)
 - [High-volume partner programme (From 80p per phone verification (£320 for 2,000 credits); larger volumes by custom quote)](https://heimdell-tech-ai.co.uk/high-volume-partners.html)
