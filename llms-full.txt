@@ -45,6 +45,9 @@ Our free fifteen-minute audit identifies PECR and DUAA compliance gaps in your c
 **Pricing (https://heimdell-tech-ai.co.uk/pricing.html):**
 £199 introductory Essential MOT for the first 10 eligible UK bookings, subject to availability; standard Essential £349 for up to five agreed Windows computers, Plus £549 for up to ten, Premium £749 for an extended agreed review. Monthly IT maintenance starts from £149/month for a written, limited-scope plan. Wazuh monitoring and Mary alerts are a separate planned pilot, quoted individually. No unlimited devices, repairs, calls or emergency response are included. Device coverage, support hours, maintenance windows, communication allowances, cancellation, retention and any applicable VAT are agreed before subscription. TPV has its own separate pay-as-you-go credit terms.
 
+**Home Digital Safety Check (https://heimdell-tech-ai.co.uk/home-digital-safety-check.html):**
+A separate consumer service for households and families: an honest, independent check that a home is safe online — scams and online safety, antivirus and device health, backups, Wi-Fi security, email and account protection, and child and family controls — with a plain-English report. Remote across the UK using Quick Assist (nothing installed; the customer watches throughout) or in-home in Preston and Lancashire. Remote £45; In-home £89; In-home Plus £129; Protect Your Parents in-home visit £89; Family Safety Plan £99/year. Booked by enquiry (free 15-minute call, phone +44 3309 122 625, or the contact form), not the business MOT online-payment flow.
+
 **CRM Integration (https://heimdell-tech-ai.co.uk/systems-architecture.html):**
 We integrate compliance verification directly into your CRM pipeline. Every sale triggers automated ID checks, timestamped consent capture and terms logging — syncing evidence to your existing system. This creates audit-ready documentation without changing your workflow or adding manual steps.
 
@@ -158,6 +161,19 @@ Remote MOTs are not penetration tests or formal certifications. No guaranteed br
 - Monitoring pilot: https://heimdell-tech-ai.co.uk/business-technology-mot.html#monitoring
 - Business efficiency audit: https://heimdell-tech-ai.co.uk/business-technology-mot.html#business-efficiency
 - Prices: https://heimdell-tech-ai.co.uk/pricing.html
+
+
+## Home Digital Safety Check (households and families)
+
+A separate consumer service, not the business Business Technology MOT: an honest, independent check that a household is safe online — scams and online safety, antivirus, updates and device health, backups so the family photos are safe, Wi-Fi security, email and account protection (two-step verification), and child and family controls — with a plain-English written report the customer keeps. The customer pays for the check, so the advice is independent and theirs alone; fixing anything is entirely their choice.
+
+Delivered remotely across the UK using Quick Assist, Microsoft's own tool built into Windows: the customer starts it, watches everything, approves it and can end it at any second, and nothing is installed. A remote check is about 45–60 minutes plus the report. In-home visits cover Preston and Lancashire.
+
+Prices: Remote Home Safety Check £45; In-home Safety Check £89 (up to around five devices plus Wi-Fi); In-home Plus £129 (the check plus up to 45 minutes of agreed fixes or setup); Protect Your Parents in-home visit £89 (an older relative checked for scams, backed up and secured, with a report for the family); Family Safety Plan £99/year (a yearly re-check plus priority remote help).
+
+There is no obligation to buy anything afterwards: the customer gets the report, and any fixes are quoted separately and are their choice. Booked by enquiry only — a free 15-minute call, phone +44 3309 122 625, email contact@heimdell-tech-ai.co.uk, or the contact form. There is no online payment link; this is not the business MOT Stripe flow.
+
+- Home Digital Safety Check: https://heimdell-tech-ai.co.uk/home-digital-safety-check.html
 
 
 ## COMPANY REGISTRATION & CREDENTIALS

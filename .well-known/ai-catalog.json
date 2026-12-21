@@ -6,8 +6,8 @@
       "type": "application/a2a-agent-card+json",
       "url": "https://heimdell-tech-ai.co.uk/.well-known/agent-card.json",
       "displayName": "Heimdell Tech Ai Assistant",
-      "description": "UK software development and IT consultancy: AI agent readiness (A2A, AP2, UCP, MCP, Knowledge Catalog). The readiness review, UCP, Knowledge Catalog, A2A, AP2, MCP and systems architecture are a custom quote. The agent-readiness scan is free. Heimdell TPV (third-party verification) and telecom compliance guides now live at https://telecomcompliance.uk/. Also answers questions about Business Technology MOTs from £199, on-site IT troubleshooting from £65/hour and scoped monthly maintenance from £149 in Preston/Lancashire. Covers Ethernet wire testing, business system checks, AI systems audits, cyber security assessments and staff cyber security training. Phone +44 3309 122 625; free 15-minute first call; MOTs can be booked and paid online by card (Stripe; card, Apple Pay, Google Pay, Link, Klarna).",
-      "version": "1.2.2",
+      "description": "UK software development and IT consultancy: AI agent readiness (A2A, AP2, UCP, MCP, Knowledge Catalog). The readiness review, UCP, Knowledge Catalog, A2A, AP2, MCP and systems architecture are a custom quote. The agent-readiness scan is free. Heimdell TPV (third-party verification) and telecom compliance guides now live at https://telecomcompliance.uk/. Also answers questions about Business Technology MOTs from £199, on-site IT troubleshooting from £65/hour and scoped monthly maintenance from £149 in Preston/Lancashire. Covers Ethernet wire testing, business system checks, AI systems audits, cyber security assessments and staff cyber security training. Phone +44 3309 122 625; free 15-minute first call; MOTs can be booked and paid online by card (Stripe; card, Apple Pay, Google Pay, Link, Klarna). For households and families, also offers a Home Digital Safety Check (scams and online safety, backups, Wi-Fi and device health): Remote £45 or In-home £89 in Preston and Lancashire, including a Protect Your Parents visit; booked by enquiry.",
+      "version": "1.3.0",
       "tags": [
         "ai-agents",
         "a2a",
@@ -26,13 +26,17 @@
         "lancashire",
         "ai-systems-audits",
         "cyber-security-assessments",
-        "staff-cyber-security-training"
+        "staff-cyber-security-training",
+        "home-digital-safety",
+        "online-safety",
+        "protect-your-parents",
+        "families"
       ],
       "publisher": {
         "name": "Heimdell Tech Ai Ltd",
         "url": "https://heimdell-tech-ai.co.uk/"
       },
-      "updatedAt": "2026-12-19T18:00:00+00:00"
+      "updatedAt": "2026-12-21T12:00:00+00:00"
     },
     {
       "identifier": "urn:air:heimdell-tech-ai.co.uk:mcp:assistant",

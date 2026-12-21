@@ -6,14 +6,15 @@
     "companiesHouse": "16478408"
   },
   "currency": "GBP",
-  "lastUpdated": "2026-12-19",
+  "lastUpdated": "2026-12-21",
   "source": "https://heimdell-tech-ai.co.uk/pricing.html",
   "notes": [
     "Every Business Technology MOT can be done remotely anywhere in the UK, or on site in Preston and Lancashire, at the same price.",
     "£199 introductory Essential remote MOT for the first 10 eligible UK bookings, subject to availability; standard Essential £349 for up to five agreed Windows computers, Plus £549 for up to ten, Premium £749 for an extended agreed review.",
     "Monthly IT maintenance starts from £149/month for a written, limited-scope plan. Wazuh monitoring and Mary alerts are a separate planned pilot, quoted individually. No unlimited devices, repairs, calls or emergency response are included. Device coverage, support hours, maintenance windows, communication allowances, cancellation, retention and any applicable VAT are agreed before subscription.",
     "All guide prices are GBP; scope, availability and any applicable VAT and total charges are confirmed before commitment.",
-    "TPV pay-as-you-go credit terms apply only to TPV: paid credits never expire, free starter credits expire, and there is no subscription, setup fee or monthly minimum."
+    "TPV pay-as-you-go credit terms apply only to TPV: paid credits never expire, free starter credits expire, and there is no subscription, setup fee or monthly minimum.",
+    "The Home Digital Safety Check is a separate consumer service for households and families: Remote £45, In-home £89 (Preston and Lancashire), In-home Plus £129, a Protect Your Parents visit £89, and a Family Safety Plan £99/year. It is booked by enquiry (phone or contact form), not the business MOT online-payment flow."
   ],
   "services": [
     {
@@ -425,6 +426,81 @@
         "type": "custom",
         "display": "Custom quote"
       }
+    },
+    {
+      "id": "home-digital-safety-check-remote",
+      "name": "Home Digital Safety Check — Remote",
+      "category": "home-digital-safety",
+      "url": "https://heimdell-tech-ai.co.uk/home-digital-safety-check.html",
+      "description": "An honest, independent remote digital safety check for a household or family, about 45–60 minutes plus a written plain-English report. We connect using Quick Assist (Microsoft's own tool built into Windows; the customer starts it, watches everything and nothing is installed) and review scams and online safety, antivirus, updates and device health, backups, Wi-Fi security, and email and account protection. Remote across the UK. You pay for the check, so the advice is independent; fixing anything is the customer's choice.",
+      "price": {
+        "type": "fixed",
+        "amount": 45,
+        "currency": "GBP",
+        "unit": "home check",
+        "display": "£45"
+      },
+      "bookingMethod": "Booked by enquiry: free 15-minute call, phone +44 3309 122 625, email contact@heimdell-tech-ai.co.uk, or the contact form. No online payment link; this is not the business MOT Stripe flow."
+    },
+    {
+      "id": "home-digital-safety-check-in-home",
+      "name": "Home Digital Safety Check — In-home",
+      "category": "home-digital-safety",
+      "url": "https://heimdell-tech-ai.co.uk/home-digital-safety-check.html",
+      "description": "An in-home digital safety visit in Preston and Lancashire covering up to around five devices plus Wi-Fi: the same checks as the remote service — scams and online safety, device health, backups, Wi-Fi security, and email and account protection — done on site, with a written plain-English report.",
+      "price": {
+        "type": "fixed",
+        "amount": 89,
+        "currency": "GBP",
+        "unit": "home visit",
+        "display": "£89"
+      },
+      "bookingMethod": "Booked by enquiry: free 15-minute call, phone +44 3309 122 625, email contact@heimdell-tech-ai.co.uk, or the contact form. In-home in Preston and Lancashire."
+    },
+    {
+      "id": "home-digital-safety-check-in-home-plus",
+      "name": "Home Digital Safety Check — In-home Plus",
+      "category": "home-digital-safety",
+      "url": "https://heimdell-tech-ai.co.uk/home-digital-safety-check.html",
+      "description": "The in-home Safety Check plus up to 45 minutes of agreed fixes or setup on the day — for example sorting backups, Wi-Fi, two-step verification or family controls. Preston and Lancashire, with a written plain-English report.",
+      "price": {
+        "type": "fixed",
+        "amount": 129,
+        "currency": "GBP",
+        "unit": "home visit",
+        "display": "£129"
+      },
+      "bookingMethod": "Booked by enquiry: free 15-minute call, phone +44 3309 122 625, email contact@heimdell-tech-ai.co.uk, or the contact form. In-home in Preston and Lancashire."
+    },
+    {
+      "id": "protect-your-parents",
+      "name": "Protect Your Parents visit",
+      "category": "home-digital-safety",
+      "url": "https://heimdell-tech-ai.co.uk/home-digital-safety-check.html",
+      "description": "An in-home digital safety visit focused on an older relative: we check they are scam-safe, backed up and secure across their phone, computer, email and banking logins, and give the family an honest, plain-English written report. No pressure and nothing to buy. Preston and Lancashire; can be arranged and paid for by a family member.",
+      "price": {
+        "type": "fixed",
+        "amount": 89,
+        "currency": "GBP",
+        "unit": "home visit",
+        "display": "£89"
+      },
+      "bookingMethod": "Booked by enquiry: free 15-minute call, phone +44 3309 122 625, email contact@heimdell-tech-ai.co.uk, or the contact form. In-home in Preston and Lancashire."
+    },
+    {
+      "id": "family-safety-plan",
+      "name": "Family Safety Plan",
+      "category": "home-digital-safety",
+      "url": "https://heimdell-tech-ai.co.uk/home-digital-safety-check.html",
+      "description": "An annual plan for ongoing home digital safety: a yearly re-check plus priority remote help through the year when something looks suspicious. Scope and what is included are agreed first.",
+      "price": {
+        "type": "fixed",
+        "amount": 99,
+        "currency": "GBP",
+        "unit": "year",
+        "display": "£99/year"
+      },
+      "bookingMethod": "Booked by enquiry: free 15-minute call, phone +44 3309 122 625, email contact@heimdell-tech-ai.co.uk, or the contact form."
     }
   ],
   "tpvCredits": {

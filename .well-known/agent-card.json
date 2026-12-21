@@ -1,7 +1,7 @@
 {
   "name": "Heimdell Tech Ai Assistant",
-  "description": "Answers questions about Heimdell Tech Ai Ltd, a UK software development and IT consultancy (Preston, Lancashire) that helps businesses get ready for AI agents (A2A, AP2, UCP, MCP and Knowledge Catalog), covering services, pricing, service areas, expertise and policies. The AI agent readiness review, UCP, Knowledge Catalog, A2A, AP2, MCP and systems architecture are a custom quote. The agent-readiness scan is free. Heimdell TPV (third-party verification) and telecom compliance guides now live at https://telecomcompliance.uk/. Provides on-site Business Technology MOTs in Preston/Lancashire (introductory £199; standard Essential £349, Plus £549, Premium £749), authorised IT repairs from £65/hour plus parts and monthly IT maintenance from £149/month with agreed exclusions. Booking enquiries: https://heimdell-tech-ai.co.uk/business-technology-mot.html#booking. Also covers separate AI systems audits, cyber security assessments and staff cyber security training. Contact: phone +44 3309 122 625 or contact@heimdell-tech-ai.co.uk. A free, no-obligation 15-minute first call can be booked via the MOT page form or by phone. Business Technology MOTs are booked by picking a date in our calendar and then paying online by card (Stripe payment links on the MOT page). After payment you get an onboarding call with a member of our team. A public MCP endpoint (Streamable HTTP, no authentication) is at https://agent.heimdell-tech-ai.co.uk/mcp. MOT payment methods: card, Apple Pay, Google Pay, Link, Klarna (via Stripe).",
-  "version": "1.2.2",
+  "description": "Answers questions about Heimdell Tech Ai Ltd, a UK software development and IT consultancy (Preston, Lancashire) that helps businesses get ready for AI agents (A2A, AP2, UCP, MCP and Knowledge Catalog), covering services, pricing, service areas, expertise and policies. The AI agent readiness review, UCP, Knowledge Catalog, A2A, AP2, MCP and systems architecture are a custom quote. The agent-readiness scan is free. Heimdell TPV (third-party verification) and telecom compliance guides now live at https://telecomcompliance.uk/. Provides on-site Business Technology MOTs in Preston/Lancashire (introductory £199; standard Essential £349, Plus £549, Premium £749), authorised IT repairs from £65/hour plus parts and monthly IT maintenance from £149/month with agreed exclusions. Booking enquiries: https://heimdell-tech-ai.co.uk/business-technology-mot.html#booking. Also covers separate AI systems audits, cyber security assessments and staff cyber security training. For households and families, Heimdell also offers a Home Digital Safety Check — scams and online safety, backups, Wi-Fi and device health, with a plain-English report: Remote £45, In-home £89 in Preston and Lancashire, In-home Plus £129, a Protect Your Parents visit for older relatives £89, and a Family Safety Plan £99/year; the Home check is booked by enquiry (phone or the contact form), not the MOT online-payment flow. Contact: phone +44 3309 122 625 or contact@heimdell-tech-ai.co.uk. A free, no-obligation 15-minute first call can be booked via the MOT page form or by phone. Business Technology MOTs are booked by picking a date in our calendar and then paying online by card (Stripe payment links on the MOT page). After payment you get an onboarding call with a member of our team. A public MCP endpoint (Streamable HTTP, no authentication) is at https://agent.heimdell-tech-ai.co.uk/mcp. MOT payment methods: card, Apple Pay, Google Pay, Link, Klarna (via Stripe).",
+  "version": "1.3.0",
   "documentationUrl": "https://heimdell-tech-ai.co.uk/llms-full.txt",
   "iconUrl": "https://heimdell-tech-ai.co.uk/heimdell-tech-ai-silver-protocol-logo.png",
   "provider": {
@@ -34,7 +34,7 @@
     {
       "id": "faq-knowledge",
       "name": "Company knowledge and FAQ",
-      "description": "Answers factual questions about Heimdell Tech Ai's services, pricing, service areas, expertise and policies. The AI agent readiness review, UCP, Knowledge Catalog, A2A, AP2, MCP and systems architecture are a custom quote. The agent-readiness scan is free. Heimdell TPV (third-party verification) and telecom compliance guides now live at https://telecomcompliance.uk/. Answers are drawn verbatim from a curated knowledge catalogue and returned with source URLs on telecomcompliance.uk for TPV and the telecom guides, and on heimdell-tech-ai.co.uk for everything that remains here. The curated catalogue also covers local Business Technology MOTs, repairs, support plans, prices, scope and bookings. The catalogue includes Ethernet wire testing, Windows and business system checks and standalone AI audits, cyber security assessments and staff training.",
+      "description": "Answers factual questions about Heimdell Tech Ai's services, pricing, service areas, expertise and policies. The AI agent readiness review, UCP, Knowledge Catalog, A2A, AP2, MCP and systems architecture are a custom quote. The agent-readiness scan is free. Heimdell TPV (third-party verification) and telecom compliance guides now live at https://telecomcompliance.uk/. Answers are drawn verbatim from a curated knowledge catalogue and returned with source URLs on telecomcompliance.uk for TPV and the telecom guides, and on heimdell-tech-ai.co.uk for everything that remains here. The curated catalogue also covers local Business Technology MOTs, repairs, support plans, prices, scope and bookings. The catalogue includes Ethernet wire testing, Windows and business system checks and standalone AI audits, cyber security assessments and staff training. It also covers the Home Digital Safety Check for households and families (scams and online safety, backups, Wi-Fi and device health; Remote £45, In-home £89, In-home Plus £129, Protect Your Parents £89, Family Safety Plan £99/year), booked by enquiry.",
       "tags": [
         "faq",
         "knowledge-base",
@@ -55,7 +55,11 @@
         "lancashire",
         "ai-systems-audits",
         "cyber-security-assessments",
-        "staff-cyber-security-training"
+        "staff-cyber-security-training",
+        "home-digital-safety",
+        "online-safety",
+        "protect-your-parents",
+        "families"
       ],
       "examples": [
         "What does Heimdell Tech Ai do?",
@@ -73,7 +77,11 @@
         "What does system testing include?",
         "Do you offer AI systems audits?",
         "Do you offer cyber security assessments?",
-        "Do you offer staff cyber security training?"
+        "Do you offer staff cyber security training?",
+        "Do you check home computers and phones for scams?",
+        "How much is a Home Digital Safety Check?",
+        "What is the Protect Your Parents visit?",
+        "Can you make sure my elderly parents are safe online?"
       ],
       "inputModes": [
         "text/plain"

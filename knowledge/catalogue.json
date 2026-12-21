@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-19",
+  "version": "2026-12-21",
   "organisation": {
     "legalName": "Heimdell Tech Ai Ltd",
     "tradingName": "Heimdell Tech Ai",
@@ -26,7 +26,7 @@
     "email": "contact@heimdell-tech-ai.co.uk",
     "openingHours": "Mon–Fri 08:30–17:30, Sat 09:30–15:00",
     "website": "https://heimdell-tech-ai.co.uk/",
-    "description": "Preston-based UK software and IT consultancy offering UK-wide remote Business Technology MOT enquiries, scoped monthly maintenance, cybersecurity assessments and AI/business automation audits and builds. In development: optional Wazuh-based device monitoring with a Mary incident dashboard and severity-based email, SMS and automated voice escalation. Pilot availability and pricing are confirmed individually; these features are not yet generally available. TPV services are at telecomcompliance.uk.",
+    "description": "Preston-based UK software and IT consultancy offering UK-wide remote Business Technology MOT enquiries, scoped monthly maintenance, cybersecurity assessments and AI/business automation audits and builds. In development: optional Wazuh-based device monitoring with a Mary incident dashboard and severity-based email, SMS and automated voice escalation. Pilot availability and pricing are confirmed individually; these features are not yet generally available. It also offers a Home Digital Safety Check for households and families — scams and online safety, backups, Wi-Fi and device health — from £45 remote or £89 in-home in Preston and Lancashire, including a Protect Your Parents visit for older relatives. TPV services are at telecomcompliance.uk.",
     "member": {
       "name": "RemoteAbility CIC",
       "url": "https://remoteability.org.uk",
@@ -342,6 +342,20 @@
       "summary": "Review repetitive admin, enquiries, bookings, customer follow-ups, invoices and handoffs. Receive a prioritised opportunity list with estimated benefits, data and access requirements, costs, human checkpoints and next steps. Automation implementation is quoted separately; savings are estimates, not guarantees.",
       "pricingModel": "Custom quote for audit; implementation separately quoted.",
       "url": "https://heimdell-tech-ai.co.uk/business-technology-mot.html#business-efficiency"
+    },
+    {
+      "id": "home-digital-safety-check",
+      "name": "Home Digital Safety Check",
+      "summary": "An honest, independent digital safety check for a household or family: scams and online safety, antivirus, updates and device health, backups, Wi-Fi security, email and account protection, and child and family controls, with a plain-English written report. Remote across the UK using Quick Assist (nothing installed; the customer watches throughout), or in-home in Preston and Lancashire. The customer pays for the check, so the advice is independent; fixing anything is their choice.",
+      "pricingModel": "Remote £45 (about 45–60 minutes + report); In-home £89 (Preston and Lancashire, up to around five devices + Wi-Fi); In-home Plus £129 (the check + up to 45 minutes of agreed fixes); Protect Your Parents in-home visit £89; Family Safety Plan £99/year (yearly re-check + priority remote help). Booked by enquiry, not the business MOT online-payment flow.",
+      "url": "https://heimdell-tech-ai.co.uk/home-digital-safety-check.html"
+    },
+    {
+      "id": "protect-your-parents",
+      "name": "Protect Your Parents visit",
+      "summary": "An in-home digital safety visit focused on an older relative: checking they are scam-safe, backed up and secure across their phone, computer, email and banking logins, with an honest, plain-English written report for the family. No pressure and nothing to buy. Can be arranged and paid for by a family member.",
+      "pricingModel": "£89 in-home visit in Preston and Lancashire, with a report for the family.",
+      "url": "https://heimdell-tech-ai.co.uk/home-digital-safety-check.html"
     }
   ],
   "policies": [
@@ -365,6 +379,61 @@
     "note": "No call transcript excerpts are published yet. This section will be populated with real, anonymised excerpts if and when the business chooses to share them."
   },
   "faqs": [
+    {
+      "id": "home-digital-safety-what-is",
+      "question": "Do you check home computers and family devices, or only businesses?",
+      "answer": "Both. As well as business services, Heimdell Tech Ai offers a Home Digital Safety Check for households and families: an honest, independent check that you are safe online — scams and online safety, antivirus and device health, backups, Wi-Fi security, and email and account protection — with a plain-English report. It can be done remotely across the UK using Quick Assist (Microsoft's own Windows tool; nothing is installed and you watch throughout), or in-home in Preston and Lancashire.",
+      "tags": [
+        "home-digital-safety",
+        "families",
+        "online-safety",
+        "scams",
+        "home"
+      ],
+      "source": "https://heimdell-tech-ai.co.uk/home-digital-safety-check.html",
+      "aliases": [
+        "home computer check",
+        "family online safety",
+        "check my home for scams",
+        "home IT check",
+        "digital safety check for families"
+      ]
+    },
+    {
+      "id": "home-digital-safety-pricing",
+      "question": "How much is a Home Digital Safety Check?",
+      "answer": "Remote Home Safety Check £45 (about 45–60 minutes plus a written report). In-home Safety Check £89 in Preston and Lancashire (up to around five devices plus Wi-Fi). In-home Plus £129 (the check plus up to 45 minutes of agreed fixes or setup). Protect Your Parents in-home visit £89. Family Safety Plan £99/year (a yearly re-check plus priority remote help). It is booked by enquiry — a free 15-minute call, phone +44 3309 122 625, email contact@heimdell-tech-ai.co.uk, or the contact form — not the business MOT online-payment flow.",
+      "tags": [
+        "home-digital-safety",
+        "pricing",
+        "families"
+      ],
+      "source": "https://heimdell-tech-ai.co.uk/home-digital-safety-check.html",
+      "aliases": [
+        "home safety check price",
+        "cost of home digital safety check",
+        "how much to check my home computers"
+      ]
+    },
+    {
+      "id": "protect-your-parents",
+      "question": "Can you make sure my elderly parents are safe online?",
+      "answer": "Yes. The Protect Your Parents visit is an in-home digital safety visit focused on an older relative: we make sure they are scam-safe, backed up and secure across their phone, computer, email and banking logins, and give the family an honest, plain-English report. It is £89 in Preston and Lancashire, with no pressure and nothing to buy, and can be arranged and paid for by a family member.",
+      "tags": [
+        "protect-your-parents",
+        "home-digital-safety",
+        "elderly",
+        "scams",
+        "families"
+      ],
+      "source": "https://heimdell-tech-ai.co.uk/home-digital-safety-check.html",
+      "aliases": [
+        "protect my parents",
+        "elderly relative scam check",
+        "check on my mum and dad online",
+        "stop my parents being scammed"
+      ]
+    },
     {
       "id": "pricing-overview",
       "question": "How much does Heimdell Tech Ai charge?",
