@@ -413,21 +413,22 @@
             .cards-grid { grid-template-columns: 1fr; }
             .algo-table { font-size: 0.85rem; }
             .algo-table th, .algo-table td { padding: 12px; }
+            .nav-links { display: none; position: absolute; top: 100%; left: 0; right: 0; background: var(--dark); flex-direction: column; padding: 24px; gap: 16px; border-bottom: 1px solid var(--dark-border); }
+            .nav-links.active { display: flex; }
+            .nav-hamburger { display: flex; }
         }
         @media (max-width: 640px) {
             .service-hero h1 { font-size: 1.8rem; }
             .section h2 { font-size: 1.4rem; }
             .cta-group { flex-direction: column; align-items: center; }
             .btn { width: 100%; justify-content: center; max-width: 320px; }
-            .nav-links { display: none; position: absolute; top: 100%; left: 0; right: 0; background: var(--dark); flex-direction: column; padding: 24px; gap: 16px; border-bottom: 1px solid var(--dark-border); }
-            .nav-links.active { display: flex; }
-            .nav-hamburger { display: flex; }
         }
     </style>
 <style id="nav-tpv-btn-style">
 a.nav-tpv-btn{display:inline-flex;align-items:center;justify-content:center;padding:6px 14px;background:var(--gold);color:#111111!important;font-size:0.78rem;font-weight:600;border-radius:7px;text-decoration:none!important;white-space:nowrap;line-height:1.2}
 .nav-site-links a.nav-tpv-btn,.nav-links a.nav-tpv-btn,.nav-site-links a.nav-tpv-btn:hover,.nav-links a.nav-tpv-btn:hover,a.nav-tpv-btn:hover,a.nav-tpv-btn:focus,a.nav-tpv-btn:visited{background:var(--gold);color:#111111!important;text-decoration:none!important;font-weight:600;padding:6px 14px;border-radius:7px;display:inline-flex;width:auto}
 </style>
+    <link rel="stylesheet" href="/assets/mobile-layout.css?v=1">
 </head>
 <body>
 
@@ -445,7 +446,7 @@ a.nav-tpv-btn{display:inline-flex;align-items:center;justify-content:center;padd
                 <a href="system-capabilities.html">AI Engine</a>
                 <a href="about.html">About</a><a href="contact.html">Contact</a>
             </div>
-            <div class="nav-hamburger" id="navHamburger" role="button" tabindex="0" aria-label="Toggle navigation menu" aria-expanded="false">
+            <div class="nav-hamburger" id="navHamburger" role="button" tabindex="0" aria-label="Toggle navigation menu" aria-controls="navLinks" aria-expanded="false">
                 <span></span><span></span><span></span>
             </div>
         </div>
@@ -480,7 +481,7 @@ a.nav-tpv-btn{display:inline-flex;align-items:center;justify-content:center;padd
     <!-- Semantic Island: Page Summary -->
     <section style="background:var(--dark-card);padding:40px 0;border-top:1px solid var(--dark-border);border-bottom:1px solid var(--dark-border);">
         <div class="container" style="max-width:900px;">
-            <div style="display:grid;grid-template-columns:1fr 1fr;gap:40px;">
+            <div class="two-column-grid" style="display:grid;gap:40px;">
                 <div>
                     <h3 style="color:var(--gold);font-size:1rem;font-weight:700;margin-bottom:16px;text-transform:uppercase;letter-spacing:0.5px;">What You Get</h3>
                     <ul style="list-style:none;padding:0;margin:0;font-size:0.95rem;line-height:1.8;color:var(--text-secondary);">
@@ -528,7 +529,7 @@ a.nav-tpv-btn{display:inline-flex;align-items:center;justify-content:center;padd
             <p style="font-size:0.72rem;font-weight:600;text-transform:uppercase;letter-spacing:1.5px;color:var(--gold);margin-bottom:12px;text-align:center;">Topic Cluster</p>
             <h3 style="font-family:'Space Grotesk',sans-serif;font-size:1.3rem;color:var(--text-primary);margin-bottom:16px;text-align:center;">Sales Verification Hub</h3>
             <p style="font-size:0.95rem;color:var(--text-secondary);text-align:center;max-width:700px;margin:0 auto 28px;">How the Telecom Verification Protocol verifies every sale with timestamped evidence, ID checks and audit-ready documentation.</p>
-            <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px;">
+            <div class="three-column-grid" style="display:grid;gap:16px;">
                 <a href="systems-architecture.html" style="background:var(--dark-card);border:1px solid var(--dark-border);border-radius:12px;padding:20px;text-decoration:none;transition:all 0.3s ease;">
                     <strong style="color:var(--text-primary);font-size:0.95rem;display:block;margin-bottom:6px;">CRM Integration Architecture</strong>
                     <p style="color:var(--text-secondary);font-size:0.82rem;margin:0;line-height:1.5;">Pipeline automation with compliance checkpoints</p>
@@ -903,7 +904,7 @@ a.nav-tpv-btn{display:inline-flex;align-items:center;justify-content:center;padd
     <section style="background:var(--dark-card);padding:48px 0;border-top:1px solid var(--dark-border);">
         <div class="container" style="max-width:900px;">
             <h3 style="color:var(--text-primary);font-size:1.1rem;margin-bottom:24px;text-align:center;">Related Pages</h3>
-            <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px;">
+            <div class="three-column-grid" style="display:grid;gap:16px;">
                 <a href="systems-architecture.html" style="background:var(--dark-bg);border:1px solid var(--dark-border);border-radius:8px;padding:16px;text-decoration:none;">
                     <strong style="color:var(--text-primary);font-size:0.9rem;">Systems Architecture</strong>
                     <p style="color:var(--text-secondary);font-size:0.82rem;margin:8px 0 0;line-height:1.5;">How our platform works</p>
@@ -922,7 +923,7 @@ a.nav-tpv-btn{display:inline-flex;align-items:center;justify-content:center;padd
 </main>
 <footer class="footer">
         <div class="container">
-            <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:32px;text-align:left;margin-bottom:24px;">
+            <div class="three-column-grid" style="display:grid;gap:32px;text-align:left;margin-bottom:24px;">
                 <div>
                     <h5 style="font-size:0.82rem;text-transform:uppercase;letter-spacing:0.08em;color:var(--text-muted);margin-bottom:12px;">Services</h5>
                     <div style="display:flex;flex-direction:column;gap:8px;">
