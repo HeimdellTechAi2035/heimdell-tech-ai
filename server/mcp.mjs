@@ -186,7 +186,7 @@ function clientIp(req) {
 
 function allowedHosts() {
   const extra = String(process.env.MCP_ALLOWED_HOSTS || '').split(',').map((item) => item.trim()).filter(Boolean);
-  return ['localhost', '127.0.0.1', '[::1]', 'agent.heimdell-tech-ai.co.uk', ...extra];
+  return ['localhost', '127.0.0.1', '[::1]', 'agent.heimdell-tech.co.uk', ...extra];
 }
 
 function etagMatches(header) {

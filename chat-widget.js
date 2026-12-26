@@ -1,4 +1,4 @@
-/* Ask Heimdell: FAQ chat widget for heimdell-tech-ai.co.uk
+/* Ask Heimdell: FAQ chat widget for heimdell-tech.co.uk
  * - Answers come from the published knowledge catalogue (/knowledge/catalogue.json) through the self-hosted A2A assistant.
  *   There is no generative AI: answers are pre-written, curated text.
  * - "Topics" lets visitors browse every FAQ. If the assistant is unreachable, the widget searches the catalogue itself.
@@ -12,9 +12,9 @@
 
   var script = document.currentScript;
   var cfg = function (k, d) { return (script && script.dataset && script.dataset[k]) || d; };
-  var ASSISTANT = cfg('assistant', 'https://agent.heimdell-tech-ai.co.uk/a2a/v1');
+  var ASSISTANT = cfg('assistant', 'https://agent.heimdell-tech.co.uk/a2a/v1');
   var CATALOGUE = cfg('catalogue', '/knowledge/catalogue.json');
-  var SITE = cfg('site', 'https://heimdell-tech-ai.co.uk').replace(/\/$/, '');
+  var SITE = cfg('site', 'https://heimdell-tech.co.uk').replace(/\/$/, '');
   var CONTACT = cfg('contact', '/contact.html');
   var PRIVACY = cfg('privacy', '/privacy-policy.html#chat');
   var MAXLEN = 300;
@@ -108,7 +108,7 @@
         frag.appendChild(document.createTextNode(line.slice(last, m.index)));
         var a = document.createElement('a');
         if (raw.indexOf('@') > -1 && !/^https?:/.test(raw)) a.href = 'mailto:' + raw;
-        else { a.href = /^https?:/.test(raw) ? raw : 'https://' + raw.replace(/^www\./, ''); if (a.hostname && a.hostname.indexOf('heimdell-tech-ai.co.uk') === -1) a.target = '_blank'; }
+        else { a.href = /^https?:/.test(raw) ? raw : 'https://' + raw.replace(/^www\./, ''); if (a.hostname && a.hostname.indexOf('heimdell-tech.co.uk') === -1) a.target = '_blank'; }
         a.rel = 'noopener'; a.textContent = raw; frag.appendChild(a);
         if (trail) frag.appendChild(document.createTextNode(trail));
         last = m.index + m[0].length;

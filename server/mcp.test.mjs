@@ -35,7 +35,7 @@ function startForms() {
     req.on('data', (chunk) => chunks.push(chunk));
     req.on('end', () => {
       hits.push({ method: req.method, body: Buffer.concat(chunks).toString('utf8'), url: req.url });
-      res.writeHead(303, { Location: 'https://heimdell-tech-ai.co.uk/business-technology-mot.html?sent=1' });
+      res.writeHead(303, { Location: 'https://heimdell-tech.co.uk/business-technology-mot.html?sent=1' });
       res.end();
     });
   });
@@ -175,7 +175,7 @@ describe('Heimdell MCP server', { concurrency: false }, () => {
     assert.doesNotMatch(blob, /£99(?!\d)/);
     assert.equal(result.data.onlineCheckout, true);
     assert.match(result.data.payment, /Stripe/i);
-    assert.equal(result.data.enquiryFormUrl, 'https://heimdell-tech-ai.co.uk/business-technology-mot.html#booking');
+    assert.equal(result.data.enquiryFormUrl, 'https://heimdell-tech.co.uk/business-technology-mot.html#booking');
   });
 
   test('answer_question uses the catalogue matcher', async () => {
@@ -219,7 +219,7 @@ describe('Heimdell MCP server', { concurrency: false }, () => {
     const result = await tools.getContactAndBooking();
     assert.equal(result.data.phone, catalogueJson.organisation.telephone);
     assert.equal(result.data.phone, '+44 3309 122 625');
-    assert.equal(result.data.email, 'contact@heimdell-tech-ai.co.uk');
+    assert.equal(result.data.email, 'contact@heimdell-tech.co.uk');
     assert.match(result.data.freeFirstCall, /15-minute/);
     assert.equal(result.data.appointmentConfirmed, false);
     assert.equal(result.data.paymentTaken, false);
@@ -238,7 +238,7 @@ describe('Heimdell MCP server', { concurrency: false }, () => {
     assert.equal(result.data.paymentTaken, false);
     assert.ok(result.data.missing.includes('phone'));
     assert.ok(result.data.missing.includes('postcode'));
-    assert.equal(result.data.enquiryFormUrl, 'https://heimdell-tech-ai.co.uk/business-technology-mot.html#booking');
+    assert.equal(result.data.enquiryFormUrl, 'https://heimdell-tech.co.uk/business-technology-mot.html#booking');
     assert.equal(result.data.phone, '+44 3309 122 625');
     assert.equal(forms.hits.length, beforeHits);
   });
@@ -323,7 +323,7 @@ describe('Heimdell MCP server', { concurrency: false }, () => {
     let calls = 0;
     const fetchImpl = async () => {
       calls += 1;
-      return new Response(null, { status: 303, headers: { Location: 'https://heimdell-tech-ai.co.uk/business-technology-mot.html?sent=1' } });
+      return new Response(null, { status: 303, headers: { Location: 'https://heimdell-tech.co.uk/business-technology-mot.html?sent=1' } });
     };
     const first = await tools.submitMotEnquiry(fields, 'unit-rate', { fetchImpl, endpoint: 'http://forms.test/enquiry' });
     const second = await tools.submitMotEnquiry(fields, 'unit-rate', { fetchImpl, endpoint: 'http://forms.test/enquiry' });
@@ -528,18 +528,18 @@ describe('Heimdell MCP server', { concurrency: false }, () => {
     assert.equal(agent, card);
     const parsed = JSON.parse(agent);
     assert.equal(parsed.version, '1.2.2');
-    assert.equal(parsed.extensions[0].params.url, 'https://agent.heimdell-tech-ai.co.uk/mcp');
+    assert.equal(parsed.extensions[0].params.url, 'https://agent.heimdell-tech.co.uk/mcp');
     assert.doesNotMatch(parsed.description, /you first pick a date in our calendar, then pay/);
     const catalog = JSON.parse(readFileSync(new URL('.well-known/ai-catalog.json', root), 'utf8'));
-    const assistantEntry = catalog.entries.find((entry) => entry.identifier === 'urn:air:heimdell-tech-ai.co.uk:agent:assistant');
+    const assistantEntry = catalog.entries.find((entry) => entry.identifier === 'urn:air:heimdell-tech.co.uk:agent:assistant');
     const mcpEntry = catalog.entries.find((entry) => entry.type === 'application/mcp-server-card+json');
-    const ap2Entry = catalog.entries.find((entry) => entry.url === 'https://agent.heimdell-tech-ai.co.uk/ap2/.well-known/agent-card.json');
+    const ap2Entry = catalog.entries.find((entry) => entry.url === 'https://agent.heimdell-tech.co.uk/ap2/.well-known/agent-card.json');
     assert.equal(assistantEntry.version, parsed.version);
-    assert.equal(mcpEntry.url, 'https://agent.heimdell-tech-ai.co.uk/mcp/server-card');
+    assert.equal(mcpEntry.url, 'https://agent.heimdell-tech.co.uk/mcp/server-card');
     assert.equal(mcpEntry.version, serverCard.version);
     assert.match(mcpEntry.description, /signed checkout offer/);
     assert.doesNotMatch(mcpEntry.description, /cannot take payment/);
-    assert.equal(ap2Entry.identifier, 'urn:air:heimdell-tech-ai.co.uk:agent:ap2-merchant');
+    assert.equal(ap2Entry.identifier, 'urn:air:heimdell-tech.co.uk:agent:ap2-merchant');
     assert.equal(ap2Entry.displayName, 'Heimdell Tech Ai AP2 merchant (sandbox)');
     assert.equal(ap2Entry.version, '0.1.0-sandbox');
     assert.notEqual(ap2Entry.identifier, assistantEntry.identifier);

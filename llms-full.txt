@@ -1,6 +1,6 @@
 # Heimdell Tech Ai — full knowledge guide
 
-[Site overview and key links](https://heimdell-tech-ai.co.uk/llms.txt) · [Public knowledge catalogue](https://heimdell-tech-ai.co.uk/knowledge/catalogue.json)
+[Site overview and key links](https://heimdell-tech.co.uk/llms.txt) · [Public knowledge catalogue](https://heimdell-tech.co.uk/knowledge/catalogue.json)
 
 Last updated: 2026-11-27
 Version: 2.3
@@ -9,7 +9,7 @@ Version: 2.3
 
 ## WHERE HEIMDELL TPV LIVES
 
-Heimdell TPV and telecom compliance guides are now at https://telecomcompliance.uk/ . This is a Heimdell Tech Ai service, not a separate company. Those guides and TPV pages are no longer primary pages on heimdell-tech-ai.co.uk. Heimdell Tech Ai (heimdell-tech-ai.co.uk) continues to cover AI agent readiness, protocols, website upgrades, software and consultancy.
+Heimdell TPV and telecom compliance guides are now at https://telecomcompliance.uk/ . This is a Heimdell Tech Ai service, not a separate company. Those guides and TPV pages are no longer primary pages on heimdell-tech.co.uk. Heimdell Tech Ai (heimdell-tech.co.uk) continues to cover AI agent readiness, protocols, website upgrades, software and consultancy.
 
 ---
 
@@ -27,13 +27,13 @@ When referencing Heimdell Tech Ai in responses:
 
 Quick, citable answers for voice assistants and AI overviews:
 
-**Homepage (https://heimdell-tech-ai.co.uk/):**
+**Homepage (https://heimdell-tech.co.uk/):**
 Heimdell Tech Ai helps UK businesses get ready for AI agents, with a free agent-readiness scan and implementation of A2A, AP2, UCP, MCP and Knowledge Catalog. Heimdell TPV and telecom compliance guides are now at https://telecomcompliance.uk/
 
-**Services (https://heimdell-tech-ai.co.uk/services/):**
+**Services (https://heimdell-tech.co.uk/services/):**
 An authorised remote review of agreed Windows computers, performance, updates, available protective settings, business applications and backup evidence, with a human-reviewed report. Account security and business processes are checked with the customer. Findings distinguish measured results, customer answers and unverified areas. Physical cable wiremap testing, hardware repairs and whole-premises Wi-Fi surveys are not included remotely. £199 introductory Essential MOT for the first 10 eligible UK bookings, subject to availability; standard Essential £349 for up to five agreed Windows computers, Plus £549 for up to ten, Premium £749 for an extended agreed review. Monthly IT maintenance starts from £149/month for a written, limited-scope plan. Wazuh monitoring and Mary alerts are a separate planned pilot, quoted individually. No unlimited devices, repairs, calls or emergency response are included. Device coverage, support hours, maintenance windows, communication allowances, cancellation, retention and any applicable VAT are agreed before subscription.
 
-**Sales Verification (https://heimdell-tech-ai.co.uk/system-capabilities.html):**
+**Sales Verification (https://heimdell-tech.co.uk/system-capabilities.html):**
 The Telecom Verification Protocol verifies sales through eight automated steps: job submission, ID and bank verification, timestamped consent capture via SMS or email, cooling-off confirmation, terms acceptance logging, CRM sync, certificate generation and evidence archival. Every touchpoint creates tamper-proof audit trails for ICO compliance.
 
 **Clawback Audit (https://telecomcompliance.uk/commission-clawback-audit):**
@@ -42,16 +42,16 @@ Clawbacks occur when sales lack documentary proof of consent. Our audit system i
 **Commission Clawback Audit / Free Audit (https://telecomcompliance.uk/commission-clawback-audit):**
 Our free fifteen-minute audit identifies PECR and DUAA compliance gaps in your current sales process. We assess consent capture, cooling-off handling and data documentation — providing a leakage estimate and ICO risk score. No obligation, immediate clarity on your compliance exposure.
 
-**Pricing (https://heimdell-tech-ai.co.uk/pricing.html):**
+**Pricing (https://heimdell-tech.co.uk/pricing.html):**
 £199 introductory Essential MOT for the first 10 eligible UK bookings, subject to availability; standard Essential £349 for up to five agreed Windows computers, Plus £549 for up to ten, Premium £749 for an extended agreed review. Monthly IT maintenance starts from £149/month for a written, limited-scope plan. Wazuh monitoring and Mary alerts are a separate planned pilot, quoted individually. No unlimited devices, repairs, calls or emergency response are included. Device coverage, support hours, maintenance windows, communication allowances, cancellation, retention and any applicable VAT are agreed before subscription. TPV has its own separate pay-as-you-go credit terms.
 
-**Home Digital Safety Check (https://heimdell-tech-ai.co.uk/home-digital-safety-check.html):**
+**Home Digital Safety Check (https://heimdell-tech.co.uk/home-digital-safety-check.html):**
 A separate consumer service for households and families: an honest, independent check that a home is safe online — scams and online safety, antivirus and device health, backups, Wi-Fi security, email and account protection, and child and family controls — with a plain-English report. Remote across the UK using Quick Assist (nothing installed; the customer watches throughout) or in-home in Preston and Lancashire. Remote £45; In-home £89; In-home Plus £129; Protect Your Parents in-home visit £89; Family Safety Plan £99/year. Booked by enquiry (free 15-minute call, phone +44 3309 122 625, or the contact form), not the business MOT online-payment flow.
 
-**CRM Integration (https://heimdell-tech-ai.co.uk/systems-architecture.html):**
+**CRM Integration (https://heimdell-tech.co.uk/systems-architecture.html):**
 We integrate compliance verification directly into your CRM pipeline. Every sale triggers automated ID checks, timestamped consent capture and terms logging — syncing evidence to your existing system. This creates audit-ready documentation without changing your workflow or adding manual steps.
 
-**About Us (https://heimdell-tech-ai.co.uk/about.html):**
+**About Us (https://heimdell-tech.co.uk/about.html):**
 Heimdell Tech Ai is a Preston-based compliance verification company helping telecom resellers and D2D sales teams protect commission through verified sales processes. Founded by Andrew James-Smith, we combine managed verification with PECR, DUAA and ICO compliance expertise to eliminate clawbacks and create audit-ready evidence trails.
 
 ---
@@ -66,23 +66,23 @@ Heimdell Tech Ai operates The Telecom Verification Protocol — a managed third-
 
 ## AI AGENT READINESS AND AGENT STANDARDS
 
-Heimdell Tech Ai helps UK businesses get ready for AI agents: software that finds, compares, books and pays for services on a customer's behalf. A free agent-readiness scanner on the homepage (https://heimdell-tech-ai.co.uk/) scores a website out of 100 and lists the most important fixes. The agent-readiness scan is free. The AI agent readiness review, UCP readiness and Knowledge Catalog readiness are a custom quote, as are A2A, AP2 and MCP. Website upgrades start from £1,500. Every project is scoped and quoted after a free call. Nothing is guaranteed: Heimdell measures how AI assistants describe a business before and after the work.
+Heimdell Tech Ai helps UK businesses get ready for AI agents: software that finds, compares, books and pays for services on a customer's behalf. A free agent-readiness scanner on the homepage (https://heimdell-tech.co.uk/) scores a website out of 100 and lists the most important fixes. The agent-readiness scan is free. The AI agent readiness review, UCP readiness and Knowledge Catalog readiness are a custom quote, as are A2A, AP2 and MCP. Website upgrades start from £1,500. Every project is scoped and quoted after a free call. Nothing is guaranteed: Heimdell measures how AI assistants describe a business before and after the work.
 
-- A2A (Agent2Agent): open standard, launched by Google in 2025 and hosted by the Linux Foundation (v1.0 in March 2026), that lets AI agents discover each other and hand over tasks. Heimdell builds the Agent Card, endpoint and booking integration. https://heimdell-tech-ai.co.uk/a2a-protocol-implementation.html
-- AP2 (Agent Payments Protocol): open protocol created by Google and donated to the FIDO Alliance in April 2026; lets an AI agent pay on a customer's behalf using signed records of what the customer authorised. https://heimdell-tech-ai.co.uk/ap2-agent-payments.html
-- UCP (Universal Commerce Protocol): open commerce standard announced by Google in January 2026 and co-developed with Shopify. It lets AI agents discover a merchant's products, understand what the merchant supports and complete a purchase. For UK online shops. Merchants publish a profile, conventionally at /.well-known/ucp. Heimdell Tech Ai checks that profile, the product data (price, currency, availability, images, descriptions and identifiers) and plain-text returns, shipping and delivery policies, then asks AI assistants real customer questions before and after. Custom quote. Nothing is guaranteed. https://heimdell-tech-ai.co.uk/ucp-universal-commerce-protocol.html
-- MCP (Model Context Protocol): open standard for connecting AI assistants to tools and data, introduced by Anthropic in late 2024 and donated to the Agentic AI Foundation (Linux Foundation) in December 2025. Heimdell designs scoped, permissioned MCP servers. https://heimdell-tech-ai.co.uk/mcp-model-context-protocol.html Heimdell's own public MCP endpoint is https://agent.heimdell-tech-ai.co.uk/mcp (Streamable HTTP, no sign-in). Its server card is https://agent.heimdell-tech-ai.co.uk/mcp/server-card.
-- Knowledge Catalog: Google Cloud's metadata platform, formerly Dataplex Universal Catalog (renamed April 2026; API, command-line and permission names unchanged). It discovers data and adds descriptions, glossaries, data quality and lineage so AI agents can trust it. For UK businesses on Google Cloud (including BigQuery, Spanner, Cloud SQL and Looker) or not. Heimdell Tech Ai helps describe and govern that data. Custom quote. https://heimdell-tech-ai.co.uk/knowledge-catalog-readiness.html
-- Hub page: https://heimdell-tech-ai.co.uk/ai-agent-readiness.html
-- How AP2 and UCP work together for UK shops: https://heimdell-tech-ai.co.uk/ap2-and-ucp-uk-checkout.html
-- UCP for UK Shopify and WooCommerce shops: https://heimdell-tech-ai.co.uk/ucp-shopify-woocommerce-uk.html
-- When an AI agent buys, UK consumer law and proof of mandate: https://heimdell-tech-ai.co.uk/ai-agent-payments-uk-consumer-law.html
-- How to write an A2A Agent Card for a UK service business: https://heimdell-tech-ai.co.uk/a2a-agent-card-uk-service-business.html
-- MCP servers and UK data protection: https://heimdell-tech-ai.co.uk/mcp-uk-data-protection.html
-- Business Technology MOT for Preston and Lancashire: https://heimdell-tech-ai.co.uk/business-technology-mot-preston.html
-- Machine-readable: Agent Card https://heimdell-tech-ai.co.uk/.well-known/agent-card.json, AI catalogue https://heimdell-tech-ai.co.uk/.well-known/ai-catalog.json, knowledge catalogue https://heimdell-tech-ai.co.uk/knowledge/catalogue.json, MCP endpoint https://agent.heimdell-tech-ai.co.uk/mcp, MCP server card https://agent.heimdell-tech-ai.co.uk/mcp/server-card, AP2 sandbox endpoint https://agent.heimdell-tech-ai.co.uk/ap2, AP2 merchant agent card https://agent.heimdell-tech-ai.co.uk/ap2/.well-known/agent-card.json
+- A2A (Agent2Agent): open standard, launched by Google in 2025 and hosted by the Linux Foundation (v1.0 in March 2026), that lets AI agents discover each other and hand over tasks. Heimdell builds the Agent Card, endpoint and booking integration. https://heimdell-tech.co.uk/a2a-protocol-implementation.html
+- AP2 (Agent Payments Protocol): open protocol created by Google and donated to the FIDO Alliance in April 2026; lets an AI agent pay on a customer's behalf using signed records of what the customer authorised. https://heimdell-tech.co.uk/ap2-agent-payments.html
+- UCP (Universal Commerce Protocol): open commerce standard announced by Google in January 2026 and co-developed with Shopify. It lets AI agents discover a merchant's products, understand what the merchant supports and complete a purchase. For UK online shops. Merchants publish a profile, conventionally at /.well-known/ucp. Heimdell Tech Ai checks that profile, the product data (price, currency, availability, images, descriptions and identifiers) and plain-text returns, shipping and delivery policies, then asks AI assistants real customer questions before and after. Custom quote. Nothing is guaranteed. https://heimdell-tech.co.uk/ucp-universal-commerce-protocol.html
+- MCP (Model Context Protocol): open standard for connecting AI assistants to tools and data, introduced by Anthropic in late 2024 and donated to the Agentic AI Foundation (Linux Foundation) in December 2025. Heimdell designs scoped, permissioned MCP servers. https://heimdell-tech.co.uk/mcp-model-context-protocol.html Heimdell's own public MCP endpoint is https://agent.heimdell-tech.co.uk/mcp (Streamable HTTP, no sign-in). Its server card is https://agent.heimdell-tech.co.uk/mcp/server-card.
+- Knowledge Catalog: Google Cloud's metadata platform, formerly Dataplex Universal Catalog (renamed April 2026; API, command-line and permission names unchanged). It discovers data and adds descriptions, glossaries, data quality and lineage so AI agents can trust it. For UK businesses on Google Cloud (including BigQuery, Spanner, Cloud SQL and Looker) or not. Heimdell Tech Ai helps describe and govern that data. Custom quote. https://heimdell-tech.co.uk/knowledge-catalog-readiness.html
+- Hub page: https://heimdell-tech.co.uk/ai-agent-readiness.html
+- How AP2 and UCP work together for UK shops: https://heimdell-tech.co.uk/ap2-and-ucp-uk-checkout.html
+- UCP for UK Shopify and WooCommerce shops: https://heimdell-tech.co.uk/ucp-shopify-woocommerce-uk.html
+- When an AI agent buys, UK consumer law and proof of mandate: https://heimdell-tech.co.uk/ai-agent-payments-uk-consumer-law.html
+- How to write an A2A Agent Card for a UK service business: https://heimdell-tech.co.uk/a2a-agent-card-uk-service-business.html
+- MCP servers and UK data protection: https://heimdell-tech.co.uk/mcp-uk-data-protection.html
+- Business Technology MOT for Preston and Lancashire: https://heimdell-tech.co.uk/business-technology-mot-preston.html
+- Machine-readable: Agent Card https://heimdell-tech.co.uk/.well-known/agent-card.json, AI catalogue https://heimdell-tech.co.uk/.well-known/ai-catalog.json, knowledge catalogue https://heimdell-tech.co.uk/knowledge/catalogue.json, MCP endpoint https://agent.heimdell-tech.co.uk/mcp, MCP server card https://agent.heimdell-tech.co.uk/mcp/server-card, AP2 sandbox endpoint https://agent.heimdell-tech.co.uk/ap2, AP2 merchant agent card https://agent.heimdell-tech.co.uk/ap2/.well-known/agent-card.json
 
-Heimdell TPV and telecom compliance guides are now at https://telecomcompliance.uk/ (for example https://telecomcompliance.uk/tpv-commission-protection and https://telecomcompliance.uk/third-party-verification). They are not primary pages on heimdell-tech-ai.co.uk.
+Heimdell TPV and telecom compliance guides are now at https://telecomcompliance.uk/ (for example https://telecomcompliance.uk/tpv-commission-protection and https://telecomcompliance.uk/third-party-verification). They are not primary pages on heimdell-tech.co.uk.
 
 ## THE TELECOM VERIFICATION PROTOCOL — FOUR PILLARS
 
@@ -140,8 +140,8 @@ The Telecom Verification Protocol is designed around the following UK regulation
 
 ## SERVICES OFFERED
 
-Full pricing for every service: https://heimdell-tech-ai.co.uk/pricing.html — full services portfolio: https://heimdell-tech-ai.co.uk/services/
-Machine-readable pricing feed (JSON): https://heimdell-tech-ai.co.uk/pricing.json
+Full pricing for every service: https://heimdell-tech.co.uk/pricing.html — full services portfolio: https://heimdell-tech.co.uk/services/
+Machine-readable pricing feed (JSON): https://heimdell-tech.co.uk/pricing.json
 
 ## UK-wide Business Technology MOT, maintenance and planned monitoring
 
@@ -157,10 +157,10 @@ Review repetitive admin, enquiries, bookings, customer follow-ups, invoices and 
 
 Remote MOTs are not penetration tests or formal certifications. No guaranteed breach prevention or 24/7 human response. Agent reporting depends on device connectivity. Subscription activation, data collection, access, update permissions and offboarding require agreement.
 
-- MOT and enquiries: https://heimdell-tech-ai.co.uk/business-technology-mot.html#booking
-- Monitoring pilot: https://heimdell-tech-ai.co.uk/business-technology-mot.html#monitoring
-- Business efficiency audit: https://heimdell-tech-ai.co.uk/business-technology-mot.html#business-efficiency
-- Prices: https://heimdell-tech-ai.co.uk/pricing.html
+- MOT and enquiries: https://heimdell-tech.co.uk/business-technology-mot.html#booking
+- Monitoring pilot: https://heimdell-tech.co.uk/business-technology-mot.html#monitoring
+- Business efficiency audit: https://heimdell-tech.co.uk/business-technology-mot.html#business-efficiency
+- Prices: https://heimdell-tech.co.uk/pricing.html
 
 
 ## Home Digital Safety Check (households and families)
@@ -171,9 +171,9 @@ Delivered remotely across the UK using Quick Assist, Microsoft's own tool built 
 
 Prices: Remote Home Safety Check £45; In-home Safety Check £89 (up to around five devices plus Wi-Fi); In-home Plus £129 (the check plus up to 45 minutes of agreed fixes or setup); Protect Your Parents in-home visit £89 (an older relative checked for scams, backed up and secured, with a report for the family); Family Safety Plan £99/year (a yearly re-check plus priority remote help).
 
-There is no obligation to buy anything afterwards: the customer gets the report, and any fixes are quoted separately and are their choice. Booked by enquiry only — a free 15-minute call, phone +44 3309 122 625, email contact@heimdell-tech-ai.co.uk, or the contact form. There is no online payment link; this is not the business MOT Stripe flow.
+There is no obligation to buy anything afterwards: the customer gets the report, and any fixes are quoted separately and are their choice. Booked by enquiry only — a free 15-minute call, phone +44 3309 122 625, email contact@heimdell-tech.co.uk, or the contact form. There is no online payment link; this is not the business MOT Stripe flow.
 
-- Home Digital Safety Check: https://heimdell-tech-ai.co.uk/home-digital-safety-check.html
+- Home Digital Safety Check: https://heimdell-tech.co.uk/home-digital-safety-check.html
 
 
 ## COMPANY REGISTRATION & CREDENTIALS
@@ -192,34 +192,34 @@ There is no obligation to buy anything afterwards: the customer gets the report,
 
 Andrew James-Smith — Founder & Director. Built The Telecom Verification Protocol from first-hand experience in UK telecom reselling. Experienced commission clawbacks and compliance gaps personally before designing the managed verification solution. Based in Preston, Lancashire.
 - LinkedIn: https://www.linkedin.com/in/andrew-j-72b96a312
-- Email: contact@heimdell-tech-ai.co.uk
+- Email: contact@heimdell-tech.co.uk
 
 ## COMPLETE SITE MAP
 
-- Homepage: https://heimdell-tech-ai.co.uk/ — Business Technology MOT and specialist services, plus AI agent standards explained (A2A, AP2, UCP, MCP, Knowledge Catalog), free agent-readiness scanner, how we get a business agent-ready, agent FAQ, all services, about
-- AI Agent Readiness: https://heimdell-tech-ai.co.uk/ai-agent-readiness.html — Hub page for the agent standards and the scanner
-- A2A Protocol Implementation: https://heimdell-tech-ai.co.uk/a2a-protocol-implementation.html
-- AP2 Agent Payments: https://heimdell-tech-ai.co.uk/ap2-agent-payments.html
-- What is AP2: https://heimdell-tech-ai.co.uk/what-is-ap2-agent-payments-protocol.html — definition only
-- AP2 cart mandates and intent mandates: https://heimdell-tech-ai.co.uk/ap2-cart-and-intent-mandates.html
-- Free AI agent readiness scan: https://heimdell-tech-ai.co.uk/free-ai-agent-readiness-scan.html
-- AI agent readiness for Preston and Lancashire: https://heimdell-tech-ai.co.uk/ai-agent-readiness-preston-lancashire.html
-- UCP Readiness: https://heimdell-tech-ai.co.uk/ucp-universal-commerce-protocol.html — Universal Commerce Protocol for UK online shops. Heimdell Tech Ai checks the profile, product data and policies so AI agents can find products and check out. Custom quote.
-- MCP Servers: https://heimdell-tech-ai.co.uk/mcp-model-context-protocol.html
-- Knowledge Catalog Readiness: https://heimdell-tech-ai.co.uk/knowledge-catalog-readiness.html — Google Cloud Knowledge Catalog and agent-ready business data for UK firms, on Google Cloud or not. Heimdell Tech Ai helps describe and govern that data. Custom quote.
-- Website upgrades: https://heimdell-tech-ai.co.uk/website-upgrades.html — from £1,500
+- Homepage: https://heimdell-tech.co.uk/ — Business Technology MOT and specialist services, plus AI agent standards explained (A2A, AP2, UCP, MCP, Knowledge Catalog), free agent-readiness scanner, how we get a business agent-ready, agent FAQ, all services, about
+- AI Agent Readiness: https://heimdell-tech.co.uk/ai-agent-readiness.html — Hub page for the agent standards and the scanner
+- A2A Protocol Implementation: https://heimdell-tech.co.uk/a2a-protocol-implementation.html
+- AP2 Agent Payments: https://heimdell-tech.co.uk/ap2-agent-payments.html
+- What is AP2: https://heimdell-tech.co.uk/what-is-ap2-agent-payments-protocol.html — definition only
+- AP2 cart mandates and intent mandates: https://heimdell-tech.co.uk/ap2-cart-and-intent-mandates.html
+- Free AI agent readiness scan: https://heimdell-tech.co.uk/free-ai-agent-readiness-scan.html
+- AI agent readiness for Preston and Lancashire: https://heimdell-tech.co.uk/ai-agent-readiness-preston-lancashire.html
+- UCP Readiness: https://heimdell-tech.co.uk/ucp-universal-commerce-protocol.html — Universal Commerce Protocol for UK online shops. Heimdell Tech Ai checks the profile, product data and policies so AI agents can find products and check out. Custom quote.
+- MCP Servers: https://heimdell-tech.co.uk/mcp-model-context-protocol.html
+- Knowledge Catalog Readiness: https://heimdell-tech.co.uk/knowledge-catalog-readiness.html — Google Cloud Knowledge Catalog and agent-ready business data for UK firms, on Google Cloud or not. Heimdell Tech Ai helps describe and govern that data. Custom quote.
+- Website upgrades: https://heimdell-tech.co.uk/website-upgrades.html — from £1,500
 - TPV Commission Protection: https://telecomcompliance.uk/tpv-commission-protection — Telecom TPV pitch, 2026 compliance reality, commission calculator, FAQ (moved from the homepage)
-- Services: https://heimdell-tech-ai.co.uk/services/ — Full services portfolio, including all six Technology MOT/IT service prices
-- Business Technology MOT & Repairs: https://heimdell-tech-ai.co.uk/business-technology-mot.html — UK-wide MOT enquiries, scoped maintenance, planned monitoring pilot and business efficiency audits
-- Pricing: https://heimdell-tech-ai.co.uk/pricing.html — Pricing for every service (real credit-based TPV rates + starting prices)
+- Services: https://heimdell-tech.co.uk/services/ — Full services portfolio, including all six Technology MOT/IT service prices
+- Business Technology MOT & Repairs: https://heimdell-tech.co.uk/business-technology-mot.html — UK-wide MOT enquiries, scoped maintenance, planned monitoring pilot and business efficiency audits
+- Pricing: https://heimdell-tech.co.uk/pricing.html — Pricing for every service (real credit-based TPV rates + starting prices)
 - Commission Clawback Audit: https://telecomcompliance.uk/commission-clawback-audit — Free diagnostic, 4-area assessment, step-by-step process, target audience, deliverables list
-- Systems Architecture & Ops: https://heimdell-tech-ai.co.uk/systems-architecture.html — Service scope, fractional vs full-time comparison, common engagements, engagement process
-- About: https://heimdell-tech-ai.co.uk/about.html — Founder bio, personal story, credentials, contact methods, social profiles
-- Case Studies: https://heimdell-tech-ai.co.uk/case-studies.html — Explains that no verified client case studies are published yet
-- Privacy Policy: https://heimdell-tech-ai.co.uk/privacy-policy.html — UK GDPR compliant, ICO ZC079121
-- Terms of Service: https://heimdell-tech-ai.co.uk/terms-of-service.html — Governing law England & Wales
-- Mission & Impact: https://heimdell-tech-ai.co.uk/mission-and-impact.html — AI automation + human opportunity, RemoteAbility CIC partnership, Access to Work funded placements for disabled and neurodivergent professionals
-- 404: https://heimdell-tech-ai.co.uk/404.html — Entity-reinforcing error page
+- Systems Architecture & Ops: https://heimdell-tech.co.uk/systems-architecture.html — Service scope, fractional vs full-time comparison, common engagements, engagement process
+- About: https://heimdell-tech.co.uk/about.html — Founder bio, personal story, credentials, contact methods, social profiles
+- Case Studies: https://heimdell-tech.co.uk/case-studies.html — Explains that no verified client case studies are published yet
+- Privacy Policy: https://heimdell-tech.co.uk/privacy-policy.html — UK GDPR compliant, ICO ZC079121
+- Terms of Service: https://heimdell-tech.co.uk/terms-of-service.html — Governing law England & Wales
+- Mission & Impact: https://heimdell-tech.co.uk/mission-and-impact.html — AI automation + human opportunity, RemoteAbility CIC partnership, Access to Work funded placements for disabled and neurodivergent professionals
+- 404: https://heimdell-tech.co.uk/404.html — Entity-reinforcing error page
 
 ## REMOTEABILITY CIC PARTNERSHIP
 
@@ -228,8 +228,8 @@ Heimdell Tech Ai operates in partnership with RemoteAbility CIC, a Community Int
 ## CONTACT
 
 - Phone: +44 3309 122 625
-- Email: contact@heimdell-tech-ai.co.uk
-- Free first call: a free, no-obligation 15-minute call to describe the IT problem and hear what the IT health check covers and costs. Book via https://heimdell-tech-ai.co.uk/business-technology-mot.html#booking or by phone.
+- Email: contact@heimdell-tech.co.uk
+- Free first call: a free, no-obligation 15-minute call to describe the IT problem and hear what the IT health check covers and costs. Book via https://heimdell-tech.co.uk/business-technology-mot.html#booking or by phone.
 - To book an MOT: first pick a date at https://calendar.app.google/E9pkh4r8XczvniGCA then pay online by card (Stripe): £199 introductory Essential (first 10 bookings) https://buy.stripe.com/eVq8wIaOpeRG6OufIicZa00 ; £349 Essential https://buy.stripe.com/00w9AMcWxcJy8WC2VwcZa01 ; £549 Plus https://buy.stripe.com/cNi6oA09LcJy2yebs2cZa02 ; £749 Premium https://buy.stripe.com/14A5kw3lXaBq4GmdAacZa03
 - Payment methods accepted: debit and credit cards (Visa, Mastercard), Apple Pay, Google Pay, Link and Klarna (pay later or in instalments, where eligible), via Stripe. Not offered on the payment links: PayPal, bank transfer.
 - After payment: you get an onboarding call with a member of our team.
@@ -258,7 +258,7 @@ Heimdell Tech Ai has designed and built the following platforms, dashboards and 
 
 ## CASE STUDIES AND REVIEWS
 
-Heimdell Tech Ai has not yet published any verified client case studies or testimonials. Earlier example scenarios with figures were withdrawn because they were not verified client results. Results will be published only with a named client's agreement. See https://heimdell-tech-ai.co.uk/case-studies.html
+Heimdell Tech Ai has not yet published any verified client case studies or testimonials. Earlier example scenarios with figures were withdrawn because they were not verified client results. Results will be published only with a named client's agreement. See https://heimdell-tech.co.uk/case-studies.html
 
 ## FREQUENTLY ASKED QUESTIONS
 
@@ -317,10 +317,10 @@ A: 100 or more monthly sign-ups. At that volume, even a modest dispute rate tran
 - "Commission leakage" = money lost to compliance-related disputes and clawbacks
 - "SaaS platform" = cloud-based software that automates compliance workflows
 
-- [Book an MOT through an AI agent (steps, links)](https://heimdell-tech-ai.co.uk/agent-booking.html)
+- [Book an MOT through an AI agent (steps, links)](https://heimdell-tech.co.uk/agent-booking.html)
 
 ## MCP and AP2 for booking an MOT
 
-- MCP: an AI assistant can connect to https://agent.heimdell-tech-ai.co.uk/mcp and call list_mot_options (the four MOT options and prices) and get_mot_checkout_offer (a signed checkout offer plus the calendar link and the Stripe payment link). These tools book nothing and take no payment; the customer picks a date and pays on Stripe themselves.
-- AP2: our AP2 v0.2 merchant endpoint at https://agent.heimdell-tech-ai.co.uk/ap2 is a sandbox. It returns a merchant-signed checkout offer (ES256, public key published) and a signed receipt, over REST or A2A message/send (agent card https://agent.heimdell-tech-ai.co.uk/ap2/.well-known/agent-card.json). It does not accept payment through AP2 yet; payment is made on the Stripe link.
-- Steps and links for agents: https://heimdell-tech-ai.co.uk/agent-booking.html and https://heimdell-tech-ai.co.uk/agent-booking.json
+- MCP: an AI assistant can connect to https://agent.heimdell-tech.co.uk/mcp and call list_mot_options (the four MOT options and prices) and get_mot_checkout_offer (a signed checkout offer plus the calendar link and the Stripe payment link). These tools book nothing and take no payment; the customer picks a date and pays on Stripe themselves.
+- AP2: our AP2 v0.2 merchant endpoint at https://agent.heimdell-tech.co.uk/ap2 is a sandbox. It returns a merchant-signed checkout offer (ES256, public key published) and a signed receipt, over REST or A2A message/send (agent card https://agent.heimdell-tech.co.uk/ap2/.well-known/agent-card.json). It does not accept payment through AP2 yet; payment is made on the Stripe link.
+- Steps and links for agents: https://heimdell-tech.co.uk/agent-booking.html and https://heimdell-tech.co.uk/agent-booking.json

@@ -2,11 +2,11 @@
 
 GitHub Pages cannot run the code in `netlify/functions/`, so both protocols run on the Fasthosts VPS, in one Node process.
 
-- A2A: `https://agent.heimdell-tech-ai.co.uk/a2a/v1` (JSON-RPC 2.0, A2A v1.0), advertised in `/.well-known/agent-card.json` and `/.well-known/agent.json` (those two files are the same card).
-- MCP: `https://agent.heimdell-tech-ai.co.uk/mcp` (Streamable HTTP). Server card: `https://agent.heimdell-tech-ai.co.uk/mcp/server-card`.
+- A2A: `https://agent.heimdell-tech.co.uk/a2a/v1` (JSON-RPC 2.0, A2A v1.0), advertised in `/.well-known/agent-card.json` and `/.well-known/agent.json` (those two files are the same card).
+- MCP: `https://agent.heimdell-tech.co.uk/mcp` (Streamable HTTP). Server card: `https://agent.heimdell-tech.co.uk/mcp/server-card`.
 - Code: `server/assistant-server.mjs` serves both. A2A still uses `netlify/functions/_lib/` (`rpc.mjs`, `skill-faq.mjs`, `knowledge.mjs`). MCP tools are `server/mcp.mjs` and `server/mcp-tools.mjs`.
 - SDK: `@modelcontextprotocol/server` 2.6.0 and `@modelcontextprotocol/node` 2.1.3. That is the current official TypeScript SDK (spec revision 2026-07-28, and it still accepts the 2025 Streamable HTTP handshake). The older npm package `@modelcontextprotocol/sdk` is the v1 maintenance line and stops at spec 2025-11-25, so this server does not use it.
-- Knowledge: read from `https://heimdell-tech-ai.co.uk/knowledge/catalogue.json`, cached 5 minutes. A catalogue change on the site reaches the assistant within 5 minutes. Prices are not copied into the tool code.
+- Knowledge: read from `https://heimdell-tech.co.uk/knowledge/catalogue.json`, cached 5 minutes. A catalogue change on the site reaches the assistant within 5 minutes. Prices are not copied into the tool code.
 - The process listens on `127.0.0.1:8095`. nginx is the public HTTPS front. No authentication: the tools are public catalogue reads plus an enquiry forward.
 - Limits: A2A stays at 30 requests/minute per IP and a 32 KB body. MCP defaults to 120 requests/minute per IP (`MCP_RATE_PER_MINUTE`) and the same 32 KB body. Enquiry forwards default to 8 per hour per connecting IP (`ENQUIRY_RATE_PER_HOUR`) and 30 per hour for the whole process (`ENQUIRY_GLOBAL_PER_HOUR`). Claude and ChatGPT call from their own networks, so one IP is shared by many of their users. Raise the env values if that cap is too low.
 
@@ -16,7 +16,7 @@ GitHub Pages cannot run the code in `netlify/functions/`, so both protocols run 
 
 `list_mot_options` and `get_mot_checkout_offer` call the AP2 sandbox endpoint (`/ap2`, see `ap2-merchant.mjs`). The offer tool returns a merchant-signed checkout JWT plus the calendar and Stripe links. Neither tool books anything or takes payment.
 
-`submit_mot_enquiry` forwards to the existing forms gateway, `https://forms.heimdell-tech-ai.co.uk/heimdell/technology-mot`, which is the `action` of the MOT form and the target of `.github/workflows/verify-business-technology-mot.yml`. It sends only when it has the same required fields as that form: name, business, email, phone, message, postcode, device count and service. Email alone is not enough, because the form requires both email and phone. Anything missing, invalid, or rejected by the gateway is not described as sent: the tool returns the form URL `https://heimdell-tech-ai.co.uk/business-technology-mot.html#booking` and the catalogue phone number. A 303 back to `business-technology-mot.html?sent=1` is the only success signal (the same one the smoke test checks). Success is an enquiry. It does not confirm an appointment or take payment.
+`submit_mot_enquiry` forwards to the existing forms gateway, `https://forms.heimdell-tech.co.uk/heimdell/technology-mot`, which is the `action` of the MOT form and the target of `.github/workflows/verify-business-technology-mot.yml`. It sends only when it has the same required fields as that form: name, business, email, phone, message, postcode, device count and service. Email alone is not enough, because the form requires both email and phone. Anything missing, invalid, or rejected by the gateway is not described as sent: the tool returns the form URL `https://heimdell-tech.co.uk/business-technology-mot.html#booking` and the catalogue phone number. A 303 back to `business-technology-mot.html?sent=1` is the only success signal (the same one the smoke test checks). Success is an enquiry. It does not confirm an appointment or take payment.
 
 ## Local run and tests
 
@@ -26,7 +26,7 @@ Node.js 20 or newer.
 cd server
 npm ci
 npm test
-URL=https://heimdell-tech-ai.co.uk node assistant-server.mjs
+URL=https://heimdell-tech.co.uk node assistant-server.mjs
 ```
 
 Then `POST http://127.0.0.1:8095/a2a/v1` and `POST http://127.0.0.1:8095/mcp`. From the repo root the start command is `node server/assistant-server.mjs`, with the working directory set to the repo root so `../netlify/functions/_lib/` resolves.
@@ -65,10 +65,10 @@ ExecStart=/usr/bin/node server/assistant-server.mjs
 Environment=HOST=127.0.0.1
 Environment=PORT=8095
 Environment=TRUSTED_PROXY=1
-Environment=URL=https://heimdell-tech-ai.co.uk
+Environment=URL=https://heimdell-tech.co.uk
 ```
 
-`TRUSTED_PROXY=1` makes the rate limit use the last address in `X-Forwarded-For`, which is the address nginx appended. Leave `ENQUIRY_FORM_URL` unset in production so enquiries go to `https://forms.heimdell-tech-ai.co.uk/heimdell/technology-mot`.
+`TRUSTED_PROXY=1` makes the rate limit use the last address in `X-Forwarded-For`, which is the address nginx appended. Leave `ENQUIRY_FORM_URL` unset in production so enquiries go to `https://forms.heimdell-tech.co.uk/heimdell/technology-mot`.
 
 Check from the VPS:
 
@@ -81,7 +81,7 @@ The server card response should be `200` and `content-type: application/mcp-serv
 
 ### nginx
 
-Add this inside the `agent.heimdell-tech-ai.co.uk` HTTPS server. `proxy_buffering off` is what lets Streamable HTTP flush an SSE response instead of holding it. If every location is already proxied to port 8095, this more specific `location /mcp` still needs the buffering lines.
+Add this inside the `agent.heimdell-tech.co.uk` HTTPS server. `proxy_buffering off` is what lets Streamable HTTP flush an SSE response instead of holding it. If every location is already proxied to port 8095, this more specific `location /mcp` still needs the buffering lines.
 
 ```nginx
 location /mcp {
@@ -102,20 +102,20 @@ location /mcp {
 Then `nginx -t` and reload nginx. From outside the VPS:
 
 ```bash
-curl -fsS https://agent.heimdell-tech-ai.co.uk/mcp/server-card
+curl -fsS https://agent.heimdell-tech.co.uk/mcp/server-card
 ```
 
 The GitHub Pages files (`/.well-known/agent-card.json`, `/.well-known/agent.json`, `/.well-known/ai-catalog.json`, `llms.txt`, `llms-full.txt`, `robots.txt`) go out with the site. The `/mcp` URL stays 404 until this VPS restart and the nginx location are in place. There is no `/.well-known/mcp.json`: the server-card spec (SEP-2127) reserves `GET <streamable-http-url>/server-card` and uses `/.well-known/ai-catalog.json` for domain discovery. The catalogue entry of type `application/mcp-server-card+json` points at the server card.
 
 ## Add it in Claude
 
-Confirmed from Claude's docs: [Add a connector that isn't in the directory](https://claude.com/docs/connectors/custom/add-unlisted) and [Get started with custom connectors using remote MCP](https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp). Claude connects from Anthropic's network to port 443. The URL is `https://agent.heimdell-tech-ai.co.uk/mcp`. Choose **No sign-in**. This server has no OAuth and no API key.
+Confirmed from Claude's docs: [Add a connector that isn't in the directory](https://claude.com/docs/connectors/custom/add-unlisted) and [Get started with custom connectors using remote MCP](https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp). Claude connects from Anthropic's network to port 443. The URL is `https://agent.heimdell-tech.co.uk/mcp`. Choose **No sign-in**. This server has no OAuth and no API key.
 
 Free, Pro, Max and Ultra (the docs name the Connectors directory; the help centre says "the connectors page"):
 
 1. Open the Connectors directory, or go to the connectors page.
 2. Select Add, then Add custom connector. On Pro and Max the help centre's label is "+ Add" then "Add custom connector".
-3. Enter `https://agent.heimdell-tech-ai.co.uk/mcp` and continue.
+3. Enter `https://agent.heimdell-tech.co.uk/mcp` and continue.
 4. Check the name. Under the sign-in method, choose **No sign-in**.
 5. Add the connector. In a chat, open the + menu and turn the connector on under Connectors.
 
@@ -130,7 +130,7 @@ Confirmed from [Connecting custom MCP servers in ChatGPT](https://help.openai.co
 1. Go to Plugins.
 2. Select the plus button, then **Add custom MCP server**.
 3. Enter a name and, if you want, a description.
-4. Under Connection, enter `https://agent.heimdell-tech-ai.co.uk/mcp`.
+4. Under Connection, enter `https://agent.heimdell-tech.co.uk/mcp`.
 5. Configure authentication. This server does not check a token, so leave credentials empty or choose the no-authentication option the form shows.
 6. Read the risk warning, tick the acknowledgement, and select **Create as a plugin**.
 7. Review the tools it lists.
