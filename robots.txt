@@ -70,5 +70,5 @@ User-agent: Meta-ExternalAgent
 Allow: /
 Disallow: /404.html
 
-Sitemap: https://heimdell-tech-ai.co.uk/sitemap.xml
-# LLM guidance: https://heimdell-tech-ai.co.uk/llms.txt and https://heimdell-tech-ai.co.uk/llms-full.txt
+Sitemap: https://heimdell-tech.co.uk/sitemap.xml
+# LLM guidance: https://heimdell-tech.co.uk/llms.txt and https://heimdell-tech.co.uk/llms-full.txt

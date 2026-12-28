@@ -1,4 +1,4 @@
-/* Ask Heimdell: FAQ chat widget for heimdell-tech-ai.co.uk
+/* Ask Heimdell: FAQ chat widget for heimdell-tech.co.uk
  * - Answers come from the published knowledge catalogue (/knowledge/catalogue.json) through the self-hosted A2A assistant.
  *   There is no generative AI: answers are pre-written, curated text.
  * - "Topics" lets visitors browse every FAQ. If the assistant is unreachable, the widget searches the catalogue itself.
@@ -12,16 +12,16 @@
 
   var script = document.currentScript;
   var cfg = function (k, d) { return (script && script.dataset && script.dataset[k]) || d; };
-  var ASSISTANT = cfg('assistant', 'https://agent.heimdell-tech-ai.co.uk/a2a/v1');
+  var ASSISTANT = cfg('assistant', 'https://agent.heimdell-tech.co.uk/a2a/v1');
   var CATALOGUE = cfg('catalogue', '/knowledge/catalogue.json');
-  var SITE = cfg('site', 'https://heimdell-tech-ai.co.uk').replace(/\/$/, '');
+  var SITE = cfg('site', 'https://heimdell-tech.co.uk').replace(/\/$/, '');
   var CONTACT = cfg('contact', '/contact.html');
   var PRIVACY = cfg('privacy', '/privacy-policy.html#chat');
   var MAXLEN = 300;
   var MOT_FOCUS = cfg('focus', '') === 'mot';
   var SUGGESTIONS = MOT_FOCUS
     ? ['How much is a Business Technology MOT?', 'What is included in the MOT?', 'Do you offer Wazuh monitoring through Mary?']
-    : ['How much is a Business Technology MOT?', 'Do you offer monthly IT support?', 'Will Mary text or call me about security issues?', 'Do you audit business processes for AI and automation opportunities?', 'Is the first 15-minute call free?', 'Where are you based?'];
+    : ['How much is a Business Technology MOT?', 'Do you offer monthly IT support?', 'Do you check home computers and phones for scams?', 'Can you make sure my elderly parents are safe online?', 'Do you audit business processes for AI and automation opportunities?', 'Is the first 15-minute call free?', 'Where are you based?'];
 
   var seq = 0, busy = false, lastSend = 0;
   var ctx = (window.crypto && crypto.randomUUID) ? crypto.randomUUID() : 'ctx-' + Math.random().toString(36).slice(2);
@@ -108,7 +108,7 @@
         frag.appendChild(document.createTextNode(line.slice(last, m.index)));
         var a = document.createElement('a');
         if (raw.indexOf('@') > -1 && !/^https?:/.test(raw)) a.href = 'mailto:' + raw;
-        else { a.href = /^https?:/.test(raw) ? raw : 'https://' + raw.replace(/^www\./, ''); if (a.hostname && a.hostname.indexOf('heimdell-tech-ai.co.uk') === -1) a.target = '_blank'; }
+        else { a.href = /^https?:/.test(raw) ? raw : 'https://' + raw.replace(/^www\./, ''); if (a.hostname && a.hostname.indexOf('heimdell-tech.co.uk') === -1) a.target = '_blank'; }
         a.rel = 'noopener'; a.textContent = raw; frag.appendChild(a);
         if (trail) frag.appendChild(document.createTextNode(trail));
         last = m.index + m[0].length;
@@ -310,7 +310,7 @@
     if (greeted) return; greeted = true;
     addBot(MOT_FOCUS
       ? 'Hi, I\'m Heimdell\'s assistant. Ask about the £199 introductory Business Technology MOT, remote checks across the UK, maintenance from £149/month or the planned Wazuh monitoring and Mary alerts pilot.'
-      : 'Hi, I\'m Heimdell\'s assistant. Ask about our Business Technology MOTs from £199, UK-wide remote checks, scoped maintenance from £149/month, AI automation audits or our planned monitoring and Mary alerts pilot. What would you like to know?');
+      : 'Hi, I\'m Heimdell\'s assistant. Ask about our Business Technology MOTs from £199, UK-wide remote checks, scoped maintenance from £149/month, AI automation audits, our Home Digital Safety Check for families and parents, or our planned monitoring and Mary alerts pilot. What would you like to know?');
     addChips(SUGGESTIONS.map(function (t) { return { label: t }; }), function (it) { ask(it.label); });
     loadCatalogue().catch(function () {});   // warm the local copy so the fallback and Topics are instant
   }

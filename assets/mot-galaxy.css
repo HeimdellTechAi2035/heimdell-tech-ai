@@ -79,7 +79,7 @@
     }
 }
 @media (max-width: 900px) {
-    .mot-hero > .container { grid-template-columns: 1fr; gap: 12px; }
+    .mot-hero > .container { grid-template-columns: minmax(0, 1fr); gap: 12px; }
     .mot-hero .hero-simple-content { text-align: center; }
     .mot-hero .hero-ctas { justify-content: center; }
     .mot-hero .hero-sub, .mot-hero .mot-hero-offer, .mot-hero .mot-hero-services { margin-left: auto; }

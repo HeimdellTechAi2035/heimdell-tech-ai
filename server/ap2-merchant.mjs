@@ -11,10 +11,10 @@ const PORT = Number(process.env.AP2_PORT || 8791);
 const BASE = process.env.AP2_BASE || '/ap2';
 const KEY_PATH = process.env.AP2_SIGNING_KEY_PATH || './ap2-signing-key.pem';
 const KID = 'heimdell-merchant-1';
-const ISS = 'https://heimdell-tech-ai.co.uk';
+const ISS = 'https://heimdell-tech.co.uk';
 const CAL = 'https://calendar.app.google/E9pkh4r8XczvniGCA';
 
-const MERCHANT = { id: 'heimdell-tech-ai-ltd', name: 'Heimdell Tech Ai Ltd', website: 'https://heimdell-tech-ai.co.uk' };
+const MERCHANT = { id: 'heimdell-tech-ai-ltd', name: 'Heimdell Tech Ai Ltd', website: 'https://heimdell-tech.co.uk' };
 // Prices in pence (minor units), matching pricing.json. £199 is the introductory price (first 10 bookings).
 const CATALOG = [
   { id: 'mot-essential-intro', title: 'Business Technology MOT: Essential (introductory, first 10 bookings)', price: 19900, link: 'https://buy.stripe.com/eVq8wIaOpeRG6OufIicZa00' },
@@ -63,7 +63,7 @@ function checkoutFor(item) {
     line_items: [{ id: item.id, product: { id: item.id, title: item.title, price: item.price, currency: 'GBP' }, quantity: 1 }],
     total_price: item.price, currency: 'GBP',
     vat: 'Not VAT registered; no VAT added.',
-    return_policy: 'Full refund if cancelled before the onboarding call. https://heimdell-tech-ai.co.uk/terms-of-service.html#mot-booking-and-payment',
+    return_policy: 'Full refund if cancelled before the onboarding call. https://heimdell-tech.co.uk/terms-of-service.html#mot-booking-and-payment',
     fulfilment: 'Customer picks a date at ' + CAL + ' then pays on Stripe; onboarding call with our team follows payment.',
   };
 }
@@ -75,14 +75,14 @@ function receipt(reference, status, extra) {
 // ---- A2A (JSON-RPC 2.0, message/send) wrapper. Extension URI and data-part keys follow Google's AP2
 // sample code (non-normative; may change). Sandbox: no payment is taken.
 const AP2_EXT = 'https://github.com/google-agentic-commerce/ap2/v1';
-const PUBLIC = process.env.AP2_PUBLIC_URL || 'https://agent.heimdell-tech-ai.co.uk/ap2';
+const PUBLIC = process.env.AP2_PUBLIC_URL || 'https://agent.heimdell-tech.co.uk/ap2';
 function agentCard() {
   return {
     protocolVersion: '0.3.0', name: 'Heimdell Tech Ai AP2 merchant (sandbox)',
     description: 'Sandbox AP2 merchant agent for the Business Technology MOT. Returns a signed checkout offer and receipt. It does not take payment through AP2; the customer pays on Stripe.',
     url: `${PUBLIC}/a2a`, preferredTransport: 'JSONRPC', version: '0.1.0-sandbox',
-    provider: { organization: 'Heimdell Tech Ai Ltd', url: 'https://heimdell-tech-ai.co.uk' },
-    documentationUrl: 'https://heimdell-tech-ai.co.uk/agent-booking.html',
+    provider: { organization: 'Heimdell Tech Ai Ltd', url: 'https://heimdell-tech.co.uk' },
+    documentationUrl: 'https://heimdell-tech.co.uk/agent-booking.html',
     capabilities: { streaming: false, pushNotifications: false, extensions: [{ uri: AP2_EXT, description: 'Supports the Agent Payments Protocol (sandbox, merchant role, checkout offer and receipt only).', required: false }] },
     defaultInputModes: ['application/json', 'text/plain'], defaultOutputModes: ['application/json'],
     skills: [
@@ -114,13 +114,13 @@ function handleRpc(rpc) {
     if (!payload) return taskResult(id, [{ 'ap2.Receipt': receipt(reference, 'Error', { error: 'invalid_or_expired_checkout', error_description: 'checkout_jwt not issued by us, altered, or expired. Request a new one with a cart_id.' }) }], 'receipt');
     if (data.checkout_hash && data.checkout_hash !== reference) return taskResult(id, [{ 'ap2.Receipt': receipt(reference, 'Error', { error: 'checkout_hash_mismatch', error_description: 'checkout_hash does not match checkout_jwt.' }) }], 'receipt');
     const item = CATALOG.find((i) => i.id === (payload.line_items && payload.line_items[0] && payload.line_items[0].id));
-    return taskResult(id, [{ 'ap2.Receipt': receipt(reference, 'Error', { order_id: payload.order_id, error: 'ap2_payment_not_supported', error_description: 'AP2 payment is not live for this merchant yet. The offer is valid. The customer completes booking by picking a date then paying on Stripe.' }), nextSteps: { pickDate: CAL, pay: item && item.link, instructions: 'https://heimdell-tech-ai.co.uk/agent-booking.html' } }], 'receipt');
+    return taskResult(id, [{ 'ap2.Receipt': receipt(reference, 'Error', { order_id: payload.order_id, error: 'ap2_payment_not_supported', error_description: 'AP2 payment is not live for this merchant yet. The offer is valid. The customer completes booking by picking a date then paying on Stripe.' }), nextSteps: { pickDate: CAL, pay: item && item.link, instructions: 'https://heimdell-tech.co.uk/agent-booking.html' } }], 'receipt');
   }
   if (data.cart_id) {
     const item = CATALOG.find((i) => i.id === data.cart_id);
     if (!item) return failedTask(id, 'unknown cart_id. Valid: ' + CATALOG.map((i) => i.id).join(', '));
     const checkout_jwt = signJwt(checkoutFor(item));
-    return taskResult(id, [{ 'ap2.checkout': { cart_id: item.id, checkout_jwt, checkout_hash: sha256b64u(checkout_jwt), amount_cents: item.price, currency: 'GBP' }, jwks: `${PUBLIC}/.well-known/jwks.json`, nextSteps: { pickDate: CAL, pay: item.link, instructions: 'https://heimdell-tech-ai.co.uk/agent-booking.html' } }], 'checkout');
+    return taskResult(id, [{ 'ap2.checkout': { cart_id: item.id, checkout_jwt, checkout_hash: sha256b64u(checkout_jwt), amount_cents: item.price, currency: 'GBP' }, jwks: `${PUBLIC}/.well-known/jwks.json`, nextSteps: { pickDate: CAL, pay: item.link, instructions: 'https://heimdell-tech.co.uk/agent-booking.html' } }], 'checkout');
   }
   if (data.catalog_search !== undefined || text || !Object.keys(data).length) {
     return taskResult(id, [{ merchant: MERCHANT, currency: 'GBP', priceUnit: 'pence', items: CATALOG.map(({ link, ...i }) => i), next: 'Send a data part {"cart_id": "<id>"} to get a signed checkout offer.' }], 'catalog');
@@ -139,7 +139,7 @@ export const server = http.createServer(async (req, res) => {
       name: 'Heimdell Tech Ai AP2 merchant endpoint', status: 'sandbox', specVersion: 'AP2 v0.2',
       notice: 'Signs a merchant checkout offer for the Business Technology MOT. Payment is NOT taken through AP2; the customer pays on Stripe using the link in the receipt.',
       endpoints: { catalog: `${BASE}/catalog`, checkout: `POST ${BASE}/checkout`, complete: `POST ${BASE}/complete`, jwks: `${BASE}/.well-known/jwks.json`, a2a: `POST ${BASE}/a2a (JSON-RPC message/send)`, agentCard: `${BASE}/.well-known/agent-card.json` },
-      humanSteps: 'https://heimdell-tech-ai.co.uk/agent-booking.html' });
+      humanSteps: 'https://heimdell-tech.co.uk/agent-booking.html' });
     if (path === `${BASE}/.well-known/jwks.json`) return send(res, 200, { keys: [jwk] });
     if (path === `${BASE}/catalog`) return send(res, 200, { merchant: MERCHANT, currency: 'GBP', priceUnit: 'pence', items: CATALOG.map(({ link, ...i }) => i) });
     if (path === `${BASE}/checkout` && req.method === 'POST') {
@@ -147,7 +147,7 @@ export const server = http.createServer(async (req, res) => {
       const item = CATALOG.find((i) => i.id === body.cart_id);
       if (!item) return send(res, 400, { error: 'unknown_cart_id', valid: CATALOG.map((i) => i.id) });
       const checkout_jwt = signJwt(checkoutFor(item));
-      return send(res, 200, { 'ap2.checkout': { cart_id: item.id, checkout_jwt, checkout_hash: sha256b64u(checkout_jwt), amount_cents: item.price, currency: 'GBP' }, jwks: `${BASE}/.well-known/jwks.json`, nextSteps: { pickDate: CAL, pay: item.link, instructions: 'https://heimdell-tech-ai.co.uk/agent-booking.html' } });
+      return send(res, 200, { 'ap2.checkout': { cart_id: item.id, checkout_jwt, checkout_hash: sha256b64u(checkout_jwt), amount_cents: item.price, currency: 'GBP' }, jwks: `${BASE}/.well-known/jwks.json`, nextSteps: { pickDate: CAL, pay: item.link, instructions: 'https://heimdell-tech.co.uk/agent-booking.html' } });
     }
     if (path === `${BASE}/complete` && req.method === 'POST') {
       const body = JSON.parse((await readBody(req)) || '{}');
@@ -157,7 +157,7 @@ export const server = http.createServer(async (req, res) => {
       if (!payload) return send(res, 400, { receipt: receipt(reference, 'Error', { error: 'invalid_or_expired_checkout', error_description: 'checkout_jwt not issued by us, altered, or expired. Request a new one from /checkout.' }) });
       if (body.checkout_hash && body.checkout_hash !== reference) return send(res, 400, { receipt: receipt(reference, 'Error', { error: 'checkout_hash_mismatch', error_description: 'checkout_hash does not match checkout_jwt.' }) });
       const item = CATALOG.find((i) => i.id === payload.line_items?.[0]?.id);
-      return send(res, 200, { receipt: receipt(reference, 'Error', { order_id: payload.order_id, error: 'ap2_payment_not_supported', error_description: 'AP2 payment is not live for this merchant yet. The offer is valid. The customer completes booking by picking a date then paying on Stripe.' }), nextSteps: { pickDate: CAL, pay: item && item.link, instructions: 'https://heimdell-tech-ai.co.uk/agent-booking.html' } });
+      return send(res, 200, { receipt: receipt(reference, 'Error', { order_id: payload.order_id, error: 'ap2_payment_not_supported', error_description: 'AP2 payment is not live for this merchant yet. The offer is valid. The customer completes booking by picking a date then paying on Stripe.' }), nextSteps: { pickDate: CAL, pay: item && item.link, instructions: 'https://heimdell-tech.co.uk/agent-booking.html' } });
     }
     if (path === `${BASE}/.well-known/agent-card.json` && req.method === 'GET') return send(res, 200, agentCard());
     if (path === `${BASE}/a2a` && req.method === 'POST') {

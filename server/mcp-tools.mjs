@@ -3,8 +3,8 @@
 // same POST the website form and the production smoke test already use.
 import { getCatalogue, searchKnowledge } from '../netlify/functions/_lib/knowledge.mjs';
 
-export const ENQUIRY_PAGE = 'https://heimdell-tech-ai.co.uk/business-technology-mot.html#booking';
-export const FORMS_ENDPOINT = 'https://forms.heimdell-tech-ai.co.uk/heimdell/technology-mot';
+export const ENQUIRY_PAGE = 'https://heimdell-tech.co.uk/business-technology-mot.html#booking';
+export const FORMS_ENDPOINT = 'https://forms.heimdell-tech.co.uk/heimdell/technology-mot';
 export const ENQUIRY_CONFIRMATION = 'I understand this is an enquiry, not a confirmed appointment';
 
 // Option values from the enquiry form in business-technology-mot.html.
@@ -290,7 +290,7 @@ export async function submitMotEnquiry(input, ip, deps = {}) {
       headers: {
         'Content-Type': 'application/x-www-form-urlencoded',
         Accept: 'text/html,application/json',
-        Origin: 'https://heimdell-tech-ai.co.uk'
+        Origin: 'https://heimdell-tech.co.uk'
       },
       body
     });
@@ -324,13 +324,13 @@ export async function submitMotEnquiry(input, ip, deps = {}) {
 }
 
 // ---- AP2 sandbox helpers (no money moves; the customer pays on Stripe)
-export const AP2_BASE = process.env.AP2_BASE_URL || 'https://agent.heimdell-tech-ai.co.uk/ap2';
+export const AP2_BASE = process.env.AP2_BASE_URL || 'https://agent.heimdell-tech.co.uk/ap2';
 export const MOT_OPTION_IDS = ['mot-essential-intro', 'mot-essential', 'mot-plus', 'mot-premium'];
 
 export async function listMotOptions(deps = {}) {
   const f = deps.fetch || fetch;
   const res = await f(`${AP2_BASE}/catalog`, { signal: AbortSignal.timeout(8000) });
-  if (!res.ok) return toolResult({ error: 'The option list is unavailable. See https://heimdell-tech-ai.co.uk/agent-booking.html' }, true);
+  if (!res.ok) return toolResult({ error: 'The option list is unavailable. See https://heimdell-tech.co.uk/agent-booking.html' }, true);
   const body = await res.json();
   return toolResult({
     currency: 'GBP',
@@ -345,7 +345,7 @@ export async function getMotCheckoutOffer(optionId, deps = {}) {
   if (!MOT_OPTION_IDS.includes(id)) return toolResult({ error: `option must be one of: ${MOT_OPTION_IDS.join(', ')}` }, true);
   const f = deps.fetch || fetch;
   const res = await f(`${AP2_BASE}/checkout`, { method: 'POST', body: JSON.stringify({ cart_id: id }), signal: AbortSignal.timeout(8000) });
-  if (!res.ok) return toolResult({ error: 'The checkout offer is unavailable. See https://heimdell-tech-ai.co.uk/agent-booking.html' }, true);
+  if (!res.ok) return toolResult({ error: 'The checkout offer is unavailable. See https://heimdell-tech.co.uk/agent-booking.html' }, true);
   const body = await res.json();
   const offer = body['ap2.checkout'] || {};
   return toolResult({

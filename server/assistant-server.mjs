@@ -2,7 +2,7 @@
 // Uses the same JSON-RPC handler and knowledge catalogue as before. Node.js 20 or newer
 // (the MCP SDK does not run on Node 18).
 //
-//   HOST=127.0.0.1 PORT=8095 TRUSTED_PROXY=1 URL=https://heimdell-tech-ai.co.uk node server/assistant-server.mjs
+//   HOST=127.0.0.1 PORT=8095 TRUSTED_PROXY=1 URL=https://heimdell-tech.co.uk node server/assistant-server.mjs
 //
 // POST /a2a/v1   (also /api/a2a/v1)   JSON-RPC 2.0 request  -> JSON-RPC response
 // POST /mcp                          Streamable HTTP MCP (also GET, DELETE, OPTIONS)
@@ -140,7 +140,7 @@ export function stopAssistant() {
 const invoked = process.argv[1] && pathToFileURL(resolve(process.argv[1])).href === import.meta.url;
 if (invoked) {
   startAssistant().then((address) => {
-    console.log(`assistant listening on http://${HOST}:${address.port}  catalogue from ${process.env.URL || 'https://heimdell-tech-ai.co.uk'}  mcp on /mcp`);
+    console.log(`assistant listening on http://${HOST}:${address.port}  catalogue from ${process.env.URL || 'https://heimdell-tech.co.uk'}  mcp on /mcp`);
   }).catch((error) => {
     console.error(error);
     process.exit(1);

@@ -2,25 +2,26 @@
   "name": "Heimdell Tech Ai: services and prices",
   "publisher": {
     "name": "Heimdell Tech Ai Ltd",
-    "url": "https://heimdell-tech-ai.co.uk/",
+    "url": "https://heimdell-tech.co.uk/",
     "companiesHouse": "16478408"
   },
   "currency": "GBP",
-  "lastUpdated": "2026-12-19",
-  "source": "https://heimdell-tech-ai.co.uk/pricing.html",
+  "lastUpdated": "2026-12-21",
+  "source": "https://heimdell-tech.co.uk/pricing.html",
   "notes": [
     "Every Business Technology MOT can be done remotely anywhere in the UK, or on site in Preston and Lancashire, at the same price.",
     "£199 introductory Essential remote MOT for the first 10 eligible UK bookings, subject to availability; standard Essential £349 for up to five agreed Windows computers, Plus £549 for up to ten, Premium £749 for an extended agreed review.",
     "Monthly IT maintenance starts from £149/month for a written, limited-scope plan. Wazuh monitoring and Mary alerts are a separate planned pilot, quoted individually. No unlimited devices, repairs, calls or emergency response are included. Device coverage, support hours, maintenance windows, communication allowances, cancellation, retention and any applicable VAT are agreed before subscription.",
     "All guide prices are GBP; scope, availability and any applicable VAT and total charges are confirmed before commitment.",
-    "TPV pay-as-you-go credit terms apply only to TPV: paid credits never expire, free starter credits expire, and there is no subscription, setup fee or monthly minimum."
+    "TPV pay-as-you-go credit terms apply only to TPV: paid credits never expire, free starter credits expire, and there is no subscription, setup fee or monthly minimum.",
+    "The Home Digital Safety Check is a separate consumer service for households and families: Remote £45, In-home £89 (Preston and Lancashire), In-home Plus £129, a Protect Your Parents visit £89, and a Family Safety Plan £99/year. It is booked by enquiry (phone or contact form), not the business MOT online-payment flow."
   ],
   "services": [
     {
       "id": "agent-readiness-scan",
       "name": "AI agent-readiness scan",
       "category": "ai-agents-and-websites",
-      "url": "https://heimdell-tech-ai.co.uk/free-ai-agent-readiness-scan.html",
+      "url": "https://heimdell-tech.co.uk/free-ai-agent-readiness-scan.html",
       "description": "Instant score out of 100 and a prioritised fix list for any public website.",
       "price": {
         "type": "free",
@@ -33,7 +34,7 @@
       "id": "ai-agent-readiness-review",
       "name": "AI agent readiness review",
       "category": "ai-agents-and-websites",
-      "url": "https://heimdell-tech-ai.co.uk/ai-agent-readiness.html",
+      "url": "https://heimdell-tech.co.uk/ai-agent-readiness.html",
       "description": "Scan results explained, with a prioritised fix plan.",
       "price": {
         "type": "custom",
@@ -44,7 +45,7 @@
       "id": "ucp-readiness",
       "name": "UCP (Universal Commerce Protocol) readiness",
       "category": "ai-agents-and-websites",
-      "url": "https://heimdell-tech-ai.co.uk/ucp-universal-commerce-protocol.html",
+      "url": "https://heimdell-tech.co.uk/ucp-universal-commerce-protocol.html",
       "description": "UCP profile check, product data quality and checkout readiness for AI shopping agents.",
       "price": {
         "type": "custom",
@@ -55,7 +56,7 @@
       "id": "knowledge-catalog-readiness",
       "name": "Knowledge Catalog and business data readiness",
       "category": "ai-agents-and-websites",
-      "url": "https://heimdell-tech-ai.co.uk/knowledge-catalog-readiness.html",
+      "url": "https://heimdell-tech.co.uk/knowledge-catalog-readiness.html",
       "description": "Organising and describing business data for Google Cloud Knowledge Catalog and AI agent use.",
       "price": {
         "type": "custom",
@@ -66,7 +67,7 @@
       "id": "website-upgrades",
       "name": "Website upgrades for SEO, AI search and agents",
       "category": "ai-agents-and-websites",
-      "url": "https://heimdell-tech-ai.co.uk/website-upgrades.html",
+      "url": "https://heimdell-tech.co.uk/website-upgrades.html",
       "description": "Structured data, llms.txt, speed and clear pricing so search and AI agents understand your site.",
       "price": {
         "type": "from",
@@ -80,7 +81,7 @@
       "id": "mcp-servers",
       "name": "MCP (Model Context Protocol) server",
       "category": "ai-agents-and-websites",
-      "url": "https://heimdell-tech-ai.co.uk/mcp-model-context-protocol.html",
+      "url": "https://heimdell-tech.co.uk/mcp-model-context-protocol.html",
       "description": "A scoped, permissioned server that lets AI assistants use your booking, product or knowledge systems safely.",
       "price": {
         "type": "custom",
@@ -91,7 +92,7 @@
       "id": "a2a-implementation",
       "name": "A2A (Agent2Agent) implementation",
       "category": "ai-agents-and-websites",
-      "url": "https://heimdell-tech-ai.co.uk/a2a-protocol-implementation.html",
+      "url": "https://heimdell-tech.co.uk/a2a-protocol-implementation.html",
       "description": "Agent Card, secure endpoint and booking integration so AI agents can discover and book your business.",
       "price": {
         "type": "custom",
@@ -102,7 +103,7 @@
       "id": "ap2-agent-payments",
       "name": "AP2 (Agent Payments Protocol) implementation",
       "category": "ai-agents-and-websites",
-      "url": "https://heimdell-tech-ai.co.uk/ap2-agent-payments.html",
+      "url": "https://heimdell-tech.co.uk/ap2-agent-payments.html",
       "description": "Accept payments from AI agents with verifiable proof of what each customer authorised.",
       "price": {
         "type": "custom",
@@ -154,7 +155,7 @@
       "id": "regulatory-risk-assessment",
       "name": "Regulatory risk assessment",
       "category": "telecom-compliance",
-      "url": "https://heimdell-tech-ai.co.uk/regulatory-risk-assessment.html",
+      "url": "https://heimdell-tech.co.uk/regulatory-risk-assessment.html",
       "description": "Identify PECR and DUAA compliance gaps before the regulator does.",
       "price": {
         "type": "from",
@@ -210,7 +211,7 @@
       "id": "systems-architecture",
       "name": "Systems architecture and fractional ops",
       "category": "telecom-compliance",
-      "url": "https://heimdell-tech-ai.co.uk/systems-architecture.html",
+      "url": "https://heimdell-tech.co.uk/systems-architecture.html",
       "description": "Fractional systems and operations support.",
       "price": {
         "type": "custom",
@@ -221,7 +222,7 @@
       "id": "high-volume-partners",
       "name": "High-volume partner programme",
       "category": "telecom-compliance",
-      "url": "https://heimdell-tech-ai.co.uk/high-volume-partners.html",
+      "url": "https://heimdell-tech.co.uk/high-volume-partners.html",
       "description": "Bulk third-party verification for high-volume telecom sales.",
       "price": {
         "type": "custom",
@@ -243,7 +244,7 @@
       "id": "custom-software",
       "name": "Custom software and SaaS",
       "category": "software",
-      "url": "https://heimdell-tech-ai.co.uk/services/",
+      "url": "https://heimdell-tech.co.uk/services/",
       "description": "Bespoke software and multi-tenant SaaS platforms.",
       "price": {
         "type": "custom",
@@ -254,7 +255,7 @@
       "id": "apps",
       "name": "Apps",
       "category": "software",
-      "url": "https://heimdell-tech-ai.co.uk/services/",
+      "url": "https://heimdell-tech.co.uk/services/",
       "description": "Native and progressive web apps, plus Google Workspace apps.",
       "price": {
         "type": "custom",
@@ -265,7 +266,7 @@
       "id": "client-portals",
       "name": "Client portals",
       "category": "software",
-      "url": "https://heimdell-tech-ai.co.uk/services/",
+      "url": "https://heimdell-tech.co.uk/services/",
       "description": "Secure branded login portals for customers.",
       "price": {
         "type": "custom",
@@ -276,7 +277,7 @@
       "id": "ai-systems",
       "name": "AI systems",
       "category": "software",
-      "url": "https://heimdell-tech-ai.co.uk/services/",
+      "url": "https://heimdell-tech.co.uk/services/",
       "description": "AI-assisted tooling and automation built into software.",
       "price": {
         "type": "custom",
@@ -293,7 +294,7 @@
         "unit": "remote inspection",
         "display": "£199 (limited launch offer)"
       },
-      "url": "https://heimdell-tech-ai.co.uk/business-technology-mot.html",
+      "url": "https://heimdell-tech.co.uk/business-technology-mot.html",
       "description": "£199 introductory Essential remote MOT for the first 10 eligible UK bookings, subject to availability; standard Essential £349 for up to five agreed Windows computers, Plus £549 for up to ten, Premium £749 for an extended agreed review. An authorised remote review of agreed Windows computers, performance, updates, available protective settings, business applications and backup evidence, with a human-reviewed report. Account security and business processes are checked with the customer. Findings distinguish measured results, customer answers and unverified areas. Physical cable wiremap testing, hardware repairs and whole-premises Wi-Fi surveys are not included remotely.",
       "bookingUrl": "https://buy.stripe.com/eVq8wIaOpeRG6OufIicZa00",
       "bookingMethod": "Pick a date first (https://calendar.app.google/E9pkh4r8XczvniGCA), then pay online by card (Stripe). Onboarding call with our team after payment."
@@ -308,7 +309,7 @@
         "unit": "remote inspection",
         "display": "£349"
       },
-      "url": "https://heimdell-tech-ai.co.uk/business-technology-mot.html",
+      "url": "https://heimdell-tech.co.uk/business-technology-mot.html",
       "description": "£349 per remote inspection; up to five agreed Windows computers. An authorised remote review of agreed Windows computers, performance, updates, available protective settings, business applications and backup evidence, with a human-reviewed report. Account security and business processes are checked with the customer. Findings distinguish measured results, customer answers and unverified areas. Physical cable wiremap testing, hardware repairs and whole-premises Wi-Fi surveys are not included remotely.",
       "bookingUrl": "https://buy.stripe.com/00w9AMcWxcJy8WC2VwcZa01",
       "bookingMethod": "Pick a date first (https://calendar.app.google/E9pkh4r8XczvniGCA), then pay online by card (Stripe). Onboarding call with our team after payment."
@@ -323,7 +324,7 @@
         "unit": "remote inspection",
         "display": "£549"
       },
-      "url": "https://heimdell-tech-ai.co.uk/business-technology-mot.html",
+      "url": "https://heimdell-tech.co.uk/business-technology-mot.html",
       "description": "£549 per remote inspection; up to ten agreed Windows computers. An authorised remote review of agreed Windows computers, performance, updates, available protective settings, business applications and backup evidence, with a human-reviewed report. Account security and business processes are checked with the customer. Findings distinguish measured results, customer answers and unverified areas. Physical cable wiremap testing, hardware repairs and whole-premises Wi-Fi surveys are not included remotely.",
       "bookingUrl": "https://buy.stripe.com/cNi6oA09LcJy2yebs2cZa02",
       "bookingMethod": "Pick a date first (https://calendar.app.google/E9pkh4r8XczvniGCA), then pay online by card (Stripe). Onboarding call with our team after payment."
@@ -338,7 +339,7 @@
         "unit": "remote inspection",
         "display": "£749"
       },
-      "url": "https://heimdell-tech-ai.co.uk/business-technology-mot.html",
+      "url": "https://heimdell-tech.co.uk/business-technology-mot.html",
       "description": "£749 per extended agreed remote review; device count and depth confirmed first. An authorised remote review of agreed Windows computers, performance, updates, available protective settings, business applications and backup evidence, with a human-reviewed report. Account security and business processes are checked with the customer. Findings distinguish measured results, customer answers and unverified areas. Physical cable wiremap testing, hardware repairs and whole-premises Wi-Fi surveys are not included remotely.",
       "bookingUrl": "https://buy.stripe.com/14A5kw3lXaBq4GmdAacZa03",
       "bookingMethod": "Pick a date first (https://calendar.app.google/E9pkh4r8XczvniGCA), then pay online by card (Stripe). Onboarding call with our team after payment."
@@ -353,7 +354,7 @@
         "unit": "hour",
         "display": "£65/hour + parts"
       },
-      "url": "https://heimdell-tech-ai.co.uk/business-technology-mot.html#booking",
+      "url": "https://heimdell-tech.co.uk/business-technology-mot.html#booking",
       "description": "Physical repair availability and location confirmed separately; not included in UK-wide remote MOT."
     },
     {
@@ -366,7 +367,7 @@
         "unit": "month",
         "display": "from £149/month"
       },
-      "url": "https://heimdell-tech-ai.co.uk/business-technology-mot.html#booking",
+      "url": "https://heimdell-tech.co.uk/business-technology-mot.html#booking",
       "description": "Monthly IT maintenance starts from £149/month for a written, limited-scope plan. Wazuh monitoring and Mary alerts are a separate planned pilot, quoted individually. No unlimited devices, repairs, calls or emergency response are included. Device coverage, support hours, maintenance windows, communication allowances, cancellation, retention and any applicable VAT are agreed before subscription."
     },
     {
@@ -374,7 +375,7 @@
       "name": "AI systems audits",
       "category": "business-it-services",
       "description": "Review the AI tools and automations your business uses, what data they can access, who checks their outputs and where errors could affect customers or operations.",
-      "url": "https://heimdell-tech-ai.co.uk/business-technology-mot.html?service=ai-audit#booking",
+      "url": "https://heimdell-tech.co.uk/business-technology-mot.html?service=ai-audit#booking",
       "price": {
         "type": "custom",
         "display": "Custom quote"
@@ -385,7 +386,7 @@
       "name": "Cyber security assessments",
       "category": "business-it-services",
       "description": "Review agreed accounts, devices and network controls, including access permissions, MFA, patching and backups. Get a prioritised list of gaps and practical fixes.",
-      "url": "https://heimdell-tech-ai.co.uk/business-technology-mot.html?service=security-assessment#booking",
+      "url": "https://heimdell-tech.co.uk/business-technology-mot.html?service=security-assessment#booking",
       "price": {
         "type": "custom",
         "display": "Custom quote"
@@ -396,7 +397,7 @@
       "name": "Staff cyber security training",
       "category": "business-it-services",
       "description": "Give your team practical training on phishing, payment fraud, safe use of AI and what to do when they spot a suspicious message or incident.",
-      "url": "https://heimdell-tech-ai.co.uk/business-technology-mot.html?service=staff-training#booking",
+      "url": "https://heimdell-tech.co.uk/business-technology-mot.html?service=staff-training#booking",
       "price": {
         "type": "custom",
         "display": "Custom quote"
@@ -407,7 +408,7 @@
       "name": "Heimdell monitoring with Mary — planned pilot",
       "category": "business-it-services",
       "description": "In development: optional Wazuh-based device monitoring with a Mary incident dashboard and severity-based email, SMS and automated voice escalation. Pilot availability and pricing are confirmed individually; these features are not yet generally available.",
-      "url": "https://heimdell-tech-ai.co.uk/business-technology-mot.html#monitoring",
+      "url": "https://heimdell-tech.co.uk/business-technology-mot.html#monitoring",
       "availability": "planned-pilot",
       "price": {
         "type": "custom",
@@ -419,12 +420,87 @@
       "name": "Business efficiency and AI automation audit",
       "category": "business-it-services",
       "description": "Review repetitive admin, enquiries, bookings, customer follow-ups, invoices and handoffs. Receive a prioritised opportunity list with estimated benefits, data and access requirements, costs, human checkpoints and next steps. Automation implementation is quoted separately; savings are estimates, not guarantees.",
-      "url": "https://heimdell-tech-ai.co.uk/business-technology-mot.html#business-efficiency",
+      "url": "https://heimdell-tech.co.uk/business-technology-mot.html#business-efficiency",
       "availability": "enquiry",
       "price": {
         "type": "custom",
         "display": "Custom quote"
       }
+    },
+    {
+      "id": "home-digital-safety-check-remote",
+      "name": "Home Digital Safety Check — Remote",
+      "category": "home-digital-safety",
+      "url": "https://heimdell-tech.co.uk/home-digital-safety-check.html",
+      "description": "An honest, independent remote digital safety check for a household or family, about 45–60 minutes plus a written plain-English report. We connect using Quick Assist (Microsoft's own tool built into Windows; the customer starts it, watches everything and nothing is installed) and review scams and online safety, antivirus, updates and device health, backups, Wi-Fi security, and email and account protection. Remote across the UK. You pay for the check, so the advice is independent; fixing anything is the customer's choice.",
+      "price": {
+        "type": "fixed",
+        "amount": 45,
+        "currency": "GBP",
+        "unit": "home check",
+        "display": "£45"
+      },
+      "bookingMethod": "Booked by enquiry: free 15-minute call, phone +44 3309 122 625, email contact@heimdell-tech.co.uk, or the contact form. No online payment link; this is not the business MOT Stripe flow."
+    },
+    {
+      "id": "home-digital-safety-check-in-home",
+      "name": "Home Digital Safety Check — In-home",
+      "category": "home-digital-safety",
+      "url": "https://heimdell-tech.co.uk/home-digital-safety-check.html",
+      "description": "An in-home digital safety visit in Preston and Lancashire covering up to around five devices plus Wi-Fi: the same checks as the remote service — scams and online safety, device health, backups, Wi-Fi security, and email and account protection — done on site, with a written plain-English report.",
+      "price": {
+        "type": "fixed",
+        "amount": 89,
+        "currency": "GBP",
+        "unit": "home visit",
+        "display": "£89"
+      },
+      "bookingMethod": "Booked by enquiry: free 15-minute call, phone +44 3309 122 625, email contact@heimdell-tech.co.uk, or the contact form. In-home in Preston and Lancashire."
+    },
+    {
+      "id": "home-digital-safety-check-in-home-plus",
+      "name": "Home Digital Safety Check — In-home Plus",
+      "category": "home-digital-safety",
+      "url": "https://heimdell-tech.co.uk/home-digital-safety-check.html",
+      "description": "The in-home Safety Check plus up to 45 minutes of agreed fixes or setup on the day — for example sorting backups, Wi-Fi, two-step verification or family controls. Preston and Lancashire, with a written plain-English report.",
+      "price": {
+        "type": "fixed",
+        "amount": 129,
+        "currency": "GBP",
+        "unit": "home visit",
+        "display": "£129"
+      },
+      "bookingMethod": "Booked by enquiry: free 15-minute call, phone +44 3309 122 625, email contact@heimdell-tech.co.uk, or the contact form. In-home in Preston and Lancashire."
+    },
+    {
+      "id": "protect-your-parents",
+      "name": "Protect Your Parents visit",
+      "category": "home-digital-safety",
+      "url": "https://heimdell-tech.co.uk/home-digital-safety-check.html",
+      "description": "An in-home digital safety visit focused on an older relative: we check they are scam-safe, backed up and secure across their phone, computer, email and banking logins, and give the family an honest, plain-English written report. No pressure and nothing to buy. Preston and Lancashire; can be arranged and paid for by a family member.",
+      "price": {
+        "type": "fixed",
+        "amount": 89,
+        "currency": "GBP",
+        "unit": "home visit",
+        "display": "£89"
+      },
+      "bookingMethod": "Booked by enquiry: free 15-minute call, phone +44 3309 122 625, email contact@heimdell-tech.co.uk, or the contact form. In-home in Preston and Lancashire."
+    },
+    {
+      "id": "family-safety-plan",
+      "name": "Family Safety Plan",
+      "category": "home-digital-safety",
+      "url": "https://heimdell-tech.co.uk/home-digital-safety-check.html",
+      "description": "An annual plan for ongoing home digital safety: a yearly re-check plus priority remote help through the year when something looks suspicious. Scope and what is included are agreed first.",
+      "price": {
+        "type": "fixed",
+        "amount": 99,
+        "currency": "GBP",
+        "unit": "year",
+        "display": "£99/year"
+      },
+      "bookingMethod": "Booked by enquiry: free 15-minute call, phone +44 3309 122 625, email contact@heimdell-tech.co.uk, or the contact form."
     }
   ],
   "tpvCredits": {
@@ -453,9 +529,9 @@
   },
   "contact": {
     "telephone": "+44 3309 122 625",
-    "email": "contact@heimdell-tech-ai.co.uk",
+    "email": "contact@heimdell-tech.co.uk",
     "hours": "Mon–Fri 08:30–17:30, Sat 09:30–15:00",
-    "freeFirstCall": "Free, no-obligation 15-minute call. Book at https://heimdell-tech-ai.co.uk/business-technology-mot.html#booking or by phone.",
+    "freeFirstCall": "Free, no-obligation 15-minute call. Book at https://heimdell-tech.co.uk/business-technology-mot.html#booking or by phone.",
     "payment": "To book an MOT: 1) pick a date in our calendar (https://calendar.app.google/E9pkh4r8XczvniGCA), 2) pay online by card (Stripe). Accepted: card, Apple Pay, Google Pay, Link and Klarna. After payment you get an onboarding call with a member of our team. Maintenance, monitoring and other services are quoted separately.",
     "paymentMethods": [
       "Debit and credit cards (Visa, Mastercard)",
@@ -469,10 +545,10 @@
       "Bank transfer"
     ],
     "agentBooking": {
-      "page": "https://heimdell-tech-ai.co.uk/agent-booking.html",
-      "json": "https://heimdell-tech-ai.co.uk/agent-booking.json",
+      "page": "https://heimdell-tech.co.uk/agent-booking.html",
+      "json": "https://heimdell-tech.co.uk/agent-booking.json",
       "mcp": {
-        "endpoint": "https://agent.heimdell-tech-ai.co.uk/mcp",
+        "endpoint": "https://agent.heimdell-tech.co.uk/mcp",
         "paymentStepTools": [
           "list_mot_options",
           "get_mot_checkout_offer"
@@ -481,8 +557,8 @@
       },
       "ap2": {
         "status": "sandbox",
-        "endpoint": "https://agent.heimdell-tech-ai.co.uk/ap2",
-        "agentCard": "https://agent.heimdell-tech-ai.co.uk/ap2/.well-known/agent-card.json",
+        "endpoint": "https://agent.heimdell-tech.co.uk/ap2",
+        "agentCard": "https://agent.heimdell-tech.co.uk/ap2/.well-known/agent-card.json",
         "specVersion": "AP2 v0.2",
         "note": "Signed offer and receipt only. AP2 payment not accepted yet."
       }

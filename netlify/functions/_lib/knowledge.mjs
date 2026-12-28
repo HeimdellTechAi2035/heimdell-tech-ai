@@ -5,7 +5,7 @@ const TTL_MS = 5 * 60 * 1000;
 
 async function loadCatalogue() {
   if (cached && Date.now() - cachedAt < TTL_MS) return cached;
-  const base = process.env.URL || 'https://heimdell-tech-ai.co.uk';
+  const base = process.env.URL || 'https://heimdell-tech.co.uk';
   const res = await fetch(`${base}/knowledge/catalogue.json`);
   if (!res.ok) throw new Error(`catalogue fetch failed: ${res.status}`);
   cached = await res.json();
@@ -78,7 +78,7 @@ function buildEntries(c) {
     entries.push({ id: f.id, kind: 'faq', weight: 1, question: f.question, answer: f.answer, tags: f.tags || [], aliases: f.aliases || [], source: f.source });
   }
   const org = c.organisation || {};
-  const site = org.website || 'https://heimdell-tech-ai.co.uk/';
+  const site = org.website || 'https://heimdell-tech.co.uk/';
   const add = (id, kind, question, answer, aliases, tags, source) =>
     entries.push({ id, kind, weight: kind === 'service' ? 0.6 : 0.9, question, answer, aliases: aliases || [], tags: tags || [kind], source: source || site });
 
