@@ -211,6 +211,7 @@ Andrew James-Smith — Founder & Director. Built The Telecom Verification Protoc
 - TPV Commission Protection: https://telecomcompliance.uk/tpv-commission-protection — Telecom TPV pitch, 2026 compliance reality, commission calculator, FAQ (moved from the homepage)
 - Services: https://heimdell-tech.co.uk/services/ — Full services portfolio, including all six Technology MOT/IT service prices
 - Business Technology MOT & Repairs: https://heimdell-tech.co.uk/business-technology-mot.html — UK-wide MOT enquiries, scoped maintenance, planned monitoring pilot and business efficiency audits
+- Business Technology MOT for Close Protection & Security Companies: https://heimdell-tech.co.uk/close-protection-business-mot.html — niche MOT page for close protection/security directors, owners and operations managers: staff/subcontractor/ex-operator access, principal/client data, encryption and post-quantum readiness, backups, written priorities; free checker then £199 introductory MOT; Gatehouse dashboard/vault prototype/pilot only
 - Pricing: https://heimdell-tech.co.uk/pricing.html — Pricing for every service (real credit-based TPV rates + starting prices)
 - Commission Clawback Audit: https://telecomcompliance.uk/commission-clawback-audit — Free diagnostic, 4-area assessment, step-by-step process, target audience, deliverables list
 - Systems Architecture & Ops: https://heimdell-tech.co.uk/systems-architecture.html — Service scope, fractional vs full-time comparison, common engagements, engagement process
